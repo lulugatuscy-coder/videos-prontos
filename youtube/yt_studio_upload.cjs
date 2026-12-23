@@ -228,7 +228,13 @@ async function run() {
         },
         { timeout: 20000 }
       ).catch(() => {});
-      await nextSel.click();
+      await nextSel.evaluate((el) => el.scrollIntoView({ block: 'center' })).catch(() => {});
+      await nextSel.click().catch(async () => {
+        await page.evaluate(() => {
+          const btn = document.querySelector('#next-button, ytcp-button#next-button');
+          if (btn) btn.click();
+        });
+      });
     } else {
       await clickByText(page, ['Avançar', 'Próximo', 'Next'], 15000);
     }
