@@ -219,8 +219,20 @@ async function run() {
 
   console.log('[5/7] Avançando pelas abas (Elementos -> Verificações -> Visibilidade)...');
   for (let step = 0; step < 3; step++) {
-    await clickByText(page, ['Próximo', 'Next'], 15000);
-    await sleep(900);
+    const nextSel = await page.$('#next-button, ytcp-button#next-button');
+    if (nextSel) {
+      await page.waitForFunction(
+        () => {
+          const btn = document.querySelector('#next-button, ytcp-button#next-button');
+          return btn && !btn.hasAttribute('disabled') && btn.getAttribute('aria-disabled') !== 'true';
+        },
+        { timeout: 20000 }
+      ).catch(() => {});
+      await nextSel.click();
+    } else {
+      await clickByText(page, ['Avançar', 'Próximo', 'Next'], 15000);
+    }
+    await sleep(1000);
   }
 
   console.log(`[6/7] Configurando visibilidade: ${privacy}`);
@@ -232,16 +244,39 @@ async function run() {
   const visSel = privacyMap[privacy] || privacyMap.unlisted;
   await page.waitForSelector(visSel, { visible: true, timeout: 15000 });
   await (await page.$(visSel)).click();
-  await sleep(600);
+  await sleep(700);
 
   let finalStatus = privacy;
   if (args['dry-run']) {
     finalStatus = `dry-run (${privacy})`;
     console.log('[DRY-RUN] Não clicou em Salvar/Publicar. Revise na janela aberta.');
   } else {
-    const doneBtn = await clickByText(page, ['Publicar', 'Publish', 'Salvar', 'Save'], 15000);
-    console.log(`  - Botão final clicado: ${doneBtn}`);
-    await sleep(2500);
+    const doneEl = await page.$('#done-button, ytcp-button#done-button');
+    if (doneEl) {
+      await page.waitForFunction(
+        () => {
+          const btn = document.querySelector('#done-button, ytcp-button#done-button');
+          return btn && !btn.hasAttribute('disabled') && btn.getAttribute('aria-disabled') !== 'true';
+        },
+        { timeout: 30000 }
+      ).catch(() => {});
+      await doneEl.click();
+      console.log('  - Botão final clicado: #done-button');
+    } else {
+      const doneBtn = await clickByText(page, ['Publicar', 'Publish', 'Salvar', 'Save'], 15000);
+      console.log(`  - Botão final clicado: ${doneBtn}`);
+    }
+    await sleep(3000);
+    // Aguarda upload finalizar (evita fechar o Chrome com envio em andamento)
+    const uploadWaitStart = Date.now();
+    while (Date.now() - uploadWaitStart < 180000) {
+      const txt = await page.evaluate(() => document.body.innerText || '').catch(() => '');
+      const uploading = /Enviando\s+\d+%|Uploading\s+\d+%/i.test(txt);
+      if (!uploading) break;
+      const m = txt.match(/(Enviando|Uploading)\s+(\d+%)/i);
+      if (m) console.log(`  - Progresso: ${m[2]}`);
+      await sleep(3000);
+    }
   }
 
   console.log('\n[7/7] === RELATÓRIO FINAL ===');
