@@ -1,0 +1,91 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.45,
+  "trim": true,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "A Vó Rosa perdeu um pote de tampa azul no churrasco. E abriu um tribunal na rua… com recompensa de quinhentos reais!",
+      "gap": 0.09
+    },
+    {
+      "id": "setup1",
+      "text": "Era domingo de sol na laje. Carne na brasa, pagode rolando, e o bairro inteiro comendo feliz.",
+      "gap": 0.08
+    },
+    {
+      "id": "setup2",
+      "text": "Só que na hora de ir embora, sumiu a relíquia da casa: o Tupperware sagrado que nunca vazou feijão.",
+      "gap": 0.08
+    },
+    {
+      "id": "conflict",
+      "text": "A Vó Rosa fechou o quarteirão com fita vermelha: Ninguém sai dessa rua sem revista na mochila!",
+      "gap": 0.09
+    },
+    {
+      "id": "dudu_det",
+      "text": "O Dudu virou detetive oficial. Cobrava uma coxinha por pista… e acusava até a própria sombra.",
+      "gap": 0.08
+    },
+    {
+      "id": "marlene_jurema",
+      "text": "A Dona Marlene apontou pra Dona Jurema: Eu vi uma tampa azul brilhando dentro dessa bolsa chique!",
+      "gap": 0.09
+    },
+    {
+      "id": "jurema_rage",
+      "text": "A Dona Jurema virou um pimentão: Eu nunca levo pote de plástico! Só trabalho com cristal importado!",
+      "gap": 0.08
+    },
+    {
+      "id": "ze_tiago",
+      "text": "No meio da confusão, Seu Zé acusou o Tiago, que jurou que era marmita de academia.",
+      "gap": 0.08
+    },
+    {
+      "id": "breno_live",
+      "text": "O influencer Breno abriu live urgente: Escândalo na vila! Quem roubou a relíquia da Vó Rosa?",
+      "gap": 0.09
+    },
+    {
+      "id": "rafa_board",
+      "text": "O fotógrafo Rafa montou um muro com fio vermelho e onze suspeitos… parecia novela policial!",
+      "gap": 0.08
+    },
+    {
+      "id": "night_blitz",
+      "text": "De madrugada, até blitz de geladeira teve. O Léo chorava jurando que só roubou um brigadeiro.",
+      "gap": 0.08
+    },
+    {
+      "id": "fiscal",
+      "text": "Foi aí que apareceu o Seu Moura, o fiscal mais bravo do bairro, gritando: Cadê a prova desse crime agora?",
+      "gap": 0.09
+    },
+    {
+      "id": "climax_dog",
+      "text": "O quarteirão congelou. Quando de repente… o Caramelo cruzou a praça com a tampa azul na boca!",
+      "gap": 0.10
+    },
+    {
+      "id": "twist_fridge",
+      "text": "Mas espera! Vó Rosa abriu a própria geladeira pra guardar gelo… e o pote inteiro tava lá com feijão congelado!",
+      "gap": 0.10
+    },
+    {
+      "id": "twist_beto",
+      "text": "E a tampa azul? Era do porteiro Beto! Ele emprestou três anos atrás… e ninguém nunca devolveu.",
+      "gap": 0.09
+    },
+    {
+      "id": "finale",
+      "text": "Resultado: Beto virou juiz de juros em pote de sorvete, ninguém pagou os quinhentos… e o Caramelo ganhou medalha!",
+      "gap": 0.06
+    }
+  ]
+}
