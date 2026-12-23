@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Breno convidou o bairro inteiro pro churrasco do ano… e esqueceu de comprar carne!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Quando todo mundo subiu na laje com fome, ele abriu a grelha orgulhoso.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Só tinha rodela de abobrinha, berinjela e um tomate triste suando no carvão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Seu Zé quase caiu da cadeira. O Tiago olhou pro céu perguntando por quê.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "A Dona Marlene começou a comer farofa pura com cara de tristeza.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Breno tentou explicar ao vivo: Gente, é churrasco futurista detox!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Começou uma rebelião imediata na laje: o povo exigiu o dinheiro da vaquinha de volta!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O fotógrafo Rafa registrou o rosto de decepção de cada vizinho em câmera lenta.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Até o Caramelo cheirou a abobrinha e deu meia-volta ofendido.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O fiscal Seu Moura apareceu bravo pra acabar com a gritaria no terraço.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Foi aí que o Seu Zé sorriu e abriu o cooler vermelho que tava escondido no canto!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Tinha picanha, pão de alho e linguiça pro bairro inteiro — o herói da laje salvou o dia!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "A abobrinha? Ficou de enfeite pro Breno gravar vídeo fingindo que tava bom.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Você encarava um churrasco só de abobrinha? Comenta aí e segue o canal!",
+      "gap": 0.08
+    }
+  ]
+}

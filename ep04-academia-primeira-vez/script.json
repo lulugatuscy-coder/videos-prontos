@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Tiago riu do Seu Zé e disse que ele não aguentava dez minutos de academia!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Seu Zé bateu no peito na hora: Em sete dias eu saio daqui igual atleta olímpico!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "No primeiro dia, ele chegou usando chinelo, avental e trazendo dois pães de pré-treino.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Dudu se ofereceu como personal trainer cobrando uma coxinha por série.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Na esteira, o Seu Zé botou velocidade dez sem querer e quase voou pela janela!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A Dona Marlene passou filmando e o vídeo já tinha cem mil visualizações em uma hora.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "No terceiro dia, todo mundo na rua acordou com dor muscular… menos o Seu Zé.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "No quinto dia, ele criou o próprio estilo: alongamento segurando xícara de café quente!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "A Vó Rosa entrou na aula, a Dona Jurema também e até o fiscal Seu Moura apareceu de faixa na testa.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "No sétimo dia, o Tiago foi conferir a aposta… e encontrou quarenta pessoas fazendo polichinelo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O Seu Zé não perdeu a barriga, mas ganhou o título de professor oficial da praça!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "E o Tiago? Teve que pagar um mês de pão de queijo pra turma inteira!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Até o Caramelo faz alongamento agora antes de dormir no sol.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Qual desculpa você usa pra faltar na academia? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O prédio inteiro fez eleição pra síndico… e quem ganhou de lavada foi o Caramelo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Tudo começou quando Dona Jurema e Seu Moura viraram rivais declarados na reunião.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Dona Jurema prometeu fonte italiana e elevador com cheiro de baunilha.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Seu Moura prometeu multa até pra quem espirrasse depois das dez da noite.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O debate pegou fogo na laje e quase virou briga de travesseiro.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Breno fez enquete ao vivo e o público só pedia um candidato diferente.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Foi aí que o Dudu teve a ideia genial: escreveu Caramelo em dez papelzinhos e jogou na urna!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O plano do Dudu era só brincar… mas o prédio inteiro achou uma ideia brilhante.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O Tiago votou, a Dona Marlene votou e até o porteiro Beto fez campanha!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O Rafa abriu a urna na frente de todo mundo com o microfone tremendo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Dona Jurema teve um voto. Seu Moura teve um voto. E o Caramelo teve quarenta e três!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Os dois candidatos ficaram roxos de raiva… até perceberem que o novo síndico não cobra multa!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "A primeira lei do mandato? Soneca liberada no corredor e petisco às cinco da tarde!",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Você votaria no Caramelo pra síndico do seu prédio? Comenta sim ou não!",
+      "gap": 0.08
+    }
+  ]
+}

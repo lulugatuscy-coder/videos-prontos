@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O influencer Breno riu do Seu Zé e disse que viralizar na internet era só pra jovem!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Seu Zé nem ligou: Me dá esse celular aí por um dia que eu te ensino!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Breno gravou dancinha, trocou de luz três vezes e fez cara de modelo… deu doze views!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Já o Seu Zé só apontou a câmera torta pro próprio nariz e resmungou:",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Gente, hoje o sol tá quente demais e ninguém me deu bom dia!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Em dez minutos, o vídeo já tinha cem mil curtidas e vinte mil comentários!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Todo mundo amou a sinceridade! Criaram até figurinha do Seu Zé bravo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O Rafa apareceu com microfone: Como é ser o novo rei do algoritmo?",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "A Dona Jurema ofereceu parceria pra divulgar croissant com desconto.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O Breno ficou chocado olhando o gráfico: Dois milhões de views com um vídeo de cinco segundos!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Até o fiscal Seu Moura pediu dica pra crescer o canal de regras do condomínio.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "E o segredo do Seu Zé? Não tentar parecer perfeito… e mostrar o Caramelo no fundo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Hoje o Breno virou assistente de câmera do Seu Zé e nunca mais zombou dele!",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Você seguiria o canal diário do Seu Zé? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

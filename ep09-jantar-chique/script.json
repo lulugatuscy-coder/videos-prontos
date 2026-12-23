@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A Dona Jurema convidou o bairro inteiro pro jantar francês mais chique da sua vida!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Todo mundo foi de roupa boa. Tinha cinco garfos, três taças e até vela perfumada.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Seu Zé perguntou baixinho pro Tiago: Pra que tanto talher se eu só tenho duas mãos?",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Aí o garçom trouxe o prato principal em câmera lenta com tampa prateada…",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "No meio de um prato gigante… tinha literalmente um camarão e duas gotas de molho verde!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A barriga do Tiago roncou tão alto que tremeu os copos de cristal!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "A Vó Rosa segurou o riso e comentou: Isso aí é a amostra grátis, né?",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "A Dona Jurema ficou vermelha: Isso é alta gastronomia! A gente come com os olhos!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Mas ninguém aguenta jantar só olhando… então o Dudu acionou o plano de emergência.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Cinco minutos depois, o entregador bateu na janela dos fundos com quatro pizzas gigantes!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Um por um, os convidados foram saindo de fininho pra comer na calçada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Quando a Dona Jurema ficou sozinha no salão… abriu a porta e pediu logo duas fatias de calabresa!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Hoje o jantar oficial tem cinco garfos — mas só pra pegar a borda recheada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Você prefere prato chique ou pizza cheia na mesa? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

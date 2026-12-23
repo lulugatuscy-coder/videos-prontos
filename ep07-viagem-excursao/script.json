@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A Vó Rosa prometeu uma excursão inesquecível pra praia por só trinta reais!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Quatro da manhã já tava todo mundo na calçada com cooler, farofa e bóia de flamingo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Dudu foi nomeado guia turístico oficial mesmo sem saber ler mapa.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Na primeira hora de estrada, eles já tinham errado a saída três vezes!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "A Dona Jurema olhava pela janela furiosa: Isso aqui não parece litoral nenhum!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Breno abriu live achando que ia pra ilha paradisíaca e mostrou uma vaca pastando!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Pra acalmar o grupo, o Seu Zé puxou um pagode e o ônibus virou festa.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Paramos em um posto e cantaram parabéns pra um desconhecido só pra ganhar bolo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Depois de seis horas rodando, o Dudu anunciou: Chegamos no destino final!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Quando todo mundo desceu do ônibus… perceberam que tinham dado a volta no próprio bairro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "E o resort cinco estrelas era a piscina inflável do Seu Moura na laje!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Alguém reclamou? Que nada! Ligaram o sol, abriram o cooler e pularam na água!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "E o Caramelo ficou boiando no flamingo igual dono do hotel!",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Qual foi a viagem mais caótica da sua família? Conta nos comentários!",
+      "gap": 0.08
+    }
+  ]
+}
