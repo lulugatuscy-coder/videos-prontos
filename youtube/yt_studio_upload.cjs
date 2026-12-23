@@ -235,21 +235,69 @@ async function run() {
     await sleep(1000);
   }
 
-  console.log(`[6/7] Configurando visibilidade: ${privacy}`);
-  const privacyMap = {
-    private: 'tp-yt-paper-radio-button[name="PRIVATE"]',
-    unlisted: 'tp-yt-paper-radio-button[name="UNLISTED"]',
-    public: 'tp-yt-paper-radio-button[name="PUBLIC"]',
-  };
-  const visSel = privacyMap[privacy] || privacyMap.unlisted;
-  await page.waitForSelector(visSel, { visible: true, timeout: 15000 });
-  await (await page.$(visSel)).click();
-  await sleep(700);
-
+  const scheduleDate = args['schedule-date'] || meta.scheduleDate || null;
+  const scheduleTime = args['schedule-time'] || meta.scheduleTime || '18:00';
   let finalStatus = privacy;
+
+  if (scheduleDate && args.schedule !== 'false') {
+    const [yyyy, mm, dd] = String(scheduleDate).split('-');
+    const ptDate = `${dd}/${mm}/${yyyy}`;
+    console.log(`[6/7] Agendando para: ${ptDate} às ${scheduleTime}`);
+    try {
+      const expand = await page.$('#second-container-expand-button, tp-yt-paper-radio-button[name="SCHEDULE"]');
+      if (expand) await expand.click();
+      else await clickByText(page, ['Programar', 'Schedule'], 10000);
+      await sleep(900);
+
+      // Data
+      const dp = await page.waitForSelector('#datepicker-trigger', { visible: true, timeout: 12000 });
+      await dp.click();
+      await sleep(600);
+      const dateInput = await page.waitForSelector('tp-yt-paper-input input.style-scope.tp-yt-paper-input, ytcp-date-picker input', { visible: true, timeout: 10000 });
+      await dateInput.click({ clickCount: 3 });
+      await page.keyboard.down(process.platform === 'darwin' ? 'Meta' : 'Control');
+      await page.keyboard.press('KeyA');
+      await page.keyboard.up(process.platform === 'darwin' ? 'Meta' : 'Control');
+      await page.keyboard.type(ptDate, { delay: 35 });
+      await page.keyboard.press('Enter');
+      await sleep(700);
+
+      // Hora
+      const timeInput = await page.$('#time-of-day-container input, ytcp-time-of-day-picker input');
+      if (timeInput) {
+        await timeInput.click({ clickCount: 3 });
+        await page.keyboard.down(process.platform === 'darwin' ? 'Meta' : 'Control');
+        await page.keyboard.press('KeyA');
+        await page.keyboard.up(process.platform === 'darwin' ? 'Meta' : 'Control');
+        await page.keyboard.type(scheduleTime, { delay: 35 });
+        await page.keyboard.press('Enter');
+        await sleep(600);
+      }
+      finalStatus = `scheduled (${scheduleDate} ${scheduleTime})`;
+    } catch (e) {
+      console.log(`  [AVISO] Falha ao preencher agendamento (${e.message}), salvando como ${privacy}.`);
+      const visSel = ({ private: 'tp-yt-paper-radio-button[name="PRIVATE"]', unlisted: 'tp-yt-paper-radio-button[name="UNLISTED"]', public: 'tp-yt-paper-radio-button[name="PUBLIC"]' })[privacy] || 'tp-yt-paper-radio-button[name="PRIVATE"]';
+      const el = await page.$(visSel);
+      if (el) await el.click();
+      manualSteps.push(`Agendamento (${ptDate} ${scheduleTime})`);
+      finalStatus = `fallback-${privacy}`;
+    }
+  } else {
+    console.log(`[6/7] Configurando visibilidade: ${privacy}`);
+    const privacyMap = {
+      private: 'tp-yt-paper-radio-button[name="PRIVATE"]',
+      unlisted: 'tp-yt-paper-radio-button[name="UNLISTED"]',
+      public: 'tp-yt-paper-radio-button[name="PUBLIC"]',
+    };
+    const visSel = privacyMap[privacy] || privacyMap.unlisted;
+    await page.waitForSelector(visSel, { visible: true, timeout: 15000 });
+    await (await page.$(visSel)).click();
+    await sleep(700);
+  }
+
   if (args['dry-run']) {
-    finalStatus = `dry-run (${privacy})`;
-    console.log('[DRY-RUN] Não clicou em Salvar/Publicar. Revise na janela aberta.');
+    finalStatus = `dry-run (${finalStatus})`;
+    console.log('[DRY-RUN] Não clicou em Salvar/Publicar/Programar. Revise na janela aberta.');
   } else {
     const doneEl = await page.$('#done-button, ytcp-button#done-button');
     if (doneEl) {
@@ -263,7 +311,7 @@ async function run() {
       await doneEl.click();
       console.log('  - Botão final clicado: #done-button');
     } else {
-      const doneBtn = await clickByText(page, ['Publicar', 'Publish', 'Salvar', 'Save'], 15000);
+      const doneBtn = await clickByText(page, ['Programar', 'Schedule', 'Publicar', 'Publish', 'Salvar', 'Save'], 15000);
       console.log(`  - Botão final clicado: ${doneBtn}`);
     }
     await sleep(3000);
