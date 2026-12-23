@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O porteiro Beto ficou rico alugando uma vaga de garagem que não era dele!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "A vaga catorze tava vazia há dois anos. Coberta, na sombra e sem nenhum vizinho do lado.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Foi aí que o Beto colocou uma corrente dourada e inventou: Vaga VIP, trezentos reais o mês!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Tiago pagou na hora. A Dona Marlene também. Em uma semana, a mesma vaga tinha quatro donos!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "E o segredo do Beto? Fazer escala secreta: um estaciona de manhã, outro à tarde e outro de madrugada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Só que um dia deu pane na planilha do Dudu, e os quatro carros chegaram juntos na portaria!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "A Dona Jurema saiu buzinando, Seu Zé gritou da janela e o Léo chorava achando que iam bater a bike.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O influencer Breno abriu live na garagem: Guerra da vaga catorze! Quem vai ficar com o pedaço de cimento?",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O fotógrafo Rafa montou até mapa de trânsito no muro com fio vermelho e foto de todo mundo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Aí chegou o fiscal Seu Moura exigindo o contrato original da vaga agora mesmo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Todo mundo travou… quando um carro importado parou bem na frente da vaga catorze.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Era a Vó Rosa voltando de férias de dois anos na casa da irmã… e trazendo o Caramelo no banco!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Beto virou manobrista oficial por seis meses de graça… e o Caramelo ganhou a vaga só pra dormir.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "E você? Já dividiu vaga com vizinho folgado? Comenta aí e segue o Conversa Fiada!",
+      "gap": 0.08
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Uma única figurinha às seis da manhã dividiu o prédio inteiro em duas torcidas rivais!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Era um pato dançando com a frase: Acorda, bando de preguiçoso!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Em dez segundos, a Dona Jurema já digitava um texto de três páginas exigindo respeito.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Seu Zé mandou um áudio de quatro minutos só rindo sem parar e tossindo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O grupo virou campo de batalha: Time Pato contra Time Silêncio!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A Dona Marlene começou a sair e voltar do grupo toda hora só pra fazer drama.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Breno fez enquete no Instagram e até o porteiro Beto virou comentarista.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O Rafa puxou o histórico e montou um mural de suspeitos no corredor!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O Léo jurou que nem tem celular, mas mesmo assim colocaram ele no castigo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O fiscal Seu Moura mandou mensagem: Quem mandou isso tem cinco minutos pra confessar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Todo mundo olhou pro número que enviou… e era o celular da Vó Rosa!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Mas a câmera da cozinha mostrou a verdade: foi o Caramelo pisando na tela pra pegar pão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Resultado: criaram o grupo Oficial do Pato e até a Dona Jurema agora manda bom dia com brilho!",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Seu prédio também tem um grupo caótico? Conta a pior treta nos comentários!",
+      "gap": 0.08
+    }
+  ]
+}

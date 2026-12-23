@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Dudu mandou um Pix de um centavo pro Seu Zé… e causou a maior briga da história do bairro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Na descrição do comprovante tava escrito: Sua coxinha tava fria ontem. Melhore.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Seu Zé devolveu outro Pix de um centavo: E o seu troco tá na boca do Caramelo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "A Dona Marlene viu o print e adorou a ideia. Mandou um centavo pra Dona Jurema falando do cabelo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Em duas horas o bairro inteiro não usava mais WhatsApp. Só conversava por Pix de um centavo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Tiago recebeu quarenta e sete comprovantes só porque deixou o som alto no domingo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Até a Vó Rosa entrou na guerra cobrando um pote antigo do porteiro Beto em parcelas de um centavo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O fotógrafo Rafa imprimiu os prints mais pesados e colou tudo no muro da esquina!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "De madrugada, o celular da rua inteira apitava sem parar. Ninguém conseguia dormir!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O fiscal Seu Moura apareceu furioso: Quem tá fazendo esse barulho de banco às três da manhã?",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Aí o celular do Seu Moura apitou na hora: Chegou um Pix de um centavo da esposa dele!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Na descrição dizia: Traz pão de queijo e não volta com cara feia!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "No fim, Seu Zé ganhou o dia: todo mundo foi comprar pão e ainda juntou dezessete reais em centavos.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Marca aqui o amigo que mandaria um Pix de um centavo só pra fofocar!",
+      "gap": 0.08
+    }
+  ]
+}

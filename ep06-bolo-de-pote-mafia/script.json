@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A Dona Marlene vendeu um bolo fit secreto por quarenta reais e quase comprou uma lancha!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O segredo do marketing? Ela escreveu na placa: Zero culpa, zero açúcar e só dez potes por dia.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Tiago de academia comprou logo quatro e jurou que o bíceps cresceu na hora.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Breno fez review chorando de emoção: Esse é o gosto do sucesso, família!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "A Dona Jurema ficou com inveja e abriu um bolo gourmet concorrente por sessenta.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Só que o Dudu desconfiou: Por que esse bolo tem gosto exato de sobra de aniversário?",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Ele seguiu a Dona Marlene de madrugada até a cozinha secreta… com a lupa na mão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O fotógrafo Rafa bateu a foto do século bem na hora que ela abriu a geladeira!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "A receita secreta? Bolo de caixinha de seis reais cortado em cinco potinhos!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O fiscal Seu Moura apareceu com o bloco de multa pronto pra fechar a operação.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Mas antes de multar, ele experimentou uma colherada… e ficou em silêncio absoluto.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Olhou pra todo mundo e falou: Tá bom demais… me vê dois fiado!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Hoje o preço caiu pra oito reais, o bairro inteiro virou sócio e o Caramelo lambe a tampa.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Qual comida cara você já comprou achando que era chique? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}
