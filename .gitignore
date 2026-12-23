@@ -1,0 +1,6 @@
+# NUNCA commitar credenciais OAuth ou tokens!
+client_secret*.json
+token*.json
+*.pem
+*.key
+.env
