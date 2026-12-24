@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Tiago fez o maior erro da vida: fingir que era milionário no primeiro encontro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Alugou relógio gigante, falou de investimentos e levou ela pro lugar mais caro da rua.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Ele nem olhou o preço do cardápio: Pode trazer o melhor que tiver na casa!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Dudu de garçom trouxe a conta rindo: Deu quatrocentos e oitenta reais, patrão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O Tiago suou frio, mas estufou o peito e entregou o cartão com pose de galã.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A maquininha apitou bem alto no salão em silêncio: COMPRA NÃO AUTORIZADA!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Tiago tentou o segundo cartão… RECUSADO! Tentou o Pix… sem sinal!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "A Dona Jurema olhou feio. O Tiago só queria cavar um buraco e sumir!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Ele abaixou a cabeça e confessou tudo: Desculpa, eu só queria te impressionar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "A moça ficou séria por dois segundos… e depois caiu na gargalhada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Disse: Ainda bem! Eu odeio gente metida! Vamos comer pastel na esquina?",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Eles racharam dois pastéis de queijo e foi o melhor encontro da vida dele!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "O Caramelo ainda ganhou um pedaço e virou padrinho oficial do casal.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Qual foi o maior mico que você já pagou num encontro? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

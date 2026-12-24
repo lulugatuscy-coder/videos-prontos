@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O porteiro Beto ia entregar a chave do prédio depois de vinte anos… sem ninguém saber por quê!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Ele nunca falhou um dia. Guardava encomenda, emprestava guarda-chuva e abria o portão rindo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Mas naquele dia era aniversário dele — e nenhum morador deu sequer um bom dia.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Ele arrumou a mochila bem quietinho e pensou: Ninguém vai sentir minha falta aqui.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Só que o que o Beto não sabia… é que o prédio inteiro tava agindo em segredo total!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Tiago fingiu que esqueceu a chave só pra distrair ele na portaria.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Seu Zé fez um bolo gigante de três andares e a Vó Rosa assou salgadinho.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Até o fiscal Seu Moura pendurou a faixa gigante na laje com a própria mão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Quando o Beto subiu pra entregar o crachá… o bairro inteiro acendeu a luz!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Tinham quarenta moradores aplaudindo e uma faixa escrita: Nosso prédio não existe sem você!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O Beto tentou segurar o choro… e o Caramelo pulou no colo dele com um cartão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "A mochila voltou pro armário na hora. Beto não foi pra lugar nenhum!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "No fim, até a Dona Jurema abraçou ele e prometeu nunca mais esquecer a data.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Valorize quem cuida do seu dia a dia! Qual nome do porteiro ou herói do seu bairro? Comenta!",
+      "gap": 0.08
+    }
+  ]
+}

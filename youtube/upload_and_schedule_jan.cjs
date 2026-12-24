@@ -51,17 +51,22 @@ async function pickJanDay(p, dayStr) {
   await sleep(900);
 
   // Avança para janeiro/2027 se o calendário estiver mostrando dezembro/2026
+  await p.evaluate(() => {
+    const dpEl = document.querySelector('#datepicker-trigger');
+    if (dpEl) { dpEl.scrollIntoView({ block: 'center' }); dpEl.click(); }
+  });
+  await sleep(1200);
   const picked = await p.evaluate((d) => {
-    const all = Array.from(document.querySelectorAll('span.calendar-day, .calendar-day'));
+    const all = Array.from(document.querySelectorAll('span.calendar-day, .calendar-day, button[class*="day"]'));
     const matching = all.filter((el) => {
       const r = el.getBoundingClientRect();
       if (r.width === 0 || r.height === 0) return false;
       if (String(el.className || '').includes('disabled') || el.hasAttribute('disabled')) return false;
       return (el.innerText || '').trim() === d;
     });
-    if (!matching.length) return { ok: false, count: 0 };
-    // Se dia <= 17, existem 2 meses lado a lado (dez/2026 e jan/2027) -> pega matching[matching.length - 1]
-    const target = matching[matching.length - 1];
+    if (!matching.length) return { ok: false, count: 0, totalDays: all.length };
+    const target = matching[0];
+    target.scrollIntoView({ block: 'center' });
     target.click();
     return { ok: true, count: matching.length };
   }, dayStr);
@@ -157,9 +162,15 @@ async function main() {
     await p.evaluate(() => document.querySelector('#step-badge-3')?.click());
     await sleep(1400);
 
-    // Expande Programar
-    const exp = await p.$('#second-container-expand-button');
-    if (!exp) {
+    // Expande Programar (scrollIntoView + click)
+    const expOk = await p.evaluate(() => {
+      const e = document.querySelector('#second-container-expand-button');
+      if (!e) return false;
+      e.scrollIntoView({ block: 'center' });
+      e.click();
+      return true;
+    });
+    if (!expOk) {
       const bodyTxt = await p.evaluate(() => document.body.innerText || '');
       if (/limite diário|daily upload limit|alcançou o limite/i.test(bodyTxt)) {
         console.log('  [LIMITE DIÁRIO ATINGIDO] Parando de forma limpa.');
@@ -168,8 +179,7 @@ async function main() {
       console.log('  [AVISO] #second-container-expand-button ausente — pulando.');
       continue;
     }
-    await exp.click();
-    await sleep(900);
+    await sleep(1200);
 
     const dateOk = await pickJanDay(p, dayStr);
     if (!dateOk) { console.log('  [AVISO] Data não confirmou jan/' + dayStr); continue; }

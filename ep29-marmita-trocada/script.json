@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Dona Jurema e Seu Zé não se olhavam na cara há três anos… até uma marmita mudar tudo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Ela dizia que o pão dele era simples demais. Ele dizia que a loja dela era só frescura.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Numa terça chuvosa, o Dudu confundiu as sacolas na portaria e entregou tudo trocado!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Na hora do almoço, a Dona Jurema abriu a caixa… esperando salada chique.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Dentro tinha arroz soltinho, feijão bem temperado e um bilhetinho de boa sorte!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Ela deu a primeira garfada — e congelou. Lembrou exatamente da comida da própria avó!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Do outro lado, o Seu Zé provou a torta salgada dela e teve que admitir: Tava perfeita!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "No dia seguinte, nenhum dos dois devolveu a sacola vazia.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "A Dona Jurema mandou de volta um doce especial. O Seu Zé mandou pão de queijo quente.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O bairro inteiro notou que os dois pararam de brigar sem explicar por quê!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "No domingo, abriram um almoço juntos na praça — metade arroz e feijão, metade torta chique!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "A briga de três anos acabou por causa de um almoço bem feito.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "E o Dudu? Cobrou comissão pelo 'erro' que juntou os dois!",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Uma comida boa já acabou com alguma treta sua? Comenta aqui!",
+      "gap": 0.08
+    }
+  ]
+}

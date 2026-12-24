@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Bastou a Vó Rosa dizer que recebeu um envelope importante… e o bairro inteiro virou santo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O Dudu já espalhou o boato: Ela ganhou na loteria e vai dividir com os mais educados!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Em cinco minutos, a Dona Jurema apareceu levando bolo caro e chamando ela de irmã!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Tiago se ofereceu pra lavar a escada inteira do prédio de graça.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "A Dona Marlene começou a elogiar até as meias antigas da Vó Rosa.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Até o fiscal Seu Moura apareceu com florzinha e sorriso de comercial!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "A Vó Rosa olhou aquele teatro em silêncio e sorriu bem devagar.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Só tinha uma pessoa que não pediu nada: o Seu Zé, que trouxe café porque sempre traz.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Às seis da tarde, ela reuniu todo mundo na praça pra abrir o envelope ao vivo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O bairro inteiro prendeu a respiração… quando ela tirou um papel gigante lá de dentro.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Não era prêmio nenhum. Era a conta de água atrasada do prédio — dividida entre todo mundo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Em três segundos a praça ficou completamente vazia — só o Seu Zé ficou tomando café.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "No dia seguinte ela riu e deu o melhor bolo da rua só pro Seu Zé e pro Caramelo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "O dinheiro não mostra quem é amigo… mas o boleto mostra rapidinho! Concorda? Comenta!",
+      "gap": 0.08
+    }
+  ]
+}
