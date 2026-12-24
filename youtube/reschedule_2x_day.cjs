@@ -134,23 +134,23 @@ async function main() {
       await sleep(600);
     }
 
-    // Clica Concluído no popup de visibilidade
-    await p.evaluate(() => {
-      const btns = Array.from(document.querySelectorAll('ytcp-button, button'));
-      const done = btns.find((x) => /^concluído$|^done$/i.test((x.innerText || '').trim()));
-      if (done) done.click();
+    // Concluído (popup de visibilidade — mesmo seletor comprovado de set_exact_dec_dates.cjs)
+    const popupBtn = await p.evaluate(() => {
+      const b1 = document.querySelector('#save-button, #done-button');
+      if (b1 && !b1.hasAttribute('disabled')) { b1.click(); return (b1.innerText || b1.id).trim(); }
+      return null;
     });
-    await sleep(800);
+    await sleep(1100);
 
     // Clica Salvar na página /edit
     const saved = await p.evaluate(() => {
-      const s = document.querySelector('#save');
+      const s = document.querySelector('#save, ytcp-button#save');
       if (!s || s.hasAttribute('disabled') || s.getAttribute('aria-disabled') === 'true') return false;
       s.click();
       return true;
     });
-    await sleep(2000);
-    console.log(`  Salvar: ${saved}`);
+    await sleep(2200);
+    console.log(`  Popup: ${popupBtn} | Salvar: ${saved}`);
     if (saved) okCount++;
   }
 
