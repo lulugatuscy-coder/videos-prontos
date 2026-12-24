@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Dudu virou motorista de aplicativo… e em duas horas já era lenda do bairro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O serviço VIP dele? Uma balinha dura, água morna e ar-condicionado na janela aberta.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "A primeira passageira foi a Dona Jurema, que reclamou da música antes mesmo de entrar.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Dudu aumentou o pagode e disse: Aqui a viagem é com emoção, madame!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Na curva seguinte ele errou a rua e fez um tour grátis pela padaria do Seu Zé.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Tiago pediu corrida só pra ver se chegava vivo antes da academia fechar.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Breno gravou tudo ao vivo e o carro do Dudu virou atração turística.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Aí o fiscal Seu Moura entrou bravo dizendo que ia dar nota um.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Mas o Dudu contou uma fofoca tão boa no caminho que o fiscal esqueceu onde ia descer!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Quando finalmente chegaram, o Seu Moura deu cinco estrelas e pediu volta!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "E o Caramelo? Ficou no banco da frente de copiloto e virou o motivo das gorjetas!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Você entraria no carro do Dudu? Deixa sua nota de 1 a 5 nos comentários!",
+      "gap": 0.08
+    }
+  ]
+}

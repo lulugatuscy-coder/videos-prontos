@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Tiago acordou três da manhã pra pegar uma TV gigante na Black Friday!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Na porta da loja já tinha barraca, térmica de café e até gente jogando dominó.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Dudu vendia lugar na fila por cinquenta reais e uma coxinha.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Quando a porta subiu, virou corrida olímpica em câmera acelerada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "A Dona Jurema deu cotovelada até no carrinho pra pegar a última batedeira.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Tiago mergulhou de cabeça na última caixa gigante com etiqueta amarela.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Ele voltou pro prédio orgulhoso chamando todo mundo pra estrear o cinema!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Na hora que rasgou a caixa… só tinha uma torradeira pequena e três adesivos.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "A TV tinha acabado uma hora antes e a caixa era só proteção extra!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "A Dona Marlene consolou ele: Pelo menos agora a torrada sai em quatro K!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Hoje ele faz o melhor pão na chapa da rua e ainda cobra ingresso.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Qual foi a pior compra de Black Friday que você já fez? Comenta!",
+      "gap": 0.08
+    }
+  ]
+}

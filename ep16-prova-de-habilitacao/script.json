@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Aos setenta anos, a Vó Rosa decidiu tirar a carteira de motorista!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O bairro inteiro foi torcer na calçada com faixa e pompom.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O examinador era o próprio fiscal Seu Moura — com cara de zero paciência.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Ele avisou logo: Se encostar em um cone sequer, está reprovada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O Tiago fechou os olhos. A Dona Marlene começou a rezar bem baixinho.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A Vó Rosa ajeitou os óculos, engatou a ré… e girou o volante com uma mão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Entrou na vaga milimetricamente perfeita em apenas nove segundos!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Não encostou em cone nenhum e ainda parou certinho na faixa!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O Seu Moura ficou sem fala e bateu palma na hora: Aprovada com louvor!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O segredo dela? Quarenta anos estacionando carrinho de feira no corredor lotado!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Agora ela dá aula de baliza pro Tiago e o Caramelo viaja na janela!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Você acertaria a baliza em 9 segundos? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

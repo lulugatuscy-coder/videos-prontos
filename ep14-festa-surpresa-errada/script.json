@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O bairro preparou a maior festa surpresa do ano pro aniversário do Tiago!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Tinha bexiga, brigadeiro, faixa gigante e até o Caramelo usando chapéu.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Apagaram a luz, se esconderam atrás do sofá e esperaram a porta abrir.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Quando a chave girou, todo mundo pulou gritando: SURPRESA! PARABÉNS!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Aí acenderam a luz… e viram a cara assustada do fiscal Seu Moura de pijama!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Eles tinham entrado no apartamento de cima — o três zero dois em vez do dois zero dois!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "A Dona Marlene derrubou o bolo de susto e o Léo tentou fugir pela cortina.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O silêncio durou cinco segundos… até o Seu Moura olhar pro brigadeiro.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Ele respirou fundo e disse: Meu aniversário é só em agosto… mas pode ficar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Quando o verdadeiro Tiago chegou embaixo, achou que tinha sido esquecido!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "No fim, juntaram as duas casas e fizeram o melhor aniversário fora de hora do prédio!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Você já passou uma vergonha parecida? Conta nos comentários!",
+      "gap": 0.08
+    }
+  ]
+}

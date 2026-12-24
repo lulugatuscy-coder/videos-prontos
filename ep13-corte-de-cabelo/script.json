@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A Dona Jurema disse a frase mais perigosa do planeta: Tira só as pontinhas!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O problema? Quem estava com a tesoura era o Dudu substituindo o barbeiro.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "No primeiro clique ele disse: Ops, ficou meio torto… deixa eu igualar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Igualou de um lado, igualou do outro… e o cabelo foi diminuindo em câmera rápida!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Quando o Dudu virou o espelho, a Dona Jurema ficou igualzinho ao Seu Zé!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Ela deu um grito que acordou o quarteirão inteiro e o porteiro Beto quase caiu.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "A Dona Marlene começou a rir mas disfarçou: Ficou… bem moderno, amiga!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O Breno postou foto e escreveu: O novo corte tendência de Paris chegou na vila!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Em uma hora, metade da rua tava na fila pedindo exatamente o mesmo corte!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Até o fiscal Seu Moura apareceu pra fazer a franja na régua.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Hoje a Dona Jurema finge que foi ideia dela… e o Dudu cobra o dobro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Você já saiu chorando do cabeleireiro? Comenta aqui embaixo!",
+      "gap": 0.08
+    }
+  ]
+}
