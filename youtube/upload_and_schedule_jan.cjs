@@ -33,6 +33,14 @@ const QUEUE = [
   'ep24-plantao-do-barulho',
   'ep25-amigo-secreto-ruim',
   'ep26-podcast-do-bairro',
+  'ep27-heranca-da-avo',
+  'ep28-segredo-do-porteiro',
+  'ep29-marmita-trocada',
+  'ep30-falso-milionario',
+  'ep31-apagao-no-predio',
+  'ep32-promessa-do-campeonato',
+  'ep33-mentira-da-viagem',
+  'ep34-restaurante-secreto',
 ];
 
 async function setContentEditable(p, sel, text) {
@@ -65,7 +73,7 @@ async function pickJanDay(p, dayStr) {
       return (el.innerText || '').trim() === d;
     });
     if (!matching.length) return { ok: false, count: 0, totalDays: all.length };
-    const target = matching[0];
+    const target = matching.length >= 3 ? matching[1] : matching[0];
     target.scrollIntoView({ block: 'center' });
     target.click();
     return { ok: true, count: matching.length };
@@ -117,18 +125,19 @@ async function main() {
     const fileInput = await p.waitForSelector('input[type="file"]', { timeout: 15000 });
     await fileInput.uploadFile(videoPath);
 
-    // Espera detalhes OU detecta limite diário
+    // Espera detalhes OU detecta limite diário (YouTube exibe o banner sobre o form!)
     let limitHit = false;
+    await sleep(3500);
+    const bodyAfterUpload = await p.evaluate(() => document.body.innerText || '');
+    if (/limite diário de envios|o limite diário|daily upload limit|alcançou o limite/i.test(bodyAfterUpload)) {
+      console.log('  [LIMITE DIÁRIO ATINGIDO] Parando imediatamente — faça a verificação única no Studio ou aguarde 24h.');
+      break;
+    }
     try {
       await p.waitForSelector('#title-textarea #textbox', { visible: true, timeout: 25000 });
     } catch {
-      const bodyTxt = await p.evaluate(() => document.body.innerText || '');
-      if (/limite diário|daily upload limit|alcançou o limite/i.test(bodyTxt)) {
-        console.log('  [LIMITE DIÁRIO ATINGIDO] Parando de forma limpa.');
-        limitHit = true;
-      } else {
-        console.log('  [ERRO] Formulário não abriu.');
-      }
+      console.log('  [ERRO] Formulário não abriu.');
+      continue;
     }
     if (limitHit) break;
     await sleep(1000);
@@ -194,13 +203,28 @@ async function main() {
       await sleep(700);
     }
 
-    const doneTxt = await p.evaluate(() => (document.querySelector('#done-button')?.innerText || '').trim());
-    console.log('  Botão final:', doneTxt);
-    await p.evaluate(() => {
+    const doneState = await p.evaluate(() => {
       const d = document.querySelector('#done-button');
-      if (d && !d.hasAttribute('disabled')) d.click();
+      if (!d) return { ok: false, reason: 'missing' };
+      const inner = d.querySelector('button');
+      const disabled = d.hasAttribute('disabled') || d.getAttribute('aria-disabled') === 'true' || (inner && inner.disabled);
+      if (disabled) return { ok: false, reason: 'disabled', text: (d.innerText || '').trim() };
+      d.click();
+      return { ok: true, text: (d.innerText || '').trim() };
     });
-    await sleep(3000);
+    console.log('  Botão final:', JSON.stringify(doneState));
+    if (!doneState.ok) {
+      console.log(`  [ERRO] #done-button não disparou (${doneState.reason}). Parando sem falso positivo.`);
+      break;
+    }
+    await sleep(4000);
+
+    // Verifica se apareceu erro de limite ou confirmação real
+    const confirmTxt = await p.evaluate(() => document.body.innerText || '').catch(() => '');
+    if (/limite diário de envios|o limite diário|daily upload limit/i.test(confirmTxt)) {
+      console.log('  [LIMITE DIÁRIO ATINGIDO] Vídeo não foi salvo.');
+      break;
+    }
 
     // Aguarda upload terminar
     const t0 = Date.now();

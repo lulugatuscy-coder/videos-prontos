@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Faltava um minuto pra acabar a final da quadra e o time do Léo tava perdendo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O Léo era o menor do campo — e nunca tinha feito um gol na vida inteira.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Os rivais já tavam comemorando o troféu antes mesmo do apito final.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Aí a Vó Rosa gritou da arquibancada: Vai Léo! Eu prometo brigadeiro se você chutar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O Tiago roubou a bola, driblou dois e tocou redondinha no pé do Léo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Gol aberto! Só faltava empurrar… o bairro inteiro prendeu a respiração!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Léo fechou o olho e chutou com toda força — direto na trave!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Todo mundo colocou a mão na cabeça… mas a bola voltou altinha pro lado.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Do nada, o Caramelo pulou feliz achando que era petisco… e cabeceou pro gol!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O fiscal Seu Moura apitou o fim: O gol tá valendo! É gol do cachorro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O bairro invadiu a quadra carregando o Léo e o Caramelo no ombro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Na comemoração teve brigadeiro em dobro e medalha de ouro pro craque de quatro patas!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "O Léo nunca mais teve medo de tentar — nem quando a bola vai na trave.",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Qual foi o gol mais inacreditável que você já viu? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

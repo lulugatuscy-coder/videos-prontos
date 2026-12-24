@@ -1,0 +1,81 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A Dona Marlene queria fazer inveja na rival… e fingiu que viajou pra Paris!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Ela colocou boina, pegou um pão francês velho e imprimiu uma torre na parede!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Postou na hora com a legenda: Bom dia direto de Paris, amores! Sofre quem pode!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Em dez minutos, o grupo do bairro tava explodindo de elogios e inveja.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Só uma pessoa desconfiou na hora: a Dona Jurema!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Ela chamou o fotógrafo Rafa pra analisar a foto igual perito criminal!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Deram zoom de duzentos por cento bem no reflexo da colher de café!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Lá no fundo aparecia certinho: um pote de margarina e o ventilador quebrado!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "E pior: o Seu Zé passou no vidro da janela carregando um saco de pão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "A Dona Jurema mandou o print no grupo: Paris mudou muito, tá até vendendo pão quente!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "A Dona Marlene ficou roxa de vergonha e trancou a porta por duas horas.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Aí a Vó Rosa subiu levando café: Não precisa ir pra longe pra tirar foto bonita!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Elas acabaram tirando foto juntas na laje — e foi a foto com mais curtidas do ano!",
+      "gap": 0.08
+    },
+    {
+      "id": "l14",
+      "text": "Você já pegou alguém numa mentira engraçada na internet? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}
