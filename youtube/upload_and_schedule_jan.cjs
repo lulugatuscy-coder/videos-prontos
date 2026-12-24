@@ -55,15 +55,13 @@ async function setContentEditable(p, sel, text) {
 async function pickJanDay(p, dayStr) {
   const dp = await p.waitForSelector('#datepicker-trigger', { visible: true, timeout: 12000 });
   const before = await p.evaluate(() => document.querySelector('#datepicker-trigger')?.innerText?.trim());
-  await dp.click();
-  await sleep(900);
-
-  // Avança para janeiro/2027 se o calendário estiver mostrando dezembro/2026
   await p.evaluate(() => {
     const dpEl = document.querySelector('#datepicker-trigger');
-    if (dpEl) { dpEl.scrollIntoView({ block: 'center' }); dpEl.click(); }
+    if (dpEl) { dpEl.scrollIntoView({ block: 'center' }); }
   });
-  await sleep(1200);
+  await dp.click();
+  await p.waitForSelector('span.calendar-day', { visible: true, timeout: 8000 }).catch(() => {});
+  await sleep(700);
   const picked = await p.evaluate((d) => {
     const all = Array.from(document.querySelectorAll('span.calendar-day, .calendar-day, button[class*="day"]'));
     const matching = all.filter((el) => {
@@ -82,7 +80,8 @@ async function pickJanDay(p, dayStr) {
   await sleep(800);
   const after = await p.evaluate(() => document.querySelector('#datepicker-trigger')?.innerText?.trim());
   console.log(`  Calendário: "${before}" -> "${after}" (${JSON.stringify(picked)})`);
-  return (after || '').includes('jan') && (after || '').includes(dayStr);
+  const re = new RegExp(`\\b${dayStr}\\s+de\\s+jan\\.?\\s+de\\s+2027\\b`, 'i');
+  return re.test(after || '');
 }
 
 async function main() {
@@ -94,6 +93,7 @@ async function main() {
     executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
     userDataDir: path.join(os.homedir(), '.config/conversa-fiada-yt/chrome-profile'),
     defaultViewport: { width: 1366, height: 900 },
+    protocolTimeout: 60000,
   });
   const p = (await b.pages())[0] || (await b.newPage());
   p.setDefaultTimeout(25000);
