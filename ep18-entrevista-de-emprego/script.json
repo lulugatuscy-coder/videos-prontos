@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Dudu confundiu o horário e chegou na entrevista de emprego de chinelo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Todos os outros candidatos tavam de terno caro e inglês fluente.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "A chefe Dona Jurema olhou de cima a baixo e já foi preparando o não.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Primeira pergunta: Qual é o seu maior defeito profissional?",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Dudu respondeu direto: Não sei mentir e trabalho mais rápido quando tem lanche!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Segunda pergunta: Onde você se vê daqui a cinco anos?",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Ele olhou sério: Sentado nessa cadeira aí… ou na padaria do Seu Zé!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O Tiago quase engasgou. A Dona Marlene achou que ele ia ser expulso.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Mas a Dona Jurema caiu na gargalhada: Pelo menos você não decorou resposta da internet!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Ele resolveu três problemas da loja em dez minutos só no improviso.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Hoje o uniforme oficial do trabalho inclui sexta-feira de chinelo liberada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Qual foi a resposta mais sincera que você já deu? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

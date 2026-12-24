@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Léo viu uma receita na internet e tentou fazer ovo no micro-ondas.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O vídeo dizia um minuto… mas o Léo apertou um zero a mais sem querer!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Ele saiu pra ver desenho e deixou a cozinha inteira por conta própria.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "No minuto quatro o micro-ondas começou a tremer igual foguete da NASA.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Quando deu o bipe final… um estrondo acordou até o porteiro no térreo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Abriram a cozinha e parecia cena de filme de ficção científica.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O ovo tinha pintado as quatro paredes, o teto e até o relógio.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "A Dona Jurema entrou achando que era exposição de galeria chique.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O Breno já avaliou o teto em duzentos mil reais na live.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "A Vó Rosa respirou fundo e pegou o balde: Arte moderna é limpar tudo agora!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Hoje o Léo só tem permissão pra mexer em gelatina pronta.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Qual foi o maior desastre seu na cozinha? Conta aqui embaixo!",
+      "gap": 0.08
+    }
+  ]
+}

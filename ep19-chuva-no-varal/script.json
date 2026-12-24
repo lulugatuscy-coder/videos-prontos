@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Bastou cair um único pingo de chuva pro prédio inteiro entrar em alerta vermelho!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "A Vó Rosa tocou o apito oficial: Corre que vai molhar o lençol branco!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O porteiro Beto começou a narrar a prova como final olímpica de cem metros!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Dona Marlene largou a xícara e saltou dois sofás em velocidade recorde.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Seu Zé recolheu oito camisas com uma mão só e o pregador na boca.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Dudu escorregou no sabão e virou um rolinho primavera de toalha.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Tiago tentou ajudar e acabou misturando todas as roupas dos quatro andares.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "A Dona Jurema gritava desesperada atrás de uma blusa de seda.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Em vinte e oito segundos tava todo mundo dentro de casa suando de cansaço…",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Aí todo mundo olhou pela janela… e o sol abriu mais forte do que antes!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Era só uma nuvem boba e o Caramelo rindo da correria no quintal.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Qual seu recorde pra recolher roupa no varal? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

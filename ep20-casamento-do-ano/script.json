@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A Dona Marlene organizou o casamento mais chique da história do bairro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Tinha tapete vermelho, violino ao vivo e até fonte de chocolate.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Chegou a hora sagrada: todo mundo correu pro fundo pra pegar o buquê!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "A Dona Jurema já tava de luva e posição de goleira pra garantir.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O Dudu entrou na disputa só pra revender as flores depois.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A noiva virou de costas, contou até três… e jogou o buquê lá no alto!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O buquê bateu no ventilador, quicou no lustre e voou pela praça…",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Quando finalmente caiu… aterrissou direto na boca do Caramelo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O bairro inteiro congelou — e depois explodiu em gargalhada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O fiscal Seu Moura decretou oficial: Agora o Caramelo tem que casar primeiro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Ele já escolheu a noiva: uma salsicha gigante da mesa de frios.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Qual foi a cena mais engraçada de casamento que você já viu? Comenta!",
+      "gap": 0.08
+    }
+  ]
+}
