@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Breno e o Rafa abriram o primeiro podcast oficial do bairro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Compraram luz neon, microfone gigante e mesa preta igual estúdio famoso.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O primeiro episódio com o Tiago deu apenas oito visualizações.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O segundo com a Dona Jurema falando de etiqueta deu seis!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Na hora do terceiro episódio, o convidado faltou e o estúdio ficou vazio.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Foi aí que o Caramelo entrou andando devagar e subiu na cadeira principal!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Breno começou a fazer perguntas sérias: Qual seu segredo pra ser tão amado?",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O Caramelo só deu um bocejo bem alto e abanou o rabo pro microfone.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Em vinte e quatro horas, o corte viralizou e bateu cinco milhões de views!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Todo mundo queria patrocinar: até o Seu Zé fechou propaganda de pão quente!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Hoje o podcast se chama Conversa Fiada — e o Caramelo é o apresentador fixo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Se inscreve no canal pra não perder o próximo episódio do bairro!",
+      "gap": 0.08
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O porteiro Beto prometeu que ia fechar o olho só dois minutinhos no ônibus.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Ele tava cansado depois do turno inteiro cuidando da portaria.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Quando finalmente abriu o olho… a paisagem era só mato e vaca!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Tinha passado trinta e oito pontos e ido parar no fim da linha!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O celular tava com dois por cento de bateria e sem crédito nenhum.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "No último segundo ele mandou um áudio pro grupo: Me perdi no mapa!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O bairro inteiro montou operação de resgate de madrugada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Quando encontraram o Beto na rodoviária, ele tava comendo pastel com uma senhora.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Disse que o pastel dali era tão bom que quase comprou passagem pra voltar.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Agora o Beto coloca quatro alarmes antes de encostar a cabeça no vidro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "E toda sexta o Caramelo acorda ele só por segurança.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Você já passou do ponto dormindo no ônibus? Conta aqui!",
+      "gap": 0.08
+    }
+  ]
+}

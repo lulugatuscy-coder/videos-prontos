@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Alguém ligou pra pizzaria do Seu Zé pedindo cinco pizzas gigantes de madrugada.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O Dudu já ria no telefone achando que era o melhor trote do ano.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O endereço falso que ele passou? A porta do fiscal Seu Moura!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Só que o Seu Zé reconheceu a risada do Dudu pelo telefone na hora!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Em vez de cancelar, o Seu Zé montou uma armadilha brilhante.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Ele colocou a conta exata no nome do Dudu e entregou pro fiscal mesmo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Quando o Seu Moura abriu a porta, achou que tinha ganhado sorteio!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Aí o Seu Moura leu o bilhete na tampa: Cortesia paga pelo Dudu!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "No dia seguinte o fiscal bateu na porta do Dudu com a notinha.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O Dudu teve que lavar louça na pizzaria o mês inteiro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O Caramelo ganhou a borda e nunca mais ninguém passou trote no Seu Zé.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Já passou ou caiu em trote de pizza? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

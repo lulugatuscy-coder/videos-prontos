@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O fiscal Seu Moura instalou um detector de barulho com sirene no corredor!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "A regra era clara: passou de quarenta decibéis depois das dez, multa na hora!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O pessoal começou a andar na ponta do pé e sussurrar até pra pedir sal.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Tiago assistia futebol sem som só comemorando no mudo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "A Dona Marlene derrubou uma colher e quase foi presa.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Mas à meia-noite em ponto… a sirene disparou no volume máximo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O prédio inteiro saiu no corredor procurando o responsável pelo estrondo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "O medidor marcava noventa e oito decibéis — bem na porta do Seu Moura!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Não era festa nem som alto. Era o ronco turbo do próprio fiscal!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "No café da manhã, o Dudu entregou uma multa oficial pro Seu Moura.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O detector foi desligado no mesmo dia e o pagode voltou pro domingo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Você conhece alguém que ronca alto assim? Marca ou comenta!",
+      "gap": 0.08
+    }
+  ]
+}

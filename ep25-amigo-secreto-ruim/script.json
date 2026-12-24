@@ -1,0 +1,71 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O bairro fez amigo secreto com regra sagrada: presente de no mínimo cinquenta reais!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "A Vó Rosa deu uma caixa linda. O Tiago deu perfume importado.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "A Dona Jurema tava sorrindo esperando uma bolsa de marca.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Aí chegou a vez do Dudu dizer a pista: É elegante, combina com tudo e anda junto!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "A Dona Jurema rasgou o papel colorido cheia de emoção…",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "E encontrou um único pé de chinelo velho com um laço vermelho amarrado!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O silêncio durou três segundos até o Seu Zé quase cair de tanto rir.",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Dudu se defendeu: O outro pé eu dou no Natal do ano que vem!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Mas a Dona Jurema não perdoou e trocou na hora pelo presente do fiscal.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "No fim, o Caramelo adorou o chinelo e saiu correndo feliz pelo salão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "E o Dudu foi oficialmente proibido de participar de qualquer sorteio até 2030!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Qual foi o pior presente que você já ganhou no amigo secreto? Comenta!",
+      "gap": 0.08
+    }
+  ]
+}
