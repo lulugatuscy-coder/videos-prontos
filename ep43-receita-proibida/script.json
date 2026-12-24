@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Breno abriu uma barraquinha chique bem na frente do Seu Zé: Pastel tradicional já era!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Cobrou trinta e oito reais num pastel minúsculo com uma folhinha verde por cima.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Seu Zé nem discutiu. Só ligou o óleo quentinho e deixou o cheiro fazer o serviço.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Na primeira hora, a fila do Breno durou só três fotos pro Instagram… e ninguém repetiu.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Na segunda hora, o próprio Breno já tava com a barriga roncando igual um motor velho.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Às oito da noite, apareceu um sujeito de casaco grande, boné baixo e voz grossa na barraca do Seu Zé.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O misterioso sussurrou: Me vê dois de carne com queijo bem caprichado e rápido!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Na primeira mordida, ele fechou os olhos de felicidade… e o boné escorregou no chão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "A Dona Jurema já apontou o celular: Olha o chef gourmet comendo pastel de oito reais!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O Breno ia fugir, mas engoliu o pastel e admitiu rindo: Não tem jeito… o seu é o melhor!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "No dia seguinte, os dois juntaram as barracas: pastel gigante do Zé com o marketing do Breno!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "A fila virou o quarteirão inteiro e o Caramelo virou provador oficial da massa.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Pastel de carne com queijo ou de pizza? Qual é o rei absoluto da feira? Comenta!",
+      "gap": 0.08
+    }
+  ]
+}

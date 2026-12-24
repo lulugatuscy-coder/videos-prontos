@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Pra pagar a conta de luz, o Dudu teve uma ideia genial: alugar o próprio quarto por aplicativo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Apareceu um hóspede com nome chique: Johnny Smith, vindo de bem longe buscando paz absoluta.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Dudu arrumou até sabonete de hotel e dormiu feliz da vida na cadeira da portaria.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "No dia seguinte, o bairro inteiro ficou curioso pra conhecer o famoso gringo do terceiro andar.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Quando o hóspede abriu a porta de óculos escuros e chapéu… o Seu Zé quase deixou o café cair!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O gringo sussurrou com sotaque terrível: Hi, good morning… mas aí espirrou alto e falou Saúde!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "A Vó Rosa tirou o chapéu dele na hora e gritou: Esse é o Tiago do quarto andar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Todo mundo congelou olhando pro Tiago de meia e chinelo no meio da rua.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O Tiago confessou chorando: Minha sogra veio passar o feriado! Eu só precisava de silêncio!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O prédio inteiro começou a rir… e a Dona Jurema já pediu o link pra reservar a semana seguinte!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O Dudu não perdeu tempo: subiu o preço e ainda cobrou taxa extra pelo café do Seu Zé!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Até o Caramelo virou recepcionista oficial e ganhou petisco por cada reserva fechada.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Você pagaria pra fugir de visita em casa? Marca aqui quem faria isso! Comenta!",
+      "gap": 0.08
+    }
+  ]
+}

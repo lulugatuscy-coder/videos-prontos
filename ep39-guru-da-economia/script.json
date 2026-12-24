@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Breno abriu uma palestra grátis na praça: Se você toma café todo dia, nunca vai ficar rico!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Ele riscou a coxinha do Seu Zé do quadro e chamou de inimiga do patrimônio líquido!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O Seu Zé só cruzou os braços rindo: Hum… deixa a vida responder esse menino.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Os vizinhos começaram a cortar tudo com medo de continuar pobre pro resto da vida.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "No grande final da palestra, o Breno espelhou o celular no telão pra mostrar seu aplicativo de gastos.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Só que ele abriu a aba errada… e apareceu a fatura inteira do mês direto em tela cheia!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Novecentos reais de lanche! Trezentos de sobremesa! E vinte e oito entregas só nessa semana!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "No exato segundo, buzinou um entregador lá na frente gritando: Breno! Seu combo triplo chegou!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O Breno ficou da cor de um tomate tentando desligar o cabo do projetor com o pé.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "A Dona Jurema aplaudiu rindo: Já pode cancelar o curso e pedir reembolso do meu café!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "A rua inteira saiu da palestra direto pro balcão do Seu Zé comprar coxinha dobrada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "E o Breno? Dividiu uma batata frita com o Caramelo e nunca mais falou mal de café.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Qual gasto 'bobo' você NÃO abre mão nem se ficar milionário? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Léo cometeu o pior erro da humanidade: deu um espirro e foi pesquisar os sintomas na internet!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "No primeiro site já tava tudo tranquilo. No terceiro… ele descobriu que tinha três horas de vida!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Ele correu pra sala com uma manta na cabeça e começou a ditar o testamento pro Dudu.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Deixo meu videogame pro Tiago, minhas moedas pro Seu Zé… e o controle da TV pro Caramelo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Em dez minutos o bairro inteiro apareceu na porta levando chá de camomila e caldo quente.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A Dona Jurema até perdoou uma dívida antiga achando que era despedida mesmo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Léo respirou fundo pra dar as últimas palavras… e deu outro espirro gigante!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "A Vó Rosa cheirou o ar e apontou direto pro corredor: Que cheiro doce é esse aí, gente?",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "A Dona Marlene entrou feliz da vida borrifando meio litro de perfume de flor importada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O diagnóstico saiu em dois segundos: não era doença rara nenhuma. Era só alergia!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O Léo abriu a janela, melhorou na hora — mas tentou pegar o videogame de volta!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "O Caramelo sentou em cima do controle da TV e disse com o olhar: Promessa é dívida!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Você já pesquisou um sintoma simples e saiu achando que ia morrer? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

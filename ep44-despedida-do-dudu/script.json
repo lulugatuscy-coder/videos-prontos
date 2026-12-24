@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Dudu anunciou que ia mudar de cidade pra um emprego novo — e achou que ninguém ia ligar.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "A Dona Jurema só disse: Ah, que bom, menos barulho na rua! E voltou pro salão.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O fiscal Seu Moura deu um aperto de mão seco: Boa viagem, rapaz. Segue as regras lá!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Dudu pegou a mala com um nó na garganta e pensou: Sete anos aqui e ninguém nem se importou.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Só que quando ele chegou no ponto do ônibus, achou estranho: a mala tava muito pesada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Ele abriu o zíper devagarinho — e congelou olhando o que tinham colocado lá dentro em segredo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Tinha um pote de doce da Vó Rosa, café moído do Seu Zé e um cachecol novo da Dona Jurema!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "No fundo tinha um envelope do fiscal com a frase: Se der saudade, a passagem de volta tá paga!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "E em cima de tudo… uma foto gigante do Caramelo com uma patinha carimbada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Nessa hora o Dudu não segurou mais o choro no meio da calçada inteira.",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O ônibus buzinou duas vezes — e ele sorriu secando o rosto: Vou vencer e volto logo, família!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Por trás da janela do ônibus, o prédio inteiro finalmente apareceu acenando com lenço branco.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Qual vizinho ou amigo fez você se sentir em casa de verdade? Marca ou comenta o nome aqui!",
+      "gap": 0.08
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Uma equipe de TV parou três carros na rua pra gravar a cena mais cara de uma novela!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Só tinha um problema: o ator principal atrasou no trânsito e o diretor tava surtando!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O porteiro Beto passou de boné varrendo a calçada bem na frente da câmera principal.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "A assistente gritou: Achei! Que postura natural! Coloquem o terno nele agora!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Antes do Beto explicar qualquer coisa, já tinham arrumado cabelo, paletó e microfone nele!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O diretor mandou: Ação! O Beto congelou… e simplesmente entregou a melhor atuação da vida dele!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Falou com calma, olhou pra câmera e até piscou no final! A equipe inteira bateu palma!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Cinco minutos depois o ator famoso chegou correndo — e ninguém queria mais ele na cena!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O diretor chamou o Beto no canto e assinou o papel: Pode ficar com a fala e com o cachê!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Na hora que a novela passou na TV, o bairro inteiro lotou a portaria pedindo autógrafo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "O Beto continuou abrindo o portão do mesmo jeito… só que agora com um sorriso de cinema.",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "E o Caramelo? Apareceu no fundo da cena e já fechou comercial de ração.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Quem do seu bairro merecia virar astro de novela? Comenta aí!",
+      "gap": 0.08
+    }
+  ]
+}

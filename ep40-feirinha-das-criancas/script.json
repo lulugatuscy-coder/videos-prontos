@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "No sábado mais quente do ano, o prédio abriu uma feirinha de usados: nada acima de dez reais!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Tinha livro velho, xícara sem pires, abajur torto e ninguém comprando nada de tanto calor.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Até que a Dona Jurema colocou na mesa um ventilador amarelo de mil novecentos e noventa!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O fiscal riu: Isso aí nem gira! Ela ligou na tomada… e veio um furacão gelado!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "O cabelo do Tiago voou pra trás e o silêncio da praça virou olho brilhando na hora!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O Dudu gritou: Pago dez! O Léo rebateu: Pago quinze e mais um suco! O fiscal ofereceu vinte!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Em dois minutos a regra de dez reais morreu — o lance já tava em oitenta e um bolo de cenoura!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "A Dona Jurema só sorria com a mão no plugue esperando subir mais um pouco.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "Quando o lance bateu cento e vinte… ninguém viu quem venceu de verdade!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O Caramelo deitou bem na frente do ventilador, dormiu roncando e não deixou ninguém chegar perto!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Todo mundo respeitou a lei do bairro: cachorro dormindo no fresco não se incomoda!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "No fim, deixaram o ventilador ligado no meio da praça pra rua inteira dividir o vento.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Qual é a coisa mais antiga da sua casa que ainda funciona melhor que nova? Comenta!",
+      "gap": 0.08
+    }
+  ]
+}

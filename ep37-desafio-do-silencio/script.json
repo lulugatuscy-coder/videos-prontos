@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O fiscal Seu Moura chegou com quinhentos reais na mão: Desafio vocês a ficar vinte e quatro horas sem fofoca!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "A regra era simples: zero comentário sobre vizinho, zero áudio no grupo e zero olhar pela fresta!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "A Vó Rosa aceitou na hora: Pode separar o dinheiro que amanhã a gente faz churrasco!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Nas primeiras seis horas, o prédio parecia uma biblioteca. Ninguém dava nem bom dia direito!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Com doze horas, a Dona Jurema começou a suar frio segurando uma notícia fresquinha.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Com dezoito horas, o Dudu ficou mudo só fazendo mímica desesperada no corredor.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O relógio bateu vinte e três horas e cinquenta e nove minutos! O prêmio já tava quase no bolso!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Foi aí que passou um carro novinho e alguém deixou a porta do elevador aberta.",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O prédio inteiro segurou o ar — mas o próprio Seu Moura não aguentou e soltou bem alto:",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Vocês viram o carro do síndico antigo?! Dizem que ele vendeu o apartamento escondido ontem!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "A Vó Rosa apontou pro cronômetro com o maior sorriso da vida: Faltavam dez segundos, Moura!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "O dinheiro virou pastel pra rua inteira — e todo mundo pôde fofocar em dobro!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Você aguentaria 24h sem nenhuma fofoca? Marca quem não dura nem 10 minutos! Comenta!",
+      "gap": 0.08
+    }
+  ]
+}

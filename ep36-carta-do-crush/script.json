@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O Tiago entrou no elevador e achou um bilhete dobrado escrito: Não consigo parar de pensar no seu calor!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Lá embaixo dizia: Hoje às seis na praça, traz aquele segredo que só você sabe fazer!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O coração dele disparou! Finalmente alguém no prédio tinha notado o charme dele!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "O Dudu ajudou a escolher camisa passada, perfume forte e até um buquê gigante de flores.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Às seis em ponto, o Tiago sentou no banco da praça fazendo pose de capa de novela.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "A Dona Marlene chegou apressada, olhou pro buquê, sorriu e disse: Ai, que fofo você lembrar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Tiago ia até ajoelhar… quando o Seu Zé saiu da padaria com uma forma fumegante na mão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "A Dona Marlene nem olhou pro Tiago: Zé! Eu sonhei o dia inteiro com esse pão de queijo quentinho!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O bilhete era sobre o forno quente da padaria e o segredo era a receita do queijo minas!",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "O bairro inteiro que tava espiando da janela caiu na gargalhada ao mesmo tempo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "Com pena, o Seu Zé deu o maior pão de queijo pro Tiago e disse: Pelo menos o perfume tá bom!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "O Tiago saiu mastigando triste… mas o Caramelo adorou as flores e virou fã dele.",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Você já passou vergonha por entender um recado errado? Conta aqui nos comentários!",
+      "gap": 0.08
+    }
+  ]
+}

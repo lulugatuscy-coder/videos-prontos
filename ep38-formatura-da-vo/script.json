@@ -1,0 +1,76 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.07,
+  "tail": 0.4,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Durante um ano inteiro, a Vó Rosa saía toda noite às sete de bolsa fechada e não dizia pra onde!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "O Dudu já inventou a teoria: Tenho certeza que ela comanda um bingo secreto na avenida!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "A Dona Jurema apostou que era encontro romântico com um empresário misterioso.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Numa sexta de chuva, a Vó Rosa pediu uma roupa especial pro seu Zé ajudar a passar.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Preocupados, seis vizinhos resolveram seguir ela bem de longe até o fim do quarteirão.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Ela não parou em bar nenhum. Não parou em salão. Ela entrou pela porta de uma escola iluminada!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O bairro espiou pelo vidro do auditório — e viu a Vó Rosa subindo ao palco de beca e chapéu!",
+      "gap": 0.08
+    },
+    {
+      "id": "l08",
+      "text": "Aos setenta e quatro anos, ela voltou a estudar escondida pra terminar o ensino médio!",
+      "gap": 0.08
+    },
+    {
+      "id": "l09",
+      "text": "O fiscal Seu Moura foi o primeiro a enxugar a lágrima no canto do olho.",
+      "gap": 0.08
+    },
+    {
+      "id": "l10",
+      "text": "Quando chamaram o nome dela, os seis vizinhos gritaram mais alto que a plateia inteira!",
+      "gap": 0.08
+    },
+    {
+      "id": "l11",
+      "text": "A Vó Rosa levantou o diploma rindo: Achavam que eu tava no bingo, né? Tava estudando!",
+      "gap": 0.08
+    },
+    {
+      "id": "l12",
+      "text": "Na volta, a rua inteira fez um bolo escrito Parabéns, Formanda — e até o Caramelo usou gravata!",
+      "gap": 0.08
+    },
+    {
+      "id": "l13",
+      "text": "Nunca é tarde pra realizar um sonho! Deixa um coração aqui pra Vó Rosa nos comentários!",
+      "gap": 0.08
+    }
+  ]
+}
