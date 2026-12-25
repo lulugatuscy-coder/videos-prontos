@@ -1,0 +1,46 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.08,
+  "tail": 0.35,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "No primeiro encontro, ela pediu água com gás e pão. Ele riu… e chamou o garçom.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Pode trazer o prato mais caro da casa. A moça aqui tá economizando!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Tudo bem, Tiago. Eu só queria ver como você trata alguém que parece simples.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Quando o garçom trouxe a conta, baixou a cabeça e falou baixinho pra ela.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Dona Camila, cancelo mesmo o desconto de sócia que ele usa toda sexta?",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Ela era dona de metade do restaurante. E pagou só o pão dela.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Quem passou mais vergonha nessa história: ele ou ela por testar?",
+      "gap": 0.08
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Numa terça-feira comum de dezembro, todo morador do Edifício Primavera abriu a porta e encontrou o mesmo envelope branco embaixo do tapete. Dentro dele havia um boleto extra de cento e oitenta reais com vencimento pra sexta-feira.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "A descrição vinha bem pequena no rodapé, escrita em letra miúda: fundo emergencial de pintura e impermeabilização da fachada lateral do prédio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "Só existia um detalhe muito estranho que deixou todo mundo desconfiado logo no café da manhã: ninguém naquele prédio inteiro tinha visto um único pintor, um andaime ou sequer uma lata de tinta.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Em menos de cinco minutos, a Dona Jurema tirou uma foto nítida do boleto e jogou direto no grupo oficial com noventa e quatro moradores.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "O grupo explodiu em trezentas mensagens em menos de meia hora. Metade já dizia que era taxa abusiva. A outra metade jurava que tava pagando coisa inventada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Tiago abriu a calculadora na hora e mandou o cálculo cru no grupo: quarenta apartamentos multiplicado por cento e oitenta reais dava sete mil e duzentos reais entrando numa única manhã.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "E adivinha pra quem todo mundo apontou o dedo primeiro? Pro porteiro Beto, justamente porque ele tinha entregado os envelopes de porta em porta às seis da manhã.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "Beto tentou explicar que só cumpriu ordem e encontrou a pilha pronta em cima do balcão com um bilhete colado. Mas ninguém quis ouvir o lado dele.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Quanto mais o tempo passava sem nenhuma nota fiscal aparecer, mais o boato crescia no elevador. Já tinha morador dizendo que o Beto ia fugir com o dinheiro no fim do semana.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Foi só às três da tarde que a Vó Rosa pegou o boleto dela, limpou os óculos na barra da blusa e percebeu uma coisa que nenhum jovem no prédio tinha olhado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "O carimbo da administradora tava impresso ao contrário, com tinta borrada de impressora caseira. E o nome que aparecia no código Pix não era o do condomínio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "Quando Dudu simulou o pagamento no aplicativo do banco, o nome que apareceu na tela foi: Mega Som Automotivo e Eventos Limitada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Em vez de fazer barraco na portaria, Dudu e Rafa combinaram investigar o endereço da empresa antes de chamar a polícia ou acusar mais alguém inocente.",
+      "gap": 0.16
+    },
+    {
+      "id": "l14",
+      "text": "Os dois anotaram três pistas concretas num caderno: o número do CNPJ no Pix, o horário exato de impressão da folha e a gravação da câmera do estacionamento.",
+      "gap": 0.11
+    },
+    {
+      "id": "l15",
+      "text": "Às seis da tarde eles desceram do ônibus na rua indicada no cadastro. Esperavam um escritório comercial… mas encontraram apenas um lava-jato abandonado com portão enferrujado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l16",
+      "text": "O dono da borracharia vizinha contou tudo sem pensar duas vezes: o antigo dono do lava-jato tinha vendido o CNPJ parado pra um rapaz que gravava vídeos de finanças na internet.",
+      "gap": 0.11
+    },
+    {
+      "id": "l17",
+      "text": "Quando Dudu olhou a descrição da empresa na junta comercial, bateu frio na espinha: o endereço de correspondência ficava a dois quarteirões do próprio Edifício Primavera.",
+      "gap": 0.11
+    },
+    {
+      "id": "l18",
+      "text": "Eles subiram direto no estúdio improvisado do Breno. Ele tava no meio de uma transmissão ao vivo ensinando como fazer dinheiro fácil sem sair de casa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l19",
+      "text": "Dudu entrou sem bater e levantou o boleto falso bem na frente da lente. Em trinta segundos a transmissão despencou de mil pessoas pra apenas três curiosos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l20",
+      "text": "Breno desligou o microfone correndo, suou frio e trancou a porta dizendo que não sabia de golpe nenhum e que a polícia não podia prender quem só emprestou o Pix.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "Pressionado, ele confessou tudo: uma pessoa do próprio prédio ofereceu quinze por cento de comissão pra receber os pagamentos na conta dele e repassar em dinheiro vivo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Fazendo a conta rápida, Breno ficaria com mil e oitenta reais só por emprestar a conta. Os outros seis mil e cento e vinte voltavam pro mandante secreto.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Na mesma hora a ficha caiu pra todo mundo: Breno era só o intermediário covarde. O cérebro inteiro do esquema morava dentro do próprio Edifício Primavera.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Naquela noite ninguém perguntou mais sobre futebol ou novela. Todo mundo que entrava no elevador ficava desconfiado até da própria sombra.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "Oito da noite em ponto, salão de festas lotado até a porta. Cadeiras emprestadas da igreja, café forte na garrafa e ninguém disposto a sair sem o nome do culpado.",
+      "gap": 0.16
+    },
+    {
+      "id": "l26",
+      "text": "A síndica Madame Cláudia sentou na mesa principal, abriu o notebook com cara de quem não devia nada e anunciou que ia auditar todos os recibos com rigor.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Logo na primeira folha, o Seu Zé levantou a mão cansado. Ele tinha pago o boleto logo cedo tirando dinheiro do caixa da padaria porque teve medo da multa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Cláudia aproveitou o clima tenso pra virar a sala contra o Beto mais uma vez. Disse que era impossível alguém imprimir quarenta boletos sem a chave da portaria.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Foi exatamente nesse segundo que o Rafa levantou no fundo da sala e plugou o cabo do notebook no telão: a gravação da impressora às duas e dezessete da madrugada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "A imagem granulada mostrou o Beto trancando o balcão e indo pro banheiro no térreo. Três minutos depois, uma figura de casaco escuro entrou usando a chave mestra.",
+      "gap": 0.11
+    },
+    {
+      "id": "l31",
+      "text": "Só duas pessoas em todo o condomínio tinham cópia da chave mestra da sala da impressora: o próprio porteiro Beto e a síndica.",
+      "gap": 0.11
+    },
+    {
+      "id": "l32",
+      "text": "Rafa pausou a imagem e deu zoom máximo no punho direito da pessoa. Debaixo da manga escura brilhava um relógio dourado enorme com a pulseira riscada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l33",
+      "text": "Nenhum som se ouviu no salão inteiro. Lentamente, quarenta cabeças giraram na mesma direção, encarando o pulso esquerdo que a síndica escondia atrás da pasta.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "Como se o destino quisesse assinar a prova, o alarme das oito e meia tocou no pulso dela bem no meio do silêncio. Não tinha mais como negar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Cláudia afundou na cadeira e começou a chorar sem parar. Jurava que não roubou pra viajar nem comprar roupa: tentou cobrir um rombo que ela mesma escondeu por um ano.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "No ano anterior, ela tinha tirado quatorze mil reais da conta da pintura pra tentar dobrar tudo numa aposta absurda indicada por um conhecido.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "A aposta virou fumaça em duas semanas. E quando a auditoria anual chegou, ela inventou o boleto fantasma pra empurrar a dívida pro bolso dos vizinhos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l38",
+      "text": "Vó Rosa levantou primeiro e falou com voz calma, mas firme: perder dinheiro em erro já é grave; tentar destruir a reputação de um trabalhador honesto é imperdoável.",
+      "gap": 0.16
+    },
+    {
+      "id": "l39",
+      "text": "A assembleia inteira levantou pra aplaudir o Beto. Os moradores que acusaram ele de manhã formaram fila pra pedir desculpa pessoalmente na frente da família dele.",
+      "gap": 0.11
+    },
+    {
+      "id": "l40",
+      "text": "Cláudia assinou a renúncia ali mesmo, devolveu a chave mestra e entregou os extratos bancários com as mãos tremendo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l41",
+      "text": "Breno foi obrigado a devolver toda a comissão que pegou e ainda assinou um termo prometendo nunca mais misturar negócio com o dinheiro do condomínio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l42",
+      "text": "No sábado seguinte, Seu Zé montou uma mesa enorme de pão quente e café na entrada pra comemorar que a confiança do bairro tinha sido salva.",
+      "gap": 0.11
+    },
+    {
+      "id": "l43",
+      "text": "E aprovaram a regra de ouro: nenhum boleto acima de dez reais sai sem três assinaturas públicas, nota fiscal anexada e consulta no mural.",
+      "gap": 0.11
+    },
+    {
+      "id": "l44",
+      "text": "Agora eu quero saber a sua opinião sincera: se ela devolvesse cada centavo parcelado do próprio bolso, você aceitava o acordo ou chamava a polícia na mesma hora?",
+      "gap": 0.11
+    }
+  ]
+}

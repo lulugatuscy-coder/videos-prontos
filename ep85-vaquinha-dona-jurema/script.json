@@ -1,0 +1,46 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.08,
+  "tail": 0.35,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Todo mês, cinco vizinhos davam quarenta reais pra Dona Jurema sem recibo. Ninguém sabia pra quê.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Cheguei ontem e já peguei o esquema! Gravei tudo e vou expor na reunião.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Ele projetou o vídeo na parede e pediu explicação na frente de todo mundo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Se você perguntasse antes de gravar, eu tinha te mostrado esse caderno.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Cada centavo pagava o remédio do Seu Zé, que perdeu o emprego e tinha vergonha de pedir.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "No mesmo dia, o vídeo sumiu do ar. E a sala inteira saiu em silêncio.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "O Breno errou feio por investigar gravando ou fez certo em perguntar?",
+      "gap": 0.08
+    }
+  ]
+}

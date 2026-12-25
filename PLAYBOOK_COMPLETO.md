@@ -106,19 +106,28 @@ ffmpeg -i <out>/final.mp4 -af ebur128=peak=true -f null -
 *(Sempre reporte os números reais e honestos do Gate 2; nunca afirme ter ouvido o áudio de ouvido.)*
 
 ### Passo E — Estrutura limpa no GitHub (`videos-prontos`)
-Cada pasta `epXX-<slug>/` guarda **apenas**:
-- `final.mp4`
-- `showcase.jpg`
-- `reaction_sheet.jpg`
+**Regra atualizada (`25/12/2026`):** **NÃO subir mais `.mp4` para o GitHub.** Cada pasta `longform/<slug>/` guarda **apenas**:
+- `thumb.jpg` (`1280×720`)
+- `storyboard.jpg` (grid de QA)
 - `script.json`
 - `meta.json`
 
-Push para o GitHub (arquivos de vídeo grandes):
+Os arquivos `.mp4` e caches de áudio são apagados localmente logo após confirmação do upload no YouTube Studio.
+
+Push leve para o GitHub:
 ```bash
-git -C ~/videos-prontos add epXX-<slug> README.md
-git -C ~/videos-prontos commit -m "Add epXX-<slug>"
-git -C ~/videos-prontos -c http.postBuffer=524288000 -c http.version=HTTP/1.1 push origin main
+git -C ~/videos-prontos add README.md PLAYBOOK_COMPLETO.md .gitignore longform/
+git -C ~/videos-prontos commit -m "Add long-form scripts, thumbs, and metadata (no MP4)"
+git -C ~/videos-prontos push origin main
 ```
+
+### Motor 16:9 (`longform-15`)
+- Engine: `~/video-dark-kit/projects/longform-15/shared/longform_engine.html` (`1920×1080 @ 24fps`, `crf 24`)
+- Renderizador: `~/video-dark-kit/scripts/render-16x9.cjs`
+- Thumbnail `1280×720`: `~/video-dark-kit/projects/longform-15/shared/thumb_engine.html`
+- Voz oficial (igual `ep01`): `edge-tts` (`pt-BR-AntonioNeural`, **`pitch="+20Hz"`**, **`rate="+18%"`**)
+- Multi-estilo: `character-acting`, `editorial-motion`, `sketch-notebook`, `collage-25d`, `spatial-3d`
+- Cadência long-form: `1` a cada `2` dias às `19:00` BRT (`26/12/2026` → `23/01/2027`).
 
 ---
 

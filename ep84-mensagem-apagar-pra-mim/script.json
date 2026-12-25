@@ -1,0 +1,46 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.08,
+  "tail": 0.35,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O áudio era pro marido. Caiu direto no grupo com noventa e quatro vizinhos.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Não aguentei essa lasanha aguada da festa, amor! Nem sei quem teve coragem de fazer!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Ela tremeu, segurou o dedo pra apagar… e clicou em apagar só pra mim.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Três segundos depois, apareceu digitando… da única pessoa que ela não podia ofender.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Oi querida, fui eu que fiz. E amanhã a gente revisa seu aumento na reunião.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "O grupo ficou três dias inteiros sem uma única figurinha.",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Nessa situação, você pedia desculpa no grupo ou mudava de prédio?",
+      "gap": 0.08
+    }
+  ]
+}

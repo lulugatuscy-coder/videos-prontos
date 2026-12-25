@@ -4,3 +4,8 @@ token*.json
 *.pem
 *.key
 .env
+
+# Regra 25/12/2026: não subir mais vídeos MP4/WAV pesados para o GitHub
+*.mp4
+*.wav
+.frames*

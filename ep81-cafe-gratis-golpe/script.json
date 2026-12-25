@@ -1,0 +1,46 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.08,
+  "tail": 0.35,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Seu Zé botou uma placa gigante: café grátis. Na hora de sair, mandou o Pix de quinze reais!",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Ué, Seu Zé! A placa tá dizendo grátis bem grande!",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "O café é grátis, meu filho. O que custa quinze reais é o copo!",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "A fila travou na hora. Chamaram até o fiscal da rua pra decidir.",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Se o café é grátis, quem trouxer a própria caneca leva sem pagar!",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "No dia seguinte apareceram trinta vizinhos na fila… cada um com uma bacia na mão!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "E você: isso é malandragem do Seu Zé ou golpe de gênio?",
+      "gap": 0.08
+    }
+  ]
+}

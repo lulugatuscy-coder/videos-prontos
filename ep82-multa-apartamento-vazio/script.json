@@ -1,0 +1,46 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.05,
+  "gap": 0.08,
+  "tail": 0.35,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Seis meses de multa por som alto. E o apartamento quatrocentos e dois tava vazio o tempo todo.",
+      "gap": 0.08
+    },
+    {
+      "id": "l02",
+      "text": "Eu anotei cada noite! Todo dia às duas da manhã, uma TV no último volume.",
+      "gap": 0.08
+    },
+    {
+      "id": "l03",
+      "text": "Quando o dono finalmente se mudou, o prédio inteiro já olhava torto pra ele no elevador.",
+      "gap": 0.08
+    },
+    {
+      "id": "l04",
+      "text": "Só que eu não tava aqui há seis meses! Abre a câmera do corredor agora!",
+      "gap": 0.08
+    },
+    {
+      "id": "l05",
+      "text": "Na gravação, o som não vinha do quatrocentos e dois. Vinha da TV da própria portaria.",
+      "gap": 0.08
+    },
+    {
+      "id": "l06",
+      "text": "Era o Beto roncando de plantão com a novela no volume cem!",
+      "gap": 0.08
+    },
+    {
+      "id": "l07",
+      "text": "Ele devia devolver as multas com juros ou só pedir desculpa?",
+      "gap": 0.08
+    }
+  ]
+}
