@@ -1,0 +1,191 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Um clarão azul rasgou o céu, dezesseis quarteirões mergulharam no breu completo e, menos de dois minutos depois, um grito vindo do sexto andar ecoou por toda a rua sem um único poste aceso.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Não foi só a luz que sumiu: as antenas de celular também caíram junto, os elevadores pararam entre andares e os portões eletrônicos travaram fechados de uma ponta à outra da rua.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "Nos primeiros vinte minutos parecia fim do mundo. Gente saindo na varanda com lanterna, buzina tocando sem motivo e fila imediata na esquina tentando comprar a última vela e a última garrafa de água.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Na pequena venda da esquina, o preço de uma caixa simples de fósforo quase virou disputa de leilão antes de o Seu Zé bater a mão no balcão e proibir qualquer aumento oportunista.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Ele anunciou alto na frente de todos: ninguém lucra em cima de vizinho no escuro. Vela e pão vão continuar no mesmo preço justo até acabar o estoque inteiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Sem internet nem rádio, qualquer barulho de portão virava teoria absurda no corredor. Bastaram vinte minutos no escuro pra todo mundo sentir falta de conversar sem pânico.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "A tensão só derreteu quando as lanternas acenderam juntas no meio da praça e perceberam que o grito inicial era só alguém com medo do trovão procurando o gato no corredor.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "Por volta das oito da noite surgiu o primeiro problema real: se a energia não voltasse antes de domingo de manhã, toda a comida fresca da padaria e das casas dos moradores ia estragar sem refrigeração.",
+      "gap": 0.16
+    },
+    {
+      "id": "l09",
+      "text": "Foi então que a Vó Rosa teve a melhor ideia daquela noite: em vez de deixar cada um perder carne e legumes sozinho no escuro, por que não acender a churrasqueira da praça e dividir tudo agora?",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Em meia hora dezenas de famílias desceram com lanternas, panelas quentes, mesas dobráveis, cadeiras de praia e aquele cooler antigo cheio de gelo que tava guardado há anos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "De um silêncio assustador, a rua inteira virou um acampamento gigante iluminado por velas protegidas em garrafas de vidro e céu cheio de estrelas que ninguém conseguia ver antes da poluição luminosa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "Apareceu violão, pandeiro, gente contando história engraçada da infância e até adolescentes que só viviam trancados no quarto rindo alto enquanto ouviam os mais velhos falando dos anos oitenta.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Por volta de meia-noite, o porteiro Beto, Tiago e Rafa organizaram uma ronda revezada na entrada do prédio pra cuidar dos carros na rua escura e ajudar quem precisava subir com criança pequena ou idoso.",
+      "gap": 0.16
+    },
+    {
+      "id": "l14",
+      "text": "Dona Jurema subiu escada com uma marmita morna até o sétimo andar só pra garantir que uma vizinha recém-operada tivesse comida e água fresca sem precisar sair da cama.",
+      "gap": 0.11
+    },
+    {
+      "id": "l15",
+      "text": "Sem nenhuma tela brilhando no rosto por vinte e quatro horas inteiras, as pessoas perceberam algo assustador: elas conheciam a vida de famosos do outro lado do planeta, mas nunca tinham conversado com quem dormia atrás da própria parede.",
+      "gap": 0.11
+    },
+    {
+      "id": "l16",
+      "text": "Quase exatamente vinte e quatro horas depois, um aplauso gigante ecoou de janela em janela quando os postes da rua acenderam de volta e os motores das geladeiras deram o primeiro estalo.",
+      "gap": 0.16
+    },
+    {
+      "id": "l17",
+      "text": "Mas aconteceu uma coisa engraçada: em vez de todo mundo correr imediatamente de volta pra TV e pro celular, metade da praça continuou sentada conversando fora de casa por mais duas horas.",
+      "gap": 0.11
+    },
+    {
+      "id": "l18",
+      "text": "O temporal causou prejuízo, atraso e susto. Mesmo assim, quase todos admitiram na segunda-feira que aquela foi a noite mais leve e humana da rua inteira nos últimos cinco anos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l19",
+      "text": "Na segunda cedo, os moradores fizeram uma pequena vaquinha pra pagar ao Seu Zé o custo da farinha e do carvão que ele dividiu sem pensar duas vezes quando a rua ficou no escuro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l20",
+      "text": "E criaram um plano simples de emergência: lanternas extras na portaria, lista atualizada de idosos que precisam de ajuda se faltar elevador e rádio a pilha guardado pra qualquer chuva forte.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "Às vezes a cidade inteira precisa ficar um dia no escuro só pra gente lembrar de acender a atenção pras pessoas de verdade que estão logo ali do nosso lado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Quando acaba a luz aí onde você mora, a rua vira um silêncio frio de cada um trancado dentro de casa ou todo mundo sai pra conversar? Conta aqui nos comentários!",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Quem passou por aquela semana inteira garante que cada pequeno detalhe fez diferença: os olhares trocados no elevador, a coragem de falar a verdade em voz alta e a paciência de esperar as provas antes de julgar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l24",
+      "text": "No fundo, quase toda história boa do bairro tem duas versões totalmente opostas circulando ao mesmo tempo — e só quando alguém para pra ouvir com calma é que a verdade inteira aparece na mesa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l25",
+      "text": "No dia seguinte o assunto ainda dominava a fila da padaria do Seu Zé. Cada morador dava seu palpite diferente enquanto esperava o pão quente sair da fornada da manhã.",
+      "gap": 0.12
+    },
+    {
+      "id": "l26",
+      "text": "Quando a poeira baixou de verdade, todo mundo concordou num único ponto: agir no impulso quase sempre piora a confusão, mas resolver cara a cara com honestidade sempre salva a vizinhança.",
+      "gap": 0.12
+    },
+    {
+      "id": "l27",
+      "text": "Os efeitos continuaram visíveis meses depois: menos briga boba no grupo, mais respeito nos corredores e uma certeza simples de que vizinho unido resolve problema muito mais rápido.",
+      "gap": 0.12
+    },
+    {
+      "id": "l28",
+      "text": "E pra quem acha que história de bairro é coisa pequena, vale lembrar: quase tudo que a gente aprende sobre caráter, confiança e justiça começa justamente dentro da própria rua.",
+      "gap": 0.12
+    },
+    {
+      "id": "l29",
+      "text": "Subir sete andares no escuro carregando lanterna de pilha virou trabalho de equipe: Tiago foi na frente iluminando os degraus enquanto Dudu levava duas garrafas de água pro corredor de cima.",
+      "gap": 0.12
+    },
+    {
+      "id": "l30",
+      "text": "Em volta das velas na praça, Seu Zé contou pela primeira vez como chegou naquela rua com uma única mala de papelão e três sonhos grandes quando ninguém ali ainda tinha nascido.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "Às seis da manhã de domingo, ainda sem energia elétrica, o cheiro de café passado no fogão a gás reuniu quinze famílias sonolentas dividindo pão caseiro recém-cortado.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "Quando a luz voltou à noite, todo mundo percebeu que tinha acabado de viver vinte e quatro horas sem uma única notificação chata — e estranhamente ninguém sentiu falta.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "Vinte e quatro horas sem energia elétrica, zero internet, e ainda assim a noite com mais conexão real que aquela vizinhança já viveu.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "A energia voltou normal na manhã seguinte… mas na primeira nuvem escura da semana seguinte, todo mundo já deixou a lanterna carregada perto da janela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "E mesmo depois que a televisão, o roteador e o elevador voltaram a funcionar cem por cento, toda quinta-feira às oito horas dois vizinhos ainda descem pra jogar conversa fora na calçada — sem precisar esperar outro apagão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "Porque às vezes basta a energia cair uma única noite pra lembrar que as pessoas mais importantes da sua vida não estão dentro da tela, mas a dez passos da sua porta.",
+      "gap": 0.11
+    }
+  ]
+}

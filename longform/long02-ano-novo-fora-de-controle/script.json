@@ -1,0 +1,186 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Onze e cinquenta e nove! Alguém gritou feliz ano novo cedo demais, o som cortou no meio do estouro e Tainá ficou olhando pro próprio copo vazio diante de doze travessas de farofa quente.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Como tudo desandou tão rápido? Uma semana antes, Tainá tentou organizar um réveillon elegante e barato pra turma do bairro — só cometeu um erro mortal: mandou no grupo apenas 'cada um traz um prato e uma bebida gelada'.",
+      "gap": 0.16
+    },
+    {
+      "id": "l03",
+      "text": "Às oito da noite Tainá recebeu um áudio desesperado da amiga avisando que esqueceu o assado inteiro dentro do forno desligado em casa e tava indo comprar pacote de biscoito salgado na padaria.",
+      "gap": 0.12
+    },
+    {
+      "id": "l04",
+      "text": "Às nove da noite, quando começaram a destampar os potes na mesa longa, o susto foi geral: catorze farofas idênticas de banana com bacon, oito pudins sem prato e dois litros solitários de refrigerante morno.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Quando tentaram cortar o primeiro abacaxi, descobriram que ninguém tinha trazido faca, garfo nem copo plástico. A solução de emergência? Todo mundo voltou correndo de branco pra buscar caneca de café em casa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Pior ainda foi quando chegaram seis primos de surpresa que ninguém tinha confirmado no grupo, todos com roupa branca impecável perguntando onde ficava a área VIP e o camarote aberto.",
+      "gap": 0.12
+    },
+    {
+      "id": "l07",
+      "text": "Em pânico total, Tiago e Dudu correram até o posto de gasolina comprar cinco sacos pesados de gelo. Na volta, o saco rasgou inteiro bem dentro do elevador — transformando o piso numa pista mortal de patinação.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "A porta abriu no térreo e os dois escorregaram de bunda direto pro meio da pista de dança segurando apenas quatro cubos de gelo derretido e duas garrafas chacoalhadas.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Pra salvar o astral antes das onze, o influencer Breno trouxe uma caixa de som gigante — mas esqueceu a senha da própria playlist e acabou entregando o microfone aberto pro porteiro mais quieto do prédio.",
+      "gap": 0.16
+    },
+    {
+      "id": "l10",
+      "text": "A festa inteira travou de boca aberta quando Beto soltou um vozeirão afinado absurdo cantando clássico antigo. Até o pessoal da rua paralela abriu a janela aplaudindo e gravando vídeo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "Às onze e vinte, Tainá tentou fazer um mural de desejos pro ano novo — mas o caderno acabou virando debate aberto de quem já quebrou a dieta, o plano de academia e a promessa de economizar do ano anterior.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "Na hora que todo mundo esperava contagem regressiva, o celular conectado no Bluetooth tocou um áudio gigante de grupo de trabalho em volume máximo antes de alguém arrancar o cabo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Somando tudo em menos de três horas: zero planejamento, elevador alagado, vizinha reclamando de fogos imaginários, playlist trocada por seresta e uma mesa que só tinha carboidrato seco.",
+      "gap": 0.11
+    },
+    {
+      "id": "l14",
+      "text": "Às onze e dez a moradora mais séria do quinto andar desceu de pijama decidida a acabar com o barulho — mas acabou comendo dois pratos de farofa e dançando até a terceira contagem regressiva.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "A cinco minutos da virada veio o auge: o relógio da igreja tava dois minutos atrasado, o rádio do carro tava na hora certa e o celular de Dona Jurema marcava outro fuso completamente inventado.",
+      "gap": 0.16
+    },
+    {
+      "id": "l16",
+      "text": "Resultado: a praça inteira gritou dez, nove, oito três vezes seguidas, estourando espumante quente no meio da confusão e rindo tanto que ninguém mais ligava pra falta de arroz.",
+      "gap": 0.11
+    },
+    {
+      "id": "l17",
+      "text": "Na hora do primeiro brinde, metade das pessoas tava segurando caneca de time de futebol, xícara florida de chá e até copo medidor de arroz encontrado na cozinha de emergência.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "Como os oito pudins vieram sem colherzinha, a turma improvisou raspando com pedaço limpo de pão francês e elegeu aquilo como o doce oficial da virada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l19",
+      "text": "Até o cachorro caramelo da rua apareceu de gravatinha improvisada feita com fita vermelha de presente, desfilando entre as mesas e roubando discretamente cada pedacinho de bacon que caía no chão.",
+      "gap": 0.12
+    },
+    {
+      "id": "l20",
+      "text": "Um primo que dirigiu quatro horas pra passar o réveillon ali acabou rindo tanto que jurou nunca mais pagar ingresso caro de festa aberta com fila no banheiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "A primeira promessa de ano novo caiu em menos de doze minutos: Tiago jurou não olhar o celular na festa e já abriu o aplicativo pra conferir foto antes da primeira hora do ano.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Até o zelador do prédio da frente mandou dois litros de refrigerante gelado pela janela depois de ver a cena das catorze farofas rodando no grupo da rua.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Quando o primeiro raio de sol bateu forte no chão cheio de confete barato, ninguém sumiu deixando a bagunça: cada um pegou uma vassoura e limpou tudo em vinte minutos antes dos carros chegarem.",
+      "gap": 0.12
+    },
+    {
+      "id": "l24",
+      "text": "Às seis da manhã de primeiro de janeiro, metade da festa ainda tava na calçada com a roupa branca manchada de farofa esperando a primeira fornada de pão quente sair do forno.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "No fim das contas, a foto que todo mundo colocou de capa em janeiro não foi de praia cara nem hotel cinco estrelas — foi a turma inteira descabelada rindo atrás das catorze farofas.",
+      "gap": 0.12
+    },
+    {
+      "id": "l26",
+      "text": "O vídeo da contagem tripla bateu dez mil visualizações no bairro antes do almoço de dia primeiro — e até quem recusou o convite apareceu pedindo vaga garantida pro próximo ano.",
+      "gap": 0.12
+    },
+    {
+      "id": "l27",
+      "text": "No meio da madrugada, alguém tentou tirar uma foto oficial de grupo com o celular apoiado numa garrafa vazia de guaraná — o vento derrubou tudo e a única imagem salva registrou trinta pernas brancas correndo em câmera lenta.",
+      "gap": 0.12
+    },
+    {
+      "id": "l28",
+      "text": "No café de primeiro de janeiro descobriram o melhor resultado possível: gastaram um quinto do que planejavam e ganharam uma história contada em todo Natal daqui pra frente.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Só teve um detalhe que Tainá esqueceu de conferir até o dia seguinte: o elevador alagado ainda tava com placa de aviso e cheiro de refrigerante de guaraná quente.",
+      "gap": 0.12
+    },
+    {
+      "id": "l30",
+      "text": "E quando alguém perguntou se ela ia organizar de novo em dezembro, Tainá respondeu na lata: só se todo mundo mandar foto do prato fechado antes de pisar fora de casa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "Pelo menos uma certeza ficou garantida pro ano inteiro: se a virada já começou com três contagens regressivas, sorte é que não vai faltar em nenhum mês.",
+      "gap": 0.11
+    },
+    {
+      "id": "l32",
+      "text": "No dia dois de janeiro já tinha gente mandando enquete decidindo quem ia trazer o copo de vidro pro ano que vem.",
+      "gap": 0.11
+    },
+    {
+      "id": "l33",
+      "text": "Enquanto isso, as últimas duas travessas de farofa sobreviveram firmes na geladeira até a primeira sexta-feira de janeiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "No dia dois de janeiro, Tainá fechou o grupo antigo e renomeou direto pra: farofa garantida do próximo réveillon — porque lutar contra o caos já provou ser perda de tempo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Afinal, toda família ou prédio tem uma virada que deu tudo errado e virou a melhor história da rua. E no seu caso: a festa fechou com farofa demais, gelo de menos ou contagem no horário errado?",
+      "gap": 0.11
+    }
+  ]
+}

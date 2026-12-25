@@ -1,0 +1,196 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "O chef trancou a porta da cozinha às dez e meia da noite, apontou pro teto sujo de molho e soltou a frase mais sincera da carreira dele: tira o avental agora antes que o restaurante inteiro peça reembolso!",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Como Dudu chegou nesse nível em apenas quatro horas? Tudo começou na manhã daquela sexta quando ele escreveu no currículo que foi 'coordenador gastronômico sênior' — quando na real só tinha servido pastel na festa da rua.",
+      "gap": 0.16
+    },
+    {
+      "id": "l03",
+      "text": "O restaurante tava com salão lotado e um garçom faltou de última hora. O gerente mal leu a segunda linha, entregou uma gravata borboleta torta e mandou Dudu começar às sete em ponto.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Ele entrou numa camisa dois números menor que quase estourou o botão no pescoço e sapatos apertados que faziam ele caminhar igual pinguim apressado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Primeiro pedido simples: levar quatro taças de suco até a mesa VIP. Dudu tentou equilibrar a bandeja com uma mão só pra parecer veterano — tropeçou no tapete e lançou tudo bem perto de um cliente de terno branco.",
+      "gap": 0.16
+    },
+    {
+      "id": "l06",
+      "text": "Com medo de perder a vaga, prometeu redobrar a atenção… e imediatamente trocou o pedido da mesa sete com a doze, servindo molho de pimenta forte pro casal que pediu comida leve.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "O cliente deu uma garfada, ficou vermelho igual farol e secou a jarra inteira de água em vinte segundos enquanto Dudu trazia açúcar num potinho achando que aliviava pimenta.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "No auge do desespero pra ajudar a cozinha, agarrou uma panela enorme sem usar pano nos dois lados. Quando o metal quente queimou a palma da mão, o salto dele acordou até o quarteirão inteiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Resumo oficial da noite antes mesmo das onze: duas taças no chão, uma mesa invertida, um cliente suando pimenta, uma sobremesa servida de entrada e uma cozinha em estado de guerra.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Dudu entregou a gravata borboleta murcho de vergonha esperando só o sermão e a porta da rua. Mas aí aconteceu a coisa mais imprevisível do turno inteiro.",
+      "gap": 0.16
+    },
+    {
+      "id": "l11",
+      "text": "O casal que levou o molho no blazer levantou rindo alto e chamou o gerente: não demite esse garoto não! Faz anos que a gente não ri tanto num jantar caro e ele trouxe até açúcar pra salvar a pimenta!",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "Eles deixaram uma gorjeta enorme pro Dudu pela sinceridade desesperada — e o vídeo da cara dele equilibrando a bandeja explodiu no grupo do bairro no dia seguinte.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "O pior momento foi quando um cliente pediu o vinho seco da casa e Dudu entrou na cozinha perguntando sério se o chef tinha alguma garrafa 'molhada' porque aquela palavra parecia erro.",
+      "gap": 0.12
+    },
+    {
+      "id": "l14",
+      "text": "Cada vez que o sino de pedido pronto tocava na cozinha, Dudu dava um pulo de medo achando que era outro prato de nome impronunciável pra levar sem derrubar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "Às nove horas ele confundiu pudim gelado com creme quentinho e colocou cobertura de chocolate amargo em cima de um peixe grelhado achando que era bolo de entrada.",
+      "gap": 0.12
+    },
+    {
+      "id": "l16",
+      "text": "Depois de quatro tropeços, ele parou de fingir postura chique e falou a verdade pro casal da mesa VIP: é meu primeiro dia e eu tô torcendo pra não perder o emprego até meia-noite.",
+      "gap": 0.12
+    },
+    {
+      "id": "l17",
+      "text": "A sinceridade quebrou o gelo na mesma hora. Em vez de reclamar do atraso, a mesa virou torcida oficial ajudando ele a não esquecer nenhum talher.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "Quando voltou pro ponto na madrugada com os pés doendo dentro do sapato apertado, Dudu riu sozinho — nunca tinha trabalhado tão rápido nem aprendido tanto em apenas quatro horas.",
+      "gap": 0.12
+    },
+    {
+      "id": "l19",
+      "text": "No primeiro dia atendendo pão quente na esquina, não quebrou um único copo e ainda bateu o recorde de café vendido só contando essa história pros fregueses.",
+      "gap": 0.12
+    },
+    {
+      "id": "l20",
+      "text": "Se alguém perguntar hoje se ele voltaria pro restaurante de luxo, Dudu responde rindo: só como cliente e de camiseta larga.",
+      "gap": 0.12
+    },
+    {
+      "id": "l21",
+      "text": "Até o lavador de pratos resolveu apostar no fundo da cozinha quanto tempo aquele garçom nervoso ia aguentar antes de derrubar a travessa principal.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Quando uma cliente pediu uma entrada vegetariana sem glúten, Dudu parou dez segundos olhando pro teto e trouxe pão de alho achando que era seguro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "O chef italiano quase chorou de raiva quando ouviu ele explicar pra mesa que o molho especial era 'tipo um tomate chique com uns matinhos'.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Percebendo que não adiantava mais fingir postura, Dudu finalmente respirou fundo e pediu desculpas reais pros clientes pelo caos completo do primeiro dia.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "A mesa riu tanto da sinceridade dele que insistiu em tirar uma foto antes de ir embora e deixou uma gorjeta maior que o salário de duas noites.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "O gerente deu um aperto de mão firme na saída e recomendou com sinceridade: procure algo onde sua energia e bom humor sejam vantagem, não perigo pras taças de cristal.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Na segunda de manhã o Seu Zé ouviu toda a história rindo na padaria e já jogou um avental simples: aqui ninguém usa nome em francês, só café forte e sorriso de verdade.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Em duas semanas Dudu já decorava o pedido exato de trinta vizinhos diferentes e fez a venda da manhã subir sem quebrar uma única xícara.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Nem todo trabalho chique combina com a nossa essência — e às vezes ser demitido em quatro horas é o empurrão certo pro lugar onde você realmente brilha.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "Num momento de puro desespero, Dudu tentou disfarçar a mancha de molho no prato com um ramo gigante de salsinha — e o chef quase teve um ataque cardíaco olhando pela janelinha.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "Ele atravessou o salão inteiro tão rápido tentando trocar o talher certo que passou pela mesma mesa quatro vezes e deixou o cliente tonto acompanhando a maratona.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "Mesmo depois do desastre completo, o gerente confessou rindo que aquela foi a sexta-feira com mais gorjeta espontânea e clientes felizes de todo o segundo semestre.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "Mesmo assim o restaurante decidiu encerrar o teste por segurança dos pratos. Na segunda, Dudu começou do zero num lugar onde o sorriso vale mais que a gravata torta: o balcão da padaria do bairro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "Hoje o primeiro turno desastroso de quatro horas virou treinamento obrigatório pros novatos que chegam na padaria: antes de servir um café sequer, todo mundo escuta o caso famoso da manteiga derretida e da xícara voadora.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Mesmo assim, Dudu nunca desistiu — aprendeu a respirar fundo, anotar cada pedido no bloco e hoje já atende o balcão da manhã sem quebrar um único prato há seis meses inteiros.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "Seu Zé admite rindo que contratou o caos sem querer, mas ganhou o funcionário mais pontual, sincero e engraçado de toda a avenida.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "E uma regra definitiva ficou escrita atrás do balcão da padaria: bandeja com copo de vidro continua oficialmente proibida na mão do Dudu até segunda ordem.",
+      "gap": 0.11
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Quando o cadeado enferrujado de trinta anos finalmente cedeu com um ruído metálico, ninguém no salão imaginava que aquela mala escondia o rosto jovem de quem já não acreditava mais ter uma foto da própria família.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "O couro tava coberto de poeira grossa, mas o cadeado de latão continuava firme e intacto. Nenhum morador atual morava no prédio naquela época além da própria Vó Rosa e do Seu Zé.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "Na alça pendia um cartão amarelado escrito à mão com caneta tinteiro: entregar apenas quando todos voltarem a conversar nessa rua. Não tinha número de apartamento nem assinatura.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Antes mesmo de autorizar abrir o cadeado, o fiscal exigiu registrar em ata o número de série da mala, o peso aproximado e a assinatura de três moradores antigos pra evitar qualquer acusação futura.",
+      "gap": 0.12
+    },
+    {
+      "id": "l05",
+      "text": "A notícia se espalhou em dez minutos. Logo apareceu gente querendo abrir com alicate ali mesmo no meio do salão, apostando que tinha joia antiga, dólar esquecido ou título raro de coleção.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Dona Jurema defendeu que, pela lei do condomínio, tudo que fica abandonado há mais de dez anos pertence ao caixa comum do prédio e devia virar festa ou reforma da piscina.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Durante toda aquela semana não se falava de outra coisa no elevador. Um apostava em carta de amor proibida; outro jurava que eram moedas antigas de prata escondidas na época da reforma dos encanamentos.",
+      "gap": 0.12
+    },
+    {
+      "id": "l08",
+      "text": "Vó Rosa levantou a mão calma e pediu respeito: antes de quebrar o cadeado na ganância, vamos procurar nos livros antigos da portaria quem morava aqui exatamente naquele inverno de noventa e seis.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Enquanto alguns queriam abrir logo na correria, Seu Zé lembrou que todo objeto esquecido carrega pedaços de vidas reais e merece cuidado antes de qualquer curiosidade barata.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Beto subiu com uma caixa velha de atas encadernadas em capa verde. Dudu e Rafa passaram a tarde inteira virando página por página até encontrarem uma pista impressionante no mês de julho.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "Dentro do tecido azul havia ainda um caderno encapado à mão com vinte e cinco receitas de família anotadas por vizinhos dos anos noventa — incluindo o famoso pão de queijo que sumiu da esquina.",
+      "gap": 0.12
+    },
+    {
+      "id": "l12",
+      "text": "Na ata de quatorze de julho constava a saída às pressas de um músico chamado Armando, morador do trezentos e um, que viajou pra cuidar da mãe doente no interior e deixou tudo guardado em silêncio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Três décadas passaram sem uma carta, um telefonema ou uma visita. Os moradores antigos mudaram, os jovens chegaram e o nome de Armando desapareceu completamente da memória da rua.",
+      "gap": 0.11
+    },
+    {
+      "id": "l14",
+      "text": "Seu Zé sentou com as duas mãos no rosto e repetiu três vezes que não acreditava que aquelas fotos ainda existiam. Fazia quinze anos que ele não via o sorriso dos pais na mesma foto.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "Logo que a mala subiu do subsolo, o cheiro antigo de couro e papel guardado despertou lembranças que estavam adormecidas havia três décadas nos apartamentos mais antigos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l16",
+      "text": "Sem sinal do dono depois de duas semanas de pesquisa na internet, o conselho decidiu abrir a mala na frente de testemunhas com câmera gravando tudo pra não existir suspeita nenhuma.",
+      "gap": 0.16
+    },
+    {
+      "id": "l17",
+      "text": "Quando o cadeado cedeu com um estalo metálico, todo mundo esticou o pescoço esperando maço de dinheiro. Em vez disso, apareceu um tecido azul dobrado com extremo cuidado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l18",
+      "text": "A filha de Armando levou o violão antigo afinado na hora da despedida e tocou exatamente a mesma melodia da fita cassete na frente da praça lotada. Não ficou um único olho seco na calçada.",
+      "gap": 0.12
+    },
+    {
+      "id": "l19",
+      "text": "Na lateral da fita cassete tinha um horário escrito a lápis azul quase apagado — exatamente a hora em que o músico costumava ensaiar na janela em mil novecentos e noventa e seis.",
+      "gap": 0.11
+    },
+    {
+      "id": "l20",
+      "text": "Por baixo do pano estavam trinta e duas fotografias em preto e branco da própria rua quando ainda era de paralelepípedo, um caderno cheio de receitas e uma fita cassete com uma carta lacrada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "Seu Zé olhou a primeira foto e os olhos marejaram na hora: era ele com vinte e poucos anos abrindo a porta da padaria pela primeira vez ao lado dos pais que já tinham partido.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "No fim daquela tarde combinaram repetir a roda de música na primeira sexta de cada estação, provando que um bairro unido nunca perde a memória mesmo quando o prédio envelhece.",
+      "gap": 0.12
+    },
+    {
+      "id": "l23",
+      "text": "Quando a professora viu as imagens dos pais jovens dentro daquela padaria simples, agradeceu abraçando cada morador dizendo que nenhum dinheiro compraria aquela lembrança.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Vó Rosa abriu o envelope e leu a carta pra sala inteira em silêncio absoluto. Armando pedia que, se ele nunca conseguisse voltar, os moradores nunca esquecessem como aquela vizinhança cuidava uns dos outros.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "Mas faltava ouvir a fita cassete. Rafa passou a manhã inteira procurando um toca-fitas funcionando até encontrar um aparelho antigo guardado na oficina do tio do Tiago.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "Às sete da noite ligaram o toca-fitas numa caixa de som na praça. Depois de alguns segundos de chiado, surgiu a voz serena de um jovem tocando violão e falando nomes de vizinhos antigos.",
+      "gap": 0.16
+    },
+    {
+      "id": "l27",
+      "text": "No meio da gravação, Armando falava de um menino curioso que adorava olhar pela janela da padaria: se um dia você crescer, não deixe essa rua virar só gente fechada atrás de porta.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Seu Zé baixou a cabeça emocionado. Aquele menino era o próprio primo mais novo dele, que agora morava em outra cidade e não visitava a família fazia oito anos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Dudu não sossegou. Digitou o nome completo de Armando e o nome da cidade do interior nas redes sociais — e encontrou o perfil de uma professora de música que usava o mesmo sobrenome.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "Quando fizeram a chamada de vídeo na frente do Seu Zé e da Vó Rosa, a filha de Armando cobriu a boca chorando: o pai tinha falecido cinco anos antes e eles não tinham nenhuma foto da juventude dele.",
+      "gap": 0.11
+    },
+    {
+      "id": "l31",
+      "text": "No domingo seguinte ela pegou três horas de estrada pra buscar as lembranças — mas insistiu em deixar uma cópia emoldurada de cada fotografia bem no corredor principal do prédio.",
+      "gap": 0.16
+    },
+    {
+      "id": "l32",
+      "text": "O corredor cinza e silencioso do Edifício Primavera ganhou uma parede inteira contando a história real das pessoas que construíram o bairro antes da internet existir.",
+      "gap": 0.11
+    },
+    {
+      "id": "l33",
+      "text": "Naquela tarde não teve aposta, fofoca ou briga de grupo. Pela primeira vez no ano, o prédio inteiro ficou sentado na calçada ouvindo música ao vivo até o sol sumir atrás dos prédios.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "Uma mala que parecia inútil acabou devolvendo a memória de uma família inteira e unindo quarenta apartamentos que nem sabiam o nome do vizinho da frente.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "A foto daquela mala continuou pendurada bem na entrada do prédio — lembrando cada morador novo que até os lugares mais silenciosos guardam histórias gigantes.",
+      "gap": 0.11
+    }
+  ]
+}

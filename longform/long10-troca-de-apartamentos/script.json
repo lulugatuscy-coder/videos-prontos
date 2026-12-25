@@ -1,0 +1,186 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Quarenta e oito horas depois de entregar a chave do próprio apartamento pro pior rival do prédio, Dudu já tinha quase afogado um cacto e Dona Jurema tava ao vivo numa reunião de trabalho de avental florido.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Numa reunião acalorada sobre horário de silêncio, Vó Rosa interrompeu a gritaria com a proposta mais maluca do ano: já que os dois se acham especialistas na vida um do outro, troquem de apartamento por sete dias inteiros.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "A regra era simples: Dudu assumia toda a rotina da Jurema — cuidar das dezoito plantas, ouvir o vizinho de cima arrastando cadeira e fazer as compras. E ela assumia o trabalho remoto e o andar barulhento dele.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Antes mesmo da troca começar, os dois passaram vinte minutos discutindo no corredor sobre quem gastava mais água, quem arrastava mais cadeira e quem deixava o elevador parado no próprio andar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l05",
+      "text": "Os dois riram achando fácil demais. Trocaram as chaves na frente do porteiro Beto prometendo que quem desistisse primeiro pagaria um jantar completo pro andar inteiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Na quarta à tarde, Dudu percebeu um detalhe curioso: quase todas as cartas que chegavam pro apartamento da Jurema eram boletos pagos rigorosamente em dia e convites antigos de amigas de escola.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Logo na terça-feira às cinco e meia da manhã Dudu descobriu o verdadeiro terror do apartamento de baixo: uma britadeira constante que na verdade era o vizinho fazendo vitamina no liquidificador todo dia.",
+      "gap": 0.16
+    },
+    {
+      "id": "l08",
+      "text": "O porteiro Beto fez os dois assinarem uma folha simples de compromisso: ninguém podia chamar ajuda escondida, ninguém podia voltar pro próprio sofá e a cada noite iam anotar uma nota de um a dez no diário.",
+      "gap": 0.12
+    },
+    {
+      "id": "l09",
+      "text": "Ele também esqueceu que metade das samambaias precisa de água na sombra e a outra metade no sol. No segundo dia já tinha confundido as duas e quase afogou o cacto de estimação da Jurema.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "No apartamento de cima, Dona Jurema resolveu fazer uma pausa de quinze minutos na varanda e viu pela primeira vez o pôr do sol laranja refletindo nos vidros do bairro inteiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "Enquanto isso, no andar de cima, Dona Jurema encarava duas telas abertas, cliente cobrando prazo a cada dez minutos e o sinal da internet caindo no meio da chamada importante.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "Na quarta bem cedo Dudu acordou assustado com o barulho de vassoura raspando o teto e finalmente entendeu por que Dona Jurema vivia pedindo calma no grupo logo depois das sete horas.",
+      "gap": 0.12
+    },
+    {
+      "id": "l13",
+      "text": "No terceiro dia ambos tentaram espionar pelo olho mágico pra ver como tava o corredor, mas foram flagrados pelo porteiro Beto lembrando o pacto de zero trapaça.",
+      "gap": 0.11
+    },
+    {
+      "id": "l14",
+      "text": "Na quarta-feira ela descobriu por que Dudu sempre ficava exausto e irritable às sete da noite: atender quarenta ligações seguidas enquanto a obra do prédio vizinho martela sem parar testava qualquer santo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l15",
+      "text": "Toda vez que um dos dois descia desconfiado tentando bisbilhotar como tava a casa, o porteiro Beto erguia a mão sorrindo e lembrava a regra sagrada: zero espiada até domingo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l16",
+      "text": "Aos poucos, cada um começou a entender o peso invisível que o outro carregava atrás da porta fechada. Não era implicância nem preguiça — era só cansaço diferente.",
+      "gap": 0.11
+    },
+    {
+      "id": "l17",
+      "text": "A lista de compras que ela deixou pregada na geladeira parecia mapa de tesouro: tomate maduro mas não mole, pão cascudo sem queimar e café moído fino só do saquinho verde.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "Na sexta caiu uma tempestade absurda no bairro. A janela da sala da Jurema começou a pingar bem em cima do sofá e, no mesmo instante, acabou a luz em todo o quarteirão.",
+      "gap": 0.16
+    },
+    {
+      "id": "l19",
+      "text": "Quando a semana acabou, ninguém quis voltar às brigas antigas. O grupo do prédio até ganhou uma regra nova: reclamar só depois de respirar fundo e bater na porta pra conversar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l20",
+      "text": "Dudu nem pensou no jantar grátis: correu de escada até a cozinha dela, forrou o chão com balde e toalha, salvou as dezoito plantas da chuva e subiu pro terceiro andar pra levar vela pra ela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "Do outro lado, no terceiro andar, Dona Jurema descobriu que ficar o dia inteiro na frente da tela respondendo mensagem educada enquanto o chefe pede tudo pra ontem cansa tanto quanto subir escada.",
+      "gap": 0.12
+    },
+    {
+      "id": "l22",
+      "text": "Os dois se cruzaram no meio da escada no escuro — ela descendo com uma lanterna e uma panela de sopa quente porque achou que ele tinha ficado com medo do trovão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Acabaram sentados no corredor à luz de vela dividindo pão com queijo e rindo das próprias manias enquanto a chuva batia forte no vidro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Na quinta-feira ela até atendeu por engano uma reunião de vídeo da empresa do Dudu usando avental florido e o chefe dele achou tão simpático que convidou ela pro café virtual de sexta.",
+      "gap": 0.12
+    },
+    {
+      "id": "l25",
+      "text": "No domingo devolveram as chaves sem nenhum vencedor declarado — e fizeram questão de pagar o jantar do andar inteiro juntos em clima de paz.",
+      "gap": 0.16
+    },
+    {
+      "id": "l26",
+      "text": "Desde aquela semana, o número de reclamações entre o segundo e o terceiro andar simplesmente caiu pra zero. Quando um precisava de silêncio, mandava um aviso educado antes.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Quando o vento abriu a janela da sala na sexta à noite, Dudu levou um susto com o barulho da água entrando forte — e pensou primeiro em salvar os vasos antigos da mãe da Jurema.",
+      "gap": 0.12
+    },
+    {
+      "id": "l28",
+      "text": "Sentados no degrau de cima da escada com duas velas firmes num pires, os dois riram tanto lembrando da própria teimosia que acordaram o porteiro Beto no térreo.",
+      "gap": 0.12
+    },
+    {
+      "id": "l29",
+      "text": "No domingo abriram os dois diários na frente da Vó Rosa. A surpresa veio logo na primeira página: tanto Dudu quanto Jurema tinham dado nota nove pra experiência logo a partir do quarto dia.",
+      "gap": 0.12
+    },
+    {
+      "id": "l30",
+      "text": "O clima do corredor mudou da água pro vinho. Hoje quando chega encomenda pesada pro segundo andar, Dudu sobe carregando sem reclamar; e quando ele viaja, ela recolhe todas as cartas.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "O prédio inteiro aprendeu que é muito fácil julgar o vizinho olhando só pelo olho mágico da porta — difícil mesmo é viver uma semana inteira nos sapatos do outro.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "Quando finalmente bateram os diários lado a lado, ficou impossível negar: nenhum dos dois era vilão — só nunca tinham trocado cinco minutos de conversa calma.",
+      "gap": 0.11
+    },
+    {
+      "id": "l33",
+      "text": "Dudu agora molha as plantas quando ela viaja, e Dona Jurema guarda um pote de doce caseiro toda vez que vê ele chegando tarde do trabalho.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "No fim das contas, até o síndico ficou sem assunto nas reuniões mensais porque as duas principais reclamações do prédio desapareceram de um dia pro outro — e hoje ninguém mais lembra por que brigava tanto.",
+      "gap": 0.12
+    },
+    {
+      "id": "l35",
+      "text": "Hoje a única discussão séria entre o segundo e o terceiro andar é decidir quem vai comprar o próximo saco de café antes do fim de semana.",
+      "gap": 0.11
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A placa enferrujada no acostamento mostrava um lugar que não tava em nenhum panfleto, o motor do ônibus soltava fumaça branca e vinte e oito vizinhos acabavam de descobrir que perderam o sinal do celular.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Vinte e oito vizinhos fecharam as vagas em dois dias. Já na sexta à noite tinha gente com bolsa térmica cheia de sanduíche de mortadela, boia de pato inflável e óculos escuros de turista.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "Às cinco da manhã de sábado o tal ônibus executivo estacionou na esquina. Tinha uma porta que só abria com chute, ar-condicionado que soprava ar morno e cortina florida desbotada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Dona Jurema levou três mudas de roupa de banho, duas toalhas gigantes, protetor solar e uma panela elétrica escondida na mala achando que ia fritar pastel dentro do quarto do hotel.",
+      "gap": 0.12
+    },
+    {
+      "id": "l05",
+      "text": "Ninguém quis desistir porque já tinha pago tudo antecipado. Subiram rindo de nervoso, cantando música velha e confiando que pelo menos a praia ia salvar o passeio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Logo nas primeiras curvas da serra, os moradores que só se conheciam de vista começaram a dividir biscoito, café e histórias antigas — quebrando um gelo que durava anos no corredor.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Duas horas depois, bem no meio da serra sem sinal nenhum de celular, o motor deu um estalo alto, soltou uma fumaça branca cinzenta e o ônibus morreu completamente no acostamento.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "Logo na saída da cidade a cortina do lado esquerdo caiu em cima do colo do Tiago. O motorista resolveu com um prendedor de roupa amarelo e prometeu que o resto tava novinho em folha.",
+      "gap": 0.12
+    },
+    {
+      "id": "l09",
+      "text": "Nenhum dos vinte e oito celulares mostrava uma barrinha de sinal. O motorista olhou pro radiador coçando a cabeça e disse a frase que ninguém queria ouvir: o guincho só vem depois das quatro da tarde.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Antes mesmo da fumaça baixar, já tinha gente conferindo o endereço da pousada no panfleto impresso e descobrindo que o telefone de atendimento nem completava chamada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "O mecânico local da vila subiu de caminhonete até o quilômetro cento e doze e levou três horas mexendo no motor só pra deixar o grupo aproveitar a festa tranquilo até o anoitecer.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "O sol já queimava forte e a água da garrafa térmica tava acabando. Foi então que o Seu Zé apontou uma placa velha de madeira indicando uma vila pequena a apenas dez minutos de caminhada.",
+      "gap": 0.16
+    },
+    {
+      "id": "l13",
+      "text": "Depois da pane no quilômetro cento e doze, a água esquentou rápido dentro da garrafa. Em meia hora ninguém mais cantava música animada — só ouvia reclamação sobre o dinheiro gasto à toa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l14",
+      "text": "Eles pegaram as malas e desceram pela estrada de terra até encontrarem uma praça tranquila com coreto, mangueiras gigantes e uma igrejinha pintada de azul claro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l15",
+      "text": "Vó Rosa voltou pra casa carregando um pote de doce de leite artesanal e uma foto impressa da turma inteira na frente da igrejinha azul — que ela colou bem na porta da geladeira.",
+      "gap": 0.11
+    },
+    {
+      "id": "l16",
+      "text": "Dona Jurema reclamava sem parar que pagou pra ver onda e acabou vendo galinha atravessando a rua. Mas os moradores da vila receberam todo mundo oferecendo água gelada de filtro de barro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l17",
+      "text": "Seu Zé caminhou na frente abrindo caminho pela trilha sombreada de árvores antigas. Quando virou a curva e mostrou a pracinha calma lá embaixo, o humor do grupo inteiro mudou na hora.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "Enquanto esperavam notícia do ônibus, Vó Rosa e Seu Zé começaram a conversar com o padeiro local e descobriram que a vila fazia naquela noite a festa anual de colheita de café.",
+      "gap": 0.11
+    },
+    {
+      "id": "l19",
+      "text": "Antes de encerrar o mês, criaram uma comissão transparente com três responsáveis pra checar CNPJ, nota fiscal e endereço real antes de qualquer pessoa do prédio pagar um único real.",
+      "gap": 0.11
+    },
+    {
+      "id": "l20",
+      "text": "Tinha mesa enorme de bolo de fubá, caldo quente, sanfona ao vivo na praça e um lago cristalino bem escondido atrás das árvores onde dava pra nadar com segurança.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "A senhora da venda local abriu duas jarras enormes de café coado no pano e fatiou um queijo fresco feito na manhã daquele mesmo dia — cobrando menos de um terço do preço da cidade grande.",
+      "gap": 0.12
+    },
+    {
+      "id": "l22",
+      "text": "Antes do meio-dia já não sobrava ninguém reclamando da areia que nunca chegou. Tiago e Dudu organizaram um campeonato improvável de dominó com os avôs da vila e perderam feio.",
+      "gap": 0.16
+    },
+    {
+      "id": "l23",
+      "text": "À tarde o sol baixou atrás da serra, acenderam os pisca-piscas amarelos no coreto e até Dona Jurema — que prometeu ficar de braços cruzados — acabou dançando forró na frente da rua inteira.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Dudu e Tiago entraram confiantes achando que iam dar aula de dominó pro pessoal do interior. Em quinze minutos já tinham levado quatro derrotas seguidas sob gargalhadas da praça inteira.",
+      "gap": 0.12
+    },
+    {
+      "id": "l25",
+      "text": "Só às seis da tarde o sinal voltou por alguns segundos. E chegou uma notícia no grupo que deixou todo mundo gelado: a pousada barata do panfleto nem tinha reserva no nome da excursão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "Se o ônibus não tivesse quebrado no quilômetro cento e doze, os vinte e oito vizinhos teriam chegado na praia de noite sem quarto, sem comida e com o dinheiro perdido.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Perto das três da tarde o calor apertou e todo mundo seguiu o caminho de pedra até o pequeno lago escondido entre pedras claras. Água gelada, céu limpo e zero fila de ambulante.",
+      "gap": 0.12
+    },
+    {
+      "id": "l28",
+      "text": "Na manhã seguinte um ônibus novo finalmente chegou pra levar todo mundo de volta. Os moradores da vila entregaram cestinhas de doce caseiro e café moído na despedida.",
+      "gap": 0.16
+    },
+    {
+      "id": "l29",
+      "text": "Quando voltaram pro bairro, exigiram reembolso completo do organizador que vendeu a excursão falsa — e recuperaram metade do valor ainda na mesma semana.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "Quando caiu a noite, o sanfoneiro da vila tocou músicas que todo mundo sabia cantar de cor. Até os dois vizinhos que não se olhavam na garagem acabaram dividindo a mesma mesa de caldo verde.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "De volta à cidade na segunda cedo, os vinte e oito moradores juntaram os comprovantes de transferência e foram direto na porta da agência improvisada exigir a verdade sobre a pousada fantasma.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "O organizador sumiu antes do fim do mês, mas deixou a maior lição possível: nunca pague viagem cara sem conferir endereço real — e às vezes o caminho errado leva pro lugar certo.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "O que salvou o sábado foi ouvir o dono da venda contar por que tanta gente parava ali por engano e sempre acabava voltando nas férias seguintes de propósito.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "No fim das contas, quando planejaram o passeio do ano seguinte, ninguém quis mais saber de resort caro. O destino escolhido por unanimidade foi a pequena vila da serra do quilômetro cento e doze.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Num perrengue desses no meio da estrada, você estragava o fim de semana reclamando ou entrava na festa da vila igual essa turma?",
+      "gap": 0.11
+    }
+  ]
+}

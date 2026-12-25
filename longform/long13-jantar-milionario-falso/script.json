@@ -1,0 +1,201 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A maquininha apitou 'transação não autorizada' três vezes seguidas no meio do salão lotado — e Larissa, que já tinha reparado na etiqueta do paletó alugado há uma hora, resolveu deixar o silêncio trabalhar por dez segundos inteiros.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Alugou terno de linho caro por trezentos reais, pegou relógio emprestado do primo e reservou uma mesa ao lado da janela no restaurante mais caro do centro da cidade.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "Assim que sentaram, fechou o cardápio sem olhar os preços e falou alto pro garçom trazer o prato do chef, a entrada especial e a bebida mais cara da adega.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Em vinte minutos de conversa cheia de exageros sobre viagens que nunca fez, a conta daquela única mesa já passava tranquilo de mil e oitocentos reais.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Na véspera do encontro, Tiago chegou a pedir pro primo fotografar o carro importado do chefe só pra mandar no aplicativo — e se arrependeu amargamente quando precisou inventar por que veio de ônibus.",
+      "gap": 0.12
+    },
+    {
+      "id": "l06",
+      "text": "Ela sorria educada, ouvia em silêncio e pediu apenas um prato simples com água com gás. Mas notou logo no início que a etiqueta da manga do paletó ainda tava escondida por dentro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Tiago achava que ia parcelar tudo no cartão de crédito de emergência e resolver depois trabalhando hora extra o mês inteiro. Só esqueceu de conferir o limite disponível antes de sair de casa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "Às nove e meia ele levantou a mão todo confiante pedindo a conta. Quando o garçom abriu a pasta preta de couro, o total bateu mil oitocentos e quarenta reais.",
+      "gap": 0.16
+    },
+    {
+      "id": "l09",
+      "text": "Tiago engoliu em seco disfarçando o suor frio na testa. Tirou o cartão brilhando da carteira e entregou pro garçom como se fosse troco de padaria.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Bip! Transação não autorizada! A maquininha tocou tão alto no salão silencioso que até o casal da mesa ao lado virou o pescoço curioso pra olhar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "Ele tentou outro cartão com a mão tremendo. Recusado de novo! Tentou Pix e o sinal caiu no pior segundo possível. O rosto dele já tava quase da mesma cor da toalha vinho da mesa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "A cada tentativa falhada, mais clientes olhavam. O sorriso ensaiado sumiu por completo e o personagem de milionário derreteu em menos de dois minutos na frente da acompanhante.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Antes que o gerente chegasse, Tiago respirou fundo, olhou pro chão vermelho de vergonha e resolveu fazer a única coisa honesta daquela noite inteira: contou toda a verdade.",
+      "gap": 0.16
+    },
+    {
+      "id": "l14",
+      "text": "Disse baixinho: desculpa, eu não sou rico, esse terno é alugado e eu só queria te impressionar porque achei que alguém simples como eu nunca ia chamar a sua atenção.",
+      "gap": 0.11
+    },
+    {
+      "id": "l15",
+      "text": "O silêncio durou cinco segundos eternos. Ele fechou os olhos esperando ela levantar e ir embora. Em vez disso, ela soltou uma gargalhada leve e aliviada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l16",
+      "text": "Ela explicou sorrindo que já tinha percebido o terno alugado há uma hora — e que tava justamente quase indo embora porque odiava gente arrogante fingindo ser o que não é.",
+      "gap": 0.11
+    },
+    {
+      "id": "l17",
+      "text": "Ela dividiu o valor justo da mesa usando o próprio dinheiro e fez ele prometer pagar o resto com a única moeda que importava: sinceridade total no próximo encontro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l18",
+      "text": "Na sexta seguinte não teve restaurante de luxo nem relógio emprestado. Os dois foram comer pastel de queijo e tomar caldo de cana na barraca da praça rindo até quase meia-noite.",
+      "gap": 0.16
+    },
+    {
+      "id": "l19",
+      "text": "Tiago passou o mês seguinte trabalhando firme pra devolver cada centavo do empréstimo e quitar o aluguel do terno — mas nunca mais precisou vestir máscara nenhuma.",
+      "gap": 0.11
+    },
+    {
+      "id": "l20",
+      "text": "Quem tenta comprar admiração fingindo ter dinheiro quase sempre atrai o tipo errado de gente e ainda paga a conta mais cara da vida pela própria insegurança.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "Primeiro encontro bom não é o mais caro: é aquele em que você pode rir à vontade, ser quem você realmente é e pagar a conta sem precisar rezar pro cartão passar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Dois meses depois, o casal mais honesto do bairro continuava firme — e o único luxo que ele fazia questão de repetir era chegar sempre na hora certa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Quem passou por aquela semana inteira garante que cada pequeno detalhe fez diferença: os olhares trocados no elevador, a coragem de falar a verdade em voz alta e a paciência de esperar as provas antes de julgar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l24",
+      "text": "No fundo, quase toda história boa do bairro tem duas versões totalmente opostas circulando ao mesmo tempo — e só quando alguém para pra ouvir com calma é que a verdade inteira aparece na mesa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l25",
+      "text": "No dia seguinte o assunto ainda dominava a fila da padaria do Seu Zé. Cada morador dava seu palpite diferente enquanto esperava o pão quente sair da fornada da manhã.",
+      "gap": 0.12
+    },
+    {
+      "id": "l26",
+      "text": "Quando a poeira baixou de verdade, todo mundo concordou num único ponto: agir no impulso quase sempre piora a confusão, mas resolver cara a cara com honestidade sempre salva a vizinhança.",
+      "gap": 0.12
+    },
+    {
+      "id": "l27",
+      "text": "Os efeitos continuaram visíveis meses depois: menos briga boba no grupo, mais respeito nos corredores e uma certeza simples de que vizinho unido resolve problema muito mais rápido.",
+      "gap": 0.12
+    },
+    {
+      "id": "l28",
+      "text": "E pra quem acha que história de bairro é coisa pequena, vale lembrar: quase tudo que a gente aprende sobre caráter, confiança e justiça começa justamente dentro da própria rua.",
+      "gap": 0.12
+    },
+    {
+      "id": "l29",
+      "text": "Enquanto o garçom buscava a segunda maquininha, a acompanhante ficou em silêncio absoluto analisando não o dinheiro dele, mas como ele reagiria sob pressão real na frente de estranhos.",
+      "gap": 0.12
+    },
+    {
+      "id": "l30",
+      "text": "No dia seguinte Tiago devolveu o terno alugado, cancelou o cartão de limite alto e percebeu aliviado que a única pessoa que precisava aceitar ele simples era ele próprio.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "Desde aquele jantar ele repete pros amigos mais novos: se você precisa inventar uma conta bancária pra alguém gostar de você, já começou a história perdendo.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "Na verdade, Larissa tava observando cada exagero desde o primeiro brinde. O que mais irritava ela não era a falta de dinheiro — era a necessidade dele de inventar viagem e carro que nunca existiram.",
+      "gap": 0.11
+    },
+    {
+      "id": "l33",
+      "text": "Quando ele finalmente desligou o personagem e admitiu a verdade vermelhão de vergonha, o clima pesado virou uma conversa leve que nenhum jantar caro compra.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "Ostentar pra desconhecido custa caro. Verdade é de graça e ainda dura muito mais.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Três meses depois, o segundo encontro aconteceu de verdade — dessa vez numa pastelaria simples da esquina, sem terno alugado, sem foto falsa e com a conta dividida numa boa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "O garçom que assistiu aos três cartões recusados até sorriu aliviado quando Tiago finalmente parou de suar frio e assumiu a verdade — confessando depois que era a primeira vez no mês que via alguém ser honesto numa mesa VIP.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "No fim, o único dinheiro realmente perdido naquela noite foi o aluguel do terno — porque a vergonha ensinou uma lição que nenhum livro de finanças explica tão rápido.",
+      "gap": 0.11
+    },
+    {
+      "id": "l38",
+      "text": "Dava uma segunda chance depois da confissão honesta ou levantava da mesa assim que o terceiro cartão recusou?",
+      "gap": 0.11
+    }
+  ]
+}

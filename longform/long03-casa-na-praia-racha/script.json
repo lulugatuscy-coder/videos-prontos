@@ -1,0 +1,196 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Seis horas antes de entregar as chaves da casa na praia, Camila congelou olhando pro extrato bancário: a conta total bateu quatro mil e oitocentos reais, mas no grupo das seis amigas faltavam exatamente mil e quatrocentos.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Três semanas antes, tudo parecia sonho perfeito: divisão igualitária pra seis pessoas, oitocentos reais pra cada uma incluindo diária, mercado, churrasco e gasolina do carro alugado.",
+      "gap": 0.16
+    },
+    {
+      "id": "l03",
+      "text": "Mas o problema começou já no primeiro dia de estrada. Lívia trouxe o namorado de surpresa sem avisar ninguém — jurando que ele 'mal comia e dormia em qualquer colchonete no canto'.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Só que no supermercado ele escolheu o corte de carne mais caro da prateleira, duas caixas de bebida importada e insistiu pra passar tudo no mesmo carrinho coletivo porque depois acertava.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Enquanto isso, Bianca passou o feriado inteiro tirando foto na piscina e recusou ajudar a lavar um único prato dizendo que estava em descanso mental — mas foi a primeira a repetir três vezes o churrasco.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Quando Camila somou cada nota fiscal amassada na cozinha, a matemática não perdoou: o orçamento original de três mil reais tinha virado quatro mil e oitocentos sem ninguém perceber.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Na última manhã, Camila colocou o PDF limpo no grupo: cada pessoa ainda devia duzentos e trinta reais pra fechar o prejuízo no cartão dela antes de virar a fatura.",
+      "gap": 0.16
+    },
+    {
+      "id": "l08",
+      "text": "Em vinte minutos as duas que mais gastaram fizeram o clássico golpe da amizade moderna: visualizaram a mensagem, não responderam nada e postaram foto tomando drink na estrada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "O restante do grupo se dividiu na hora: duas pagaram certinho em cinco minutos, uma pediu desconto porque 'não bebeu álcool' e a conta do cartão de Camila ficou totalmente no vermelho.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Quando Camila ligou direto pra Lívia cobrando com calma, ouviu a frase mais cara de pau do feriado: amiga de verdade não fica cobrando centavo por causa de um namorado convidado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "Em vez de xingar no privado e sair como louca, Camila tomou uma atitude cirúrgica: tirou o extrato detalhado item por item e deixou bem claro no grupo qual era a parte exata de cada convidado.",
+      "gap": 0.16
+    },
+    {
+      "id": "l12",
+      "text": "Ninguém conseguiu rebater um único número porque todas as notas fiscais estavam fotografadas com data, hora e quem tinha pedido pra colocar no carrinho.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Pra piorar, na segunda noite o ar-condicionado do quarto principal quebrou e Bianca exigiu ficar no único quarto gelado porque 'tinha passado muito sol o dia inteiro'.",
+      "gap": 0.12
+    },
+    {
+      "id": "l14",
+      "text": "Na volta pela serra, ainda apareceu uma cobrança extra de pedágio e combustível que o motorista pediu pra rachar igualmente — mesmo tendo desviado quarenta quilômetros pra buscar uma amiga dele.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "No meio do domingo, uma das amigas mandou print escondido pra Camila mostrando que Lívia tava reclamando em outro grupo que Camila tinha ficado obcecada com dinheiro depois de crescer na carreira.",
+      "gap": 0.12
+    },
+    {
+      "id": "l16",
+      "text": "Uma semana depois as três que pagaram tudo em dia marcaram um café pra fechar as contas reais — e decidiram que nunca mais vão abrir mão de receber cem por cento adiantado antes de reservar qualquer casa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l17",
+      "text": "A fatura do cartão ainda chegou com duzentos reais de diferença que Camila escolheu engolir sozinha em vez de continuar discutindo com quem não tinha respeito pelo bolso alheio.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "No feriado seguinte, as quatro amigas de verdade fecharam uma pousada simples em cinco minutos — zero briga, zero planilha estourada e todo mundo voltando feliz pra casa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l19",
+      "text": "Hoje quando alguém pergunta no grupo se rola rachar casa grande pra dez pessoas, Camila responde com um único requisito: manda o Pix primeiro que depois a gente escolhe a data.",
+      "gap": 0.12
+    },
+    {
+      "id": "l20",
+      "text": "O saldo final daquela história foi cristalino: mil e quatrocentos reais é caro pra pagar numa viagem — mas às vezes sai barato pra descobrir exatamente quem vale a pena manter na sua mesa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l21",
+      "text": "No próximo fim de semana prolongado, o grupo antigo nem existia mais — e a paz da fatura fechada valeu mais do que qualquer pôr do sol na praia.",
+      "gap": 0.12
+    },
+    {
+      "id": "l22",
+      "text": "Logo que o aluguel da casa apareceu no grupo, Camila avisou que tinha taxa extra se passasse do limite de hóspedes — mas Lívia minimizou dizendo que ninguém ia notar um carro a mais.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Duas amigas que nem beberam álcool ficaram ainda mais revoltadas quando viram que o namorado convidado tinha levado até três garrafas extras pra casa sem avisar ninguém.",
+      "gap": 0.12
+    },
+    {
+      "id": "l24",
+      "text": "Bianca ainda comprou duas caixas de doce caro no crédito e tentou dividir o valor por igual entre quem nem gosta de açúcar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "Meio-dia em ponto: sem ter como escapar do próprio constrangimento, o namorado da Lívia acabou mandando um Pix silencioso sem mandar nem uma palavra. Bianca ainda pagou a metade resmungando.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "No sábado à noite as três que realmente cozinharam ficaram presas na pia enquanto as outras duas saíram pra tirar foto no mirante deixando tudo sujo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Na volta, a mãe de Camila resumiu tudo numa frase certeira: quem foge de pagar o que consumiu nunca fica pobre de dinheiro, fica pobre de caráter na frente de todo mundo.",
+      "gap": 0.12
+    },
+    {
+      "id": "l28",
+      "text": "Camila não levantou o tom de voz nem uma vez. Só imprimiu a nota inteira do mercado com marca-texto amarelo nas bebidas extras e colocou no meio da mesa da sala.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Quando o namorado percebeu que ia ficar feio até pros amigos dele, resolveu assumir a parte das carnes e pediu pra apagar a conversa do grupo antes de espalhar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "A viagem de volta durou duas horas num silêncio tão pesado que até o rádio desligado parecia alívio comparado à tensão no banco de trás.",
+      "gap": 0.11
+    },
+    {
+      "id": "l31",
+      "text": "Depois daquele feriado, Camila aprendeu a diferenciar quem gosta da sua companhia de quem só gosta de dividir conta barata sem assumir o próprio consumo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l32",
+      "text": "Hoje qualquer convite de viagem só anda depois que todo mundo confirma orçamento, lista de compras separada e pagamento integral antes de sair da cidade.",
+      "gap": 0.11
+    },
+    {
+      "id": "l33",
+      "text": "Quando a fatura finalmente fechou zerada no mês seguinte, as quatro amigas de verdade comemoraram pedindo pizza simples em casa sem nenhum climão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "Porque no fim das contas a planilha não estragou amizade nenhuma — só mostrou cedo demais quem nunca quis jogar limpo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "No grupo antigo ninguém mais ousou sugerir rachar casa de praia sem pagar adiantado — a regra agora virou boleto no nome de cada um ou nada feito.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "As quatro amigas de verdade ainda combinam um domingo simples de café na padaria todo mês, rindo alto do dia em que um saco de carvão e três garrafas extras separaram quem era parceira de quem só queria carona.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "Se você já dividiu viagem e sobrou prejuízo no seu cartão, manda esse episódio no grupo das suas amigas antes do próximo feriadão.",
+      "gap": 0.11
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Exatamente no meio da valsa dos quinze anos da Bia, toda a luz do salão morreu de repente, a música cortou de uma vez e o primo dela sumiu rindo perto do quadro de energia.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Pra pagar aquela festa simples, os pais da Bia passaram doze meses cortando cada gasto extra, vendendo doce no fim de semana e decorando cada lembrancinha à mão na mesa da cozinha.",
+      "gap": 0.16
+    },
+    {
+      "id": "l03",
+      "text": "Enquanto todo mundo celebrava o momento dela, o primo mais velho — sempre acostumado a ser o centro das atenções na família — ficou o jantar inteiro de cara fechada no canto reclamando de tudo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Primeiro ele trocou a música suave da entrada por um funk estourado sem querer. Depois 'esbarrou' na mesa de docinhos derrubando metade dos brigadeiros decorados no chão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Ninguém quis brigar pra não estragar a noite da aniversariante. Foi aí que ele resolveu dar o golpe final bem no segundo mais esperado: desligou a chave geral na hora exata da dança.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Nos primeiros cinco segundos Bia achou que tinha acabado tudo. Os convidados ficaram em silêncio no escuro esperando alguém gritar ou o choro começar no meio da pista.",
+      "gap": 0.16
+    },
+    {
+      "id": "l07",
+      "text": "Mas os amigos da escola reagiram mais rápido que qualquer adulto: em dez segundos sessenta celulares acenderam as lanternas pro alto formando uma roda brilhante em volta dela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "O DJ improvisa uma batida acústica na caixa portátil a bateria enquanto Rafa correu até o corredor dos fundos pra religar o disjuntor e descobrir por que a chave tinha descido.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "A chave não caiu por sobrecarga nenhuma. Ela estava travada pra baixo com fita isolante preta — e a única pessoa saindo dali correndo com a mão suja de fita era o primo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Quando a luz voltou forte pro salão, o pai da Bia segurou a emoção, chamou o primo e o pai dele em voz baixa fora da pista pra não manchar a lembrança principal da filha.",
+      "gap": 0.16
+    },
+    {
+      "id": "l11",
+      "text": "Diante da fita isolante e das duas testemunhas, o primo não teve saída: confessou envergonhado que morreu de ciúmes porque todo mundo só elogiava a festa e as notas da Bia.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "A decisão do pai foi firme e direta: o primo foi embora com os pais mais cedo pra pensar no estrago que tentou fazer — enquanto o resto da família voltou pra pista ainda mais animada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Bia tinha ensaiado os passos da valsa por seis semanas inteiras no corredor estreito de casa — só pra aquele momento durar menos de um minuto se o salão não tivesse unido força.",
+      "gap": 0.12
+    },
+    {
+      "id": "l14",
+      "text": "No instante em que a música parou, duas primas perceberam ele deslizando discretamente de costas perto do banner e guardaram a informação até a luz voltar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "A caixa de som portátil salvou o silêncio tocando a música favorita da Bia com todo mundo cantando em coro tão alto que quase nem precisava de microfone profissional.",
+      "gap": 0.12
+    },
+    {
+      "id": "l16",
+      "text": "Vó Rosa e duas vizinhas montaram uma bandeja nova de emergência com o que ainda tava intacto na cozinha — e ninguém sequer sentiu falta do resto que caiu.",
+      "gap": 0.12
+    },
+    {
+      "id": "l17",
+      "text": "Antes de sair pelo portão, o primo finalmente admitiu que não sabia lidar com ver outra pessoa da mesma idade sendo celebrada sem ele ser o destaque da família.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "No dia seguinte os colegas da sala inundaram o mural da escola com fotos da roda de lanternas — transformando uma tentativa de sabotagem na noite mais comentada do ano.",
+      "gap": 0.12
+    },
+    {
+      "id": "l19",
+      "text": "Os pais do primo combinaram pagar o valor da manutenção do quadro elétrico e suspenderam a saída dele por um mês inteiro até aprender a respeitar conquista dos outros.",
+      "gap": 0.12
+    },
+    {
+      "id": "l20",
+      "text": "Bia guardou uma foto emoldurada das luzes acesas no quarto: não como prova de quem tentou atrapalhar, mas de quantas pessoas acenderam luz quando tentaram apagar a dela.",
+      "gap": 0.12
+    },
+    {
+      "id": "l21",
+      "text": "Bia tinha escolhido cada música da entrada pensando nos pais, que trabalharam dobrado o ano inteiro sem comprar nada pra si só pra ver aquele sorriso.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "O primo chegou atrasado de propósito com sorriso falso, reclamou da comida simples na frente de todos e ficou rondando a porta do corredor dos fundos o tempo todo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "A avó reparou cedo no jeito inquieto dele perto do quadro de energia — mas nunca imaginou que alguém da própria família teria coragem de desligar a festa inteira.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Os amigos de sala formaram um corredor iluminado na mesma hora com os celulares pro alto, transformando um possível pesadelo numa das cenas mais bonitas da escola.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "Alguém trouxe uma caixinha a bateria do carro e a festa seguiu no ritmo certo enquanto o disjuntor ainda tava travado na parede dos fundos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "Fora da pista, o pai da Bia foi firme: ciúme entre jovens acontece, mas tentar humilhar a festa da família de propósito tem limite claro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Em menos de dez minutos ninguém mais falava do primo — só sobre a roda gigante de lanternas e o bolo quentinho servido pra todo mundo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Quando Bia abriu os vídeos que os amigos gravaram daquele momento, chorou de novo — só que dessa vez de orgulho por ver quanta gente correu proteger o sonho dela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Na reunião de família de domingo o clima ainda ficou gelado, mas todo mundo concordou num ponto: respeito se cobra cedo pra inveja não virar rotina.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "No quarto da Bia hoje brilha uma moldura simples com aquela frase: quando tentam apagar sua luz, sempre existe alguém pronto pra acender a própria.",
+      "gap": 0.11
+    },
+    {
+      "id": "l31",
+      "text": "O DJ novato que quase perdeu a noite agradeceu demais a reação da turma: nunca vi sessenta adolescentes salvarem uma valsa tão rápido no meio do escuro sem ninguém reclamar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "As fotos feitas na luz das telas ficaram tão bonitas que a fotógrafa contratada colocou aquela imagem bem na capa do próprio portfólio de festas de quinze anos.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "Naquela mesma noite os pais de Bia choraram abraçados dizendo que o maior presente nunca foi o salão perfeito — foi descobrir o coração gigante dos amigos dela.",
+      "gap": 0.12
+    },
+    {
+      "id": "l34",
+      "text": "A inveja só cresce quando todo mundo fica em silêncio fingindo não ver. Quando a família encara com firmeza e respeito, a festa continua ainda mais forte.",
+      "gap": 0.12
+    },
+    {
+      "id": "l35",
+      "text": "E o mais louco? A parte da festa que todo mundo gravou e guardou no coração não foi a decoração perfeita — foi exatamente a valsa no meio das sessenta lanternas de celular brilhando no escuro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "Quando a mãe de Bia postou o vídeo completo da valsa iluminada pelas telas de celular no domingo, até o primo que tentou sabotar recebeu uma enxurrada de comentários silenciosos dos próprios tios.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "Bia terminou a noite com o sorriso mais largo da vida inteira — sabendo que festa perfeita não é a que nunca dá erro, mas a que transforma qualquer apagão num momento impossível de esquecer.",
+      "gap": 0.11
+    },
+    {
+      "id": "l38",
+      "text": "Todo mundo conhece um parente que não aguenta ver ninguém bem sem tentar puxar o tapete. Na sua opinião, o pai fez certo em mandar ele embora na hora ou devia ter deixado ficar?",
+      "gap": 0.11
+    }
+  ]
+}

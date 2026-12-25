@@ -1,0 +1,191 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Com dez notas de cem reais no alto e doze celulares trancados num cadeado de ferro, alguém acabou de ser flagrado às onze da noite com uma segunda tela escondida na mochila!",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Ele riu olhando pra cara dos vizinhos e prometeu: quem entregar o aparelho trancado até o próximo domingo leva o prêmio inteiro pra casa. Se sobrar mais de um, divide na hora.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "O orgulho do bairro falou mais alto. Em dez minutos, doze moradores assinaram a folha: Seu Zé, Vó Rosa, Tiago, Dudu, Dona Jurema, o fiscal e até o próprio Breno pra provar que era fácil.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Todos os doze smartphones foram colocados no modo avião, embrulhados em etiquetas com nome e trancados numa caixa de ferro velha com cadeado pesado na portaria.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "O fiscal escreveu as três regras de ouro no quadro branco: primeiro, zero tela escondida; segundo, pedir aparelho emprestado elimina na hora; terceiro, qualquer denúncia precisa ter prova real.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Na segunda de manhã já parecia filme de sobrevivência. Tiago colocou a mão no bolso vazio catorze vezes antes mesmo de chegar no ponto de ônibus e perguntou a hora pra um poste.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Sem aplicativo de mapa, o Tiago teve que desenhar o caminho até o centro num pedaço de papelão e acabou entrando num bairro totalmente errado onde nunca tinha colocado o pé.",
+      "gap": 0.12
+    },
+    {
+      "id": "l08",
+      "text": "Antes das seis da tarde do primeiro dia, três competidores já batiam no vidro da portaria pedindo o cadeado aberto. Um disse que precisava confirmar o horário do dentista; outro simplesmente entrou em abstinência.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "No segundo dia, Dudu começou a andar com um caderno pequeno e um lápis atrás da orelha pra anotar recado, endereço e telefone de cor igual gente de mil novecentos e noventa e cinco.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Na quarta-feira, Dona Jurema protagonizou o momento mais engraçado da semana: ficou vinte minutos parada olhando pra panela de arroz porque esqueceu o passo a passo sem assistir tutorial curto.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "Todo dia às sete da manhã e às sete da noite o fiscal fazia a conferência pública do cadeado na frente de duas testemunhas pra garantir que ninguém violou a caixa durante a madrugada.",
+      "gap": 0.12
+    },
+    {
+      "id": "l12",
+      "text": "Chegando na metade do desafio, dos doze competidores iniciais restavam apenas quatro resistentes na disputa: Vó Rosa, Seu Zé, Dudu e o próprio criador da aposta, o Breno.",
+      "gap": 0.16
+    },
+    {
+      "id": "l13",
+      "text": "Só que os moradores notaram um comportamento esquisito logo na quinta à tarde. Enquanto os outros três sofriam na praça, Breno trancava a janela do apartamento e não descia nem pro café.",
+      "gap": 0.11
+    },
+    {
+      "id": "l14",
+      "text": "Às onze e meia da noite, Rafa voltando do curso parou na calçada e olhou pro quarto andar. A cortina tava fechada, mas uma luz azulada inconfundível piscava rápido exatamente no ritmo de quem tá deslizando vídeo curto.",
+      "gap": 0.11
+    },
+    {
+      "id": "l15",
+      "text": "O momento mais tenso da semana acontecia sempre depois das dez da noite, quando o silêncio do quarto fazia cada competidor sentir vontade de conferir o celular pelo menos uma vez antes de dormir.",
+      "gap": 0.11
+    },
+    {
+      "id": "l16",
+      "text": "Vó Rosa aproveitou a falta de tela pra abrir um caderno antigo de receitas de família e ensinou três vizinhas mais novas a fazer pão caseiro sem cronômetro digital nem vídeo acelerado.",
+      "gap": 0.12
+    },
+    {
+      "id": "l17",
+      "text": "Rafa tirou foto com o próprio celular — ele não tava na aposta — e registrou também o reflexo no espelho da janela de frente: dava pra ver o rosto sorrindo de Breno iluminado pela tela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l18",
+      "text": "Na sexta bem cedo, convocaram o fiscal e bateram na porta do Breno antes de ele acordar. Ele saiu bocejando e jurando que era a luz da TV velha sem antena.",
+      "gap": 0.11
+    },
+    {
+      "id": "l19",
+      "text": "Só que Dudu reparou no cabo branco saindo discretamente do zíper da mochila. Quando abriram na frente das testemunhas, caiu um celular reserva inteiro ligado num carregador portátil de vinte mil miliampères.",
+      "gap": 0.11
+    },
+    {
+      "id": "l20",
+      "text": "Rafa conferiu o vídeo duas vezes antes de mostrar pro grupo porque não acreditava que justamente o criador da aposta tivesse preparado um celular reserva carregado de antemão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "Breno tentou inventar que aquele aparelho era só pro despertador e pras emergências de trabalho. O fiscal leu a regra número um bem alto e riscou o nome dele com caneta vermelha.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Eliminado sob aplausos sarcásticos, Breno teve que deixar os mil reais trancados na portaria e assistiu do banco os três finalistas seguirem firmes pro fim de semana.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "E foi exatamente no quinto dia que aconteceu o milagre que ninguém tinha planejado: sem ninguém de cabeça baixa na tela, as pessoas começaram a olhar nos olhos e puxar conversa de verdade na padaria.",
+      "gap": 0.16
+    },
+    {
+      "id": "l24",
+      "text": "Na sexta à noite, algo raro aconteceu: vinte cadeiras de plástico apareceram na praça. Apareceu tabuleiro de dominó, dama, gente rindo de piada ruim e criança brincando de pega-pega até quase nove horas.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "O próprio Seu Zé contou no caderno: o movimento noturno de pão, café e refrigerante na praça simplesmente dobrou em quarenta e oito horas sem gastar um real de anúncio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "No sétimo dia às cinco e cinquenta da tarde, o bairro inteiro se juntou em volta da portaria. Os três finalistas — Vó Rosa, Seu Zé e Dudu — pareciam estranhamente tranquilos e descansados.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Seis horas em ponto! O fiscal girou a chave do cadeado com drama de programa de domingo. Em cinco segundos a caixa virou uma sinfonia infernal de apitos, alarmes e vibrações acumuladas.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Quando Dudu ligou a tela, bateu o recorde da semana: quatrocentas e oitenta e duas mensagens não lidas no grupo do condomínio, trinta e sete promoções falsas e apenas duas mensagens realmente importantes.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Cada um recebeu trezentos e trinta e três reais na mão. Mas antes de guardar o celular no bolso, Vó Rosa olhou pra praça cheia e falou uma frase que ninguém esqueceu.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "Ela disse: eu achei que ia perder uma semana da minha vida… e foi a primeira semana em três anos que eu realmente vi quem mora do meu lado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l31",
+      "text": "Desde aquele domingo, todo primeiro sábado do mês a caixa de ferro volta pra praça — dessa vez sem aposta de dinheiro — só pro bairro voltar a conversar olho no olho.",
+      "gap": 0.11
+    },
+    {
+      "id": "l32",
+      "text": "Mesmo depois de eliminado, Breno ainda tentou negociar dizendo que pagava o dobro se ninguém postasse a foto dele dormindo com o celular reserva colado na testa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "Quando finalmente abriram a caixa no domingo, a maior surpresa não foi o prêmio dividido — foi descobrir que trezentas mensagens do grupo não tinham nada de urgente.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "No sábado de sol, os próprios comerciantes da esquina doaram suco e salgado porque fazia anos que a praça não juntava tanta gente conversando sem fone de ouvido.",
+      "gap": 0.12
+    },
+    {
+      "id": "l35",
+      "text": "Na segunda-feira seguinte, quando todo mundo voltou a trabalhar normalmente, metade da turma já tinha silenciado cinco grupos barulhentos e descoberto que a vida real rende conversa bem melhor.",
+      "gap": 0.12
+    },
+    {
+      "id": "l36",
+      "text": "E você: aguentaria até terça sem abrir uma única notificação ou pedia arrego ainda no primeiro almoço?",
+      "gap": 0.11
+    }
+  ]
+}

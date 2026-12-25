@@ -1,0 +1,201 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Faltavam exatamente quarenta minutos pra apresentação pro diretor geral quando Marina paralisou no botão imprimir: havia um zero a mais numa nota fiscal assinada pelo próprio chefe — um rombo de quarenta mil reais que ia explodir no colo dela.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Durante oito meses inteiros, Marina carregava café, organizava slide de última hora e ouvia o gerente Marcos dizer rindo na frente do time que estagiário só serve pra conferir fonte e data.",
+      "gap": 0.16
+    },
+    {
+      "id": "l03",
+      "text": "Naquela sexta à tarde, Marcos largou uma pasta enorme na mesa dela dizendo com pressa: sobe esses números pro sistema logo porque já tá tudo conferido por mim — e vai pro meu nome se passar na revisão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Qualquer pessoa cansada teria só apertado enviar pra ir embora cedo. Mas Marina resolveu bater linha por linha com os recibos originais — e encontrou o desastre escondido na aba três da planilha.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Ela salvou cópia no e-mail pessoal e respirou fundo. Se ficasse calada e enviasse, a bomba estourava na segunda e Marcos ia culpar a estagiária por 'digitação descuidada'.",
+      "gap": 0.16
+    },
+    {
+      "id": "l06",
+      "text": "Quando Marina bateu na porta dele mostrando o erro discretamente pra resolver juntos antes da reunião, Marcos gelou por um segundo — e logo virou o jogo tentando intimidar ela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Ele falou baixo com sorriso frio: você corrige isso calada, não fala uma vírgula pro diretor e eu assino sua efetivação segunda-feira. Se abrir a boca, você sai daqui queimada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "Foi o maior teste moral da vida dela: aceitar um erro que não era dela pra garantir o salário fixo que ela precisava pra pagar a faculdade… ou arriscar tudo pela verdade.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Na sala de vidro cheia de executivos, Marcos começou o discurso confiante apontando pro gráfico — sem saber que Marina ainda tinha a cópia original do próprio e-mail com data e hora.",
+      "gap": 0.16
+    },
+    {
+      "id": "l10",
+      "text": "No meio do slide, o diretor geral franziu a testa e apontou exatamente pra linha suspeita: espera aí, por que esse fornecedor cobrou quarenta mil a mais nesse mês?",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "Sem pensar duas vezes, Marcos olhou direto pra cadeira da estagiária e jogou a culpa ao vivo: infelizmente deixei a Marina subir esse lançamento sem checar direito.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "Silêncio congelante. Marina levantou calma, projetou na parede o e-mail original enviado por ele com o erro já assinado e o print do horário em que ela pediu revisão antes da reunião.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "O rosto de Marcos despencou de cor em três segundos. O diretor leu cada linha sem dizer uma palavra, fechou o notebook dele e pediu pra todo mundo deixar os dois a sós na sala.",
+      "gap": 0.11
+    },
+    {
+      "id": "l14",
+      "text": "No caminho de volta pro ponto de ônibus na sexta anterior, Marina quase desistiu — chorou baixo pensando na mensalidade da faculdade que dependia daquela vaga efetiva.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "Foi uma amiga mais velha de trabalho que disse a frase que virou a chave: se você assumir erro de quarenta mil uma vez, vira o escudo oficial dele até o dia em que ele precisar te demitir.",
+      "gap": 0.12
+    },
+    {
+      "id": "l16",
+      "text": "Sem gritar nem armar cena, Marina organizou tudo em ordem cronológica: versão um enviada por ele, cálculo corrigido feito por ela e mensagem pedindo aprovação formal.",
+      "gap": 0.12
+    },
+    {
+      "id": "l17",
+      "text": "Quando a notícia se espalhou pelo andar, três outros colegas admitiram aliviados que já tinham visto falhas parecidas antes — mas nunca tiveram coragem de registrar prova.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "No primeiro projeto sob nova liderança, Marina fez questão de dar crédito público a cada colega que ajudou — mudando completamente o clima pesado daquele escritório.",
+      "gap": 0.12
+    },
+    {
+      "id": "l19",
+      "text": "O mais irônico? No primeiro trimestre dela com acesso completo ao sistema, os custos extras do setor caíram trinta por cento só porque alguém passou a conferir antes de assinar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l20",
+      "text": "Três semanas depois ainda chegou um áudio curto de Marcos tentando dizer que tudo foi mal-entendido. Marina só visualizou, arquivou e voltou pro projeto novo.",
+      "gap": 0.12
+    },
+    {
+      "id": "l21",
+      "text": "No trabalho corporativo não basta trabalhar bem em silêncio: você precisa sempre deixar rastro claro do que fez — e nunca assinar embaixo de atalho sujo.",
+      "gap": 0.12
+    },
+    {
+      "id": "l22",
+      "text": "No mesmo instante em que bateu o olho no zero extra, Marina conferiu os três meses anteriores e descobriu que aquela mesma assinatura já tinha gerado prejuízo antes.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "No refeitório o gerente chegou a sentar perto dela sorrindo falso só pra lembrar que a carta de efetivação ainda tava 'em análise na mesa dele'.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "A amiga mais experiente ensinou um segredo simples: nunca discuta sem registro escrito — e sempre mande e-mail resumindo tudo que foi conversado em voz baixa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "Uma hora antes da reunião, Marcos pediu pra Marina alterar apenas o gráfico final deixando a linha suspeita escondida numa nota de rodapé ilegível.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "Marina recusou educadamente em uma linha por escrito — sabendo que aquela resposta provavelmente ia custar o emprego dela se o diretor acreditasse na versão do chefe.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Quando os prints apareceram na tela grande, ninguém na sala ousou tossir. Marcos tentou dizer que era 'brincadeira de teste interno', mas o diretor fechou a pasta na hora.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Dois colegas mais velhos aplaudiram baixinho quando Marina voltou pra mesa com o crachá novo de efetivada e o respeito inteiro da diretoria.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Com o salário fixo garantido no mês seguinte, ela conseguiu quitar a matrícula inteira da faculdade sem depender de favor de ninguém.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "Chefe bom corrige erro junto; chefe covarde empurra a conta no nome de quem ganha menos. E nunca vale a pena vender a própria consciência por ameaça.",
+      "gap": 0.11
+    },
+    {
+      "id": "l31",
+      "text": "Três meses depois, Marina ainda checa a aba três de toda planilha antes de apertar enviar — hábito que nunca mais vai deixar ela na mão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l32",
+      "text": "Um analista sênior puxou Marina de lado logo cedo e confirmou que aquele mesmo chefe já tinha empurrado prejuízo pequeno antes no colo de um estagiário que acabou saindo sem defender o próprio nome.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "Quando o diretor assinou o contrato novo dela, deixou claro que integridade vale mais do que planilha bonita — e promoveu o projeto que Marina vinha sugerindo havia meses.",
+      "gap": 0.12
+    },
+    {
+      "id": "l34",
+      "text": "Com o primeiro aumento na conta, ela levou a família inteira pra jantar no mesmo restaurante que antes só via pela janela do ônibus voltando da aula.",
+      "gap": 0.12
+    },
+    {
+      "id": "l35",
+      "text": "Na segunda cedo, Marcos já não tava mais na mesa da gerência. E Marina recebeu a carta de efetivação direto das mãos do diretor — com um conselho curto: nunca deixa ninguém apagar seu nome.",
+      "gap": 0.16
+    },
+    {
+      "id": "l36",
+      "text": "Agora fica a dúvida real do mercado de trabalho: se você tivesse contas vencendo e um chefe poderoso te pressionasse pra cobrir um erro dele, você encarava o risco igual a Marina ou ficava calado?",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "No mês seguinte, o próprio diretor chamou a estagiária pra ajudar a revisar todos os fechamentos antigos do setor — e o medo de falar a verdade acabou abrindo a primeira porta real da carreira dela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l38",
+      "text": "Já tentaram jogar a culpa de um erro grande nas suas costas no trabalho? Como você reagiu na hora — enfrentou com prova ou engoliu calado?",
+      "gap": 0.11
+    }
+  ]
+}

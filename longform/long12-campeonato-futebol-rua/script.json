@@ -1,0 +1,196 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Faltavam cinco segundos no cronômetro da final, o placar tava empatado em dois a dois e o atacante mais rápido do bairro rico saiu completamente sozinho cara a cara com um goleiro de cinquenta e oito anos!",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Eles riram alto quando leram a lista do time da Rua das Acácias: Seu Zé de cinquenta e oito anos no gol, Dudu que cansava no segundo minuto, Tiago de óculos presos com elástico e o jovem Léo no ataque.",
+      "gap": 0.11
+    },
+    {
+      "id": "l03",
+      "text": "O capitão rival até mandou áudio zoando no grupo dizendo que ia ganhar de dez a zero sem suar a camisa e já pediu pra reservarem o troféu antes mesmo de a bola rolar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Sem patrocinador nem reserva, cada jogador improvisou a própria camisa branca pintada à mão com caneta de tecido na cozinha da Vó Rosa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "E quem aceitou treinar aquele time improváveis? A própria Vó Rosa, que nunca jogou bola mas conhecia cada manha de marcação e resistência melhor do que muito técnico famoso.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "A regra dela era clara: esqueçam drible bonito pra câmera. Defendam juntos, corram um pelo outro e toquem a bola rápida assim que o rival tentar aparecer demais.",
+      "gap": 0.16
+    },
+    {
+      "id": "l07",
+      "text": "Logo na estreia ninguém acreditava no placar: empate heróico em um a um com Seu Zé defendendo um pênalti no último lance pulando igual gato com o avental dobrado na bolsa.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "Na semifinal choveu forte e a quadra virou piscina. Mesmo com os favoritos rindo na arquibancada, o time da rua venceu por dois a um na pura raça e caiu direto na grande final.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Na quarta-feira caiu uma chuva fina bem na hora do treino e ninguém arredou o pé da quadra. Até Dona Jurema levou garrafa de café quente e guarda-chuva pra acompanhar a marcação.",
+      "gap": 0.12
+    },
+    {
+      "id": "l10",
+      "text": "De zero expectativas pra mais de duzentos moradores espremidos em volta do alambrado na manhã de domingo esperando o jogo mais falado do ano inteiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l11",
+      "text": "O primeiro tempo parecia pesadelo. Os rivais abriram dois a zero em dez minutos jogando com velocidade absurda e provocando a torcida cada vez que chutavam pro gol.",
+      "gap": 0.16
+    },
+    {
+      "id": "l12",
+      "text": "No intervalo ninguém abaixou a cabeça. Vó Rosa olhou no olho de cada um e disse apenas: eles tão cansados de olhar pro próprio reflexo; agora é a vez de jogar com coração.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "Aos quatro minutos do segundo tempo, Tiago recuperou uma bola difícil na linha lateral, cruzou forte e o jovem Léo acertou um chute bonito no ângulo: dois a um e a praça explodiu.",
+      "gap": 0.11
+    },
+    {
+      "id": "l14",
+      "text": "Faltando três minutos pro fim, Dudu tirou fôlego de onde não existia, tabelou com Rafa e bateu rasteiro no canto oposto: dois a dois! A arquibancada tremeu igual final profissional.",
+      "gap": 0.11
+    },
+    {
+      "id": "l15",
+      "text": "Dudu confessou depois que no intervalo quase pediu pra sair porque o fôlego tinha acabado, mas viu o olhar firme do Seu Zé com cinquenta e oito anos suando sem reclamar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l16",
+      "text": "Cinco segundos no relógio. Contra-ataque mortal do rival: o atacante saiu sozinho cara a cara com Seu Zé e bateu forte buscando o canto alto.",
+      "gap": 0.11
+    },
+    {
+      "id": "l17",
+      "text": "Seu Zé voou no limite, desviou com a ponta dos dedos na trave e ainda lançou direto pro Léo disparar sozinho no último segundo da partida.",
+      "gap": 0.11
+    },
+    {
+      "id": "l18",
+      "text": "O apito final soou meio segundo depois da bola balançar a rede! Três a dois pro time mais subestimado de toda a história do campeonato do bairro!",
+      "gap": 0.11
+    },
+    {
+      "id": "l19",
+      "text": "Não sobrou ninguém sentado. Criança, avô e comerciante invadiram a quadra abraçando Seu Zé e Vó Rosa como se tivessem acabado de trazer uma taça mundial pra casa.",
+      "gap": 0.16
+    },
+    {
+      "id": "l20",
+      "text": "Até o capitão rival que tinha zombado no início tirou o chapéu, entrou na fila da padaria pra cumprimentar Seu Zé e pagou uma rodada de refrigerante pra rua inteira.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "O troféu simples de metal dourado ficou exposto bem ao lado da caixa registradora até o próximo verão — lembrete diário de que talento sem união perde pra quem luta junto.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "O prêmio em dinheiro foi dividido em bolas novas e redes reforçadas pra todas as crianças da escola municipal do quarteirão treinarem de graça.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Aquele domingo provou de novo uma verdade antiga do esporte e da vida: nunca ria de quem aparece com camisa simples — às vezes são eles que escrevem a maior virada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Qual foi a virada mais maluca ou o jogo inesquecível que você já viu na sua vida ou na sua rua? Conta aí nos comentários que eu leio todos!",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "E uma coisa é certa: no próximo campeonato ninguém nunca mais vai subestimar um time treinado pela Vó Rosa com Seu Zé debaixo das traves.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "Quem passou por aquela semana inteira garante que cada pequeno detalhe fez diferença: os olhares trocados no elevador, a coragem de falar a verdade em voz alta e a paciência de esperar as provas antes de julgar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l27",
+      "text": "No fundo, quase toda história boa do bairro tem duas versões totalmente opostas circulando ao mesmo tempo — e só quando alguém para pra ouvir com calma é que a verdade inteira aparece na mesa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l28",
+      "text": "No dia seguinte o assunto ainda dominava a fila da padaria do Seu Zé. Cada morador dava seu palpite diferente enquanto esperava o pão quente sair da fornada da manhã.",
+      "gap": 0.12
+    },
+    {
+      "id": "l29",
+      "text": "Quando a poeira baixou de verdade, todo mundo concordou num único ponto: agir no impulso quase sempre piora a confusão, mas resolver cara a cara com honestidade sempre salva a vizinhança.",
+      "gap": 0.12
+    },
+    {
+      "id": "l30",
+      "text": "Os efeitos continuaram visíveis meses depois: menos briga boba no grupo, mais respeito nos corredores e uma certeza simples de que vizinho unido resolve problema muito mais rápido.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "E pra quem acha que história de bairro é coisa pequena, vale lembrar: quase tudo que a gente aprende sobre caráter, confiança e justiça começa justamente dentro da própria rua.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "Quando a bola do terceiro gol balançou a rede, o porteiro Beto desligou o rádio da portaria e correu pro meio da quadra comemorando como se tivesse vencido o campeonato nacional.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "No segundo tempo o calor derreteu até o gás dos favoritos que riam na linha lateral no começo do jogo — enquanto o time improvisado corria dobrado sem reclamar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l34",
+      "text": "Gente que nunca assistiu futebol parou no alambrado gritando junto porque sentiu que aquela partida tinha virado questão de honra pro quarteirão inteiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Da última linha das apostas direto pro topo do pódio da praça — sem patrocinador, sem soberba e com o bairro inteiro empurrando até o último apito.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "E a taça barata de metal dourado segue firme bem ao lado da caixa registradora — prova silenciosa de que camisa simples nunca impediu ninguém de entrar pra história da rua.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "No domingo seguinte, até os rivais derrotados apareceram pra pedir revanche amistosa — mas agora trazendo suco pro intervalo e tratando o time da padaria com o respeito merecido.",
+      "gap": 0.11
+    }
+  ]
+}

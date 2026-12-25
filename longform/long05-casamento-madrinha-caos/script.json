@@ -1,0 +1,201 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Às dez da manhã, já de maquiagem feita e cabelo preso, a noiva Lívia abriu o WhatsApp e leu a única mensagem que paralisou o coração dela: o número do buffet tava bloqueado e o salão amanheceu trancado com corrente.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Eles tinham pago dezoito mil reais à vista juntando salário por dois anos inteiros. Sem comida, sem mesa, sem cadeira e com cento e vinte convidados saindo de casa em menos de quatro horas.",
+      "gap": 0.16
+    },
+    {
+      "id": "l03",
+      "text": "Lívia caiu no sofá chorando sem conseguir respirar direito. O noivo Rafa tentava ligar desesperado pra polícia, mas ninguém devolvia dinheiro nem montava almoço até as quatro da tarde.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Foi aí que a madrinha Bianca — amiga desde o colégio — trancou o banheiro por trinta segundos, lavou o rosto gelado e decidiu uma coisa maluca: o casamento vai acontecer hoje de qualquer jeito.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "Bianca abriu o telefone e mandou o áudio mais direto da vida dela no grupo de contatos: precisamos de mesas, flores, bolo e comida quente em três horas ou minha melhor amiga desmaia no altar.",
+      "gap": 0.16
+    },
+    {
+      "id": "l06",
+      "text": "O plano foi dividido em quatro frentes simultâneas: cozinha improvisada com oito voluntárias, decoração usando toalhas brancas e vasos emprestados, som caseiro e transporte de sessenta cadeiras da igreja.",
+      "gap": 0.11
+    },
+    {
+      "id": "l07",
+      "text": "Seu Zé fechou a porta da frente da padaria na hora só pra montar dois bolos altos brancos com flores frescas enquanto a turma inteira fritava salgado e preparava bandeja de macarrão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l08",
+      "text": "Quando parecia finalmente encaixar às duas e meia da tarde, o céu escureceu de repente e começou um vento frio forte ameaçando derrubar todas as toalhas brancas recém-colocadas.",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Sem reclamar, trinta pessoas carregaram cada mesa, cada vaso e cada bolo correndo pro salão coberto antes da primeira gota cair. Em vinte e cinco minutos tava tudo pronto de novo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Quando o carro da noiva parou na porta às quatro em ponto, Lívia desceu esperando um salão vazio. Em vez disso, encontrou um corredor inteiro iluminado com luz quente e cento e vinte sorrisos de pé.",
+      "gap": 0.16
+    },
+    {
+      "id": "l11",
+      "text": "O jantar não tinha nome em francês nem garçom de luva branca — mas foi o casamento mais comentado da família inteira. Todo mundo comeu bem, riu alto e dançou até quase meia-noite.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "A mãe de Lívia quase desmaiou quando viu a corrente enferrujada na porta do salão — mas em dez minutos já tava na cozinha descascando batata pra duzentos salgados.",
+      "gap": 0.12
+    },
+    {
+      "id": "l13",
+      "text": "O maior medo da Bianca era algum convidado de fora perceber o improviso e começar a falar mal — mas quando os tios viram todo mundo carregando cadeira junto, entraram direto na fila pra ajudar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l14",
+      "text": "No meio da correria uma barra do vestido da noiva sujou de graxa do porta-malas. Uma costureira aposentada do segundo andar resolveu tudo com agulha, linha e sabão de coco em oito minutos.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "Na hora do brinde, Bianca nem conseguiu terminar a primeira frase sem voz embargada: quem me dera toda amizade sobrevivesse a um sábado desses sem fugir pelo portão.",
+      "gap": 0.12
+    },
+    {
+      "id": "l16",
+      "text": "No papel, o casamento improvisado custou menos de um quinto do orçamento original — e deixou uma dívida de gratidão que dinheiro nenhum consegue pagar.",
+      "gap": 0.12
+    },
+    {
+      "id": "l17",
+      "text": "Depois do susto, todas as noivas do bairro criaram uma regra rígida: nunca pagar cem por cento de buffet antes da entrega real e sempre checar processos antigos do CNPJ.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "O tio da noiva, que nunca gostou de festa barulhenta, passou a semana inteira elogiando o bolo simples da padaria dizendo que foi o melhor casamento dos últimos vinte anos.",
+      "gap": 0.12
+    },
+    {
+      "id": "l19",
+      "text": "O vídeo da entrada de Lívia descobrindo o salão iluminado bateu o recorde da família inteira — prova de que plano B feito com amor quase sempre esmaga o plano A.",
+      "gap": 0.12
+    },
+    {
+      "id": "l20",
+      "text": "Rafa quase desmaiou quando foi na porta da empresa falsa e descobriu que não havia um único telefone atendendo nem nota emitida no endereço cadastrado.",
+      "gap": 0.11
+    },
+    {
+      "id": "l21",
+      "text": "A diretora da escola do bairro liberou sessenta cadeiras dobráveis extra em menos de vinte minutos assim que ouviu que era o casamento do ex-aluno mais querido da rua.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Sem orçamento pra buquê importado, três vizinhas colheram flores frescas do próprio quintal e montaram um arranjo simples que ficou ainda mais cheiroso nas fotos.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "Quando a marcha improvisada tocou no violão, os tios mais durões que chegaram desconfiados acabaram enxugando lágrima discreta no fundo do salão.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Macarrão caseiro quentinho, pastel crocante, bolo branco fresco e refrigerante gelado — zero frescura, fila repetindo duas vezes e ninguém indo embora com fome.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "Os outros quatro casais enganados pelo mesmo buffet uniram provas na semana seguinte e conseguiram bloquear a conta da empresa na justiça.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "Quando parte da devolução caiu na conta, Lívia e Rafa fizeram questão de pagar primeiro a farinha e os ingredientes de quem correu ajudar sem pedir nada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "A madrinha Bianca ganhou um quadro enorme na sala nova do casal: sem ela lavar o rosto no banheiro e recusar desistir, aquele sábado teria terminado em choro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Se você tá planejando festa grande esse ano, divide sempre os pagamentos por etapa e visita o fornecedor de surpresa uma semana antes pra nunca levar golpe.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Olhando hoje pra foto oficial daquela tarde, dá pra perceber fácil que o sorriso da noiva não era pelo preço do salão — era por saber quem tava realmente do lado dela.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "Quando o bolo branco de dois andares finalmente atravessou a porta do salão carregado por dois vizinhos cuidadosos, todo mundo soltou um suspiro coletivo de alívio.",
+      "gap": 0.12
+    },
+    {
+      "id": "l31",
+      "text": "A irmã da noiva contou depois que aquela união improvisada fez o casamento significar o triplo pro casal — porque mostrou quem realmente aparece quando o plano desaba.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "Até os enfeites simples feitos com potinho de vidro reciclado e fita branca viraram elogio oficial de cada convidado que postou foto da festa no fim de semana.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "Um ano depois do susto, Rafa e Lívia fizeram o primeiro aniversário de casamento exatamente na mesma praça servindo o mesmo bolo fresco da padaria.",
+      "gap": 0.12
+    },
+    {
+      "id": "l34",
+      "text": "Na terça-feira seguinte, o dono do buffet falso acabou exposto na reportagem local depois que mais quatro casais denunciaram o mesmo golpe — e a polícia congelou a conta dele.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Um mês depois, metade do dinheiro voltou na justiça. Lívia olhou pra Bianca rindo e fez a pergunta que divide qualquer casal: você usaria esse dinheiro pra fazer uma segunda festa cara ou viajava logo pro exterior e deixava a festa simples na memória?",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "Até hoje, sempre que alguém da rua reclama que a festa não vai sair igual à foto da internet, o casal só abre o álbum daquele sábado e ri — o bolo torto da padaria continua sendo a estrela favorita.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "Madrinha de verdade não é só a que combina a cor do vestido na entrada: é a que segura o caos pelas duas mãos quando tudo desaba seis horas antes do altar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l38",
+      "text": "Agora responde aqui: festa luxuosa com desconhecidos ou casamento simples feito por quem te ama de verdade? Deixa o seu voto nos comentários.",
+      "gap": 0.11
+    }
+  ]
+}

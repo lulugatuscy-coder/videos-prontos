@@ -1,0 +1,196 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+18%",
+  "pitch": "+20Hz",
+  "lead": 0.06,
+  "gap": 0.14,
+  "tail": 0.6,
+  "trim": true,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Três da manhã de terça-feira, prova importante às oito, e Sofia encontrou sete desconhecidos na sala dela, a pia entupida de macarrão velho e o único caderno de resumo usado de apoio de copo molhado.",
+      "gap": 0.16
+    },
+    {
+      "id": "l02",
+      "text": "Duas semanas antes, na correria da volta às aulas de janeiro, tudo parecia ideal: rachar um apartamento simples perto da universidade pra economizar setecentos reais por mês com uma colega 'calma, limpa e focada nos estudos'.",
+      "gap": 0.16
+    },
+    {
+      "id": "l03",
+      "text": "A paz durou exatamente setenta e duas horas. No terceiro dia começaram as roupas jogadas no sofá, comida esquecida dentro da mochila e música alta tocando às duas da madrugada sem nenhum aviso prévio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l04",
+      "text": "Quando Sofia colocou uma tabela simples de tarefas na porta da geladeira — cada uma lava o próprio prato no mesmo dia — a colega riu e disse que não gostava de 'energia tóxica de cobrança'.",
+      "gap": 0.11
+    },
+    {
+      "id": "l05",
+      "text": "A gota d'água veio quando a comida especial que Sofia comprava contada pro mês inteiro começou a desaparecer misteriosamente antes do almoço — inclusive um pote caro que tava identificado com nome.",
+      "gap": 0.11
+    },
+    {
+      "id": "l06",
+      "text": "Sofia anotou cada absurdo num caderno em quinze dias: luz esquecida acesa toda noite, três festas sem pedir licença, conta de água dobrada e zero sinal de metade do aluguel prometido pro dia cinco.",
+      "gap": 0.16
+    },
+    {
+      "id": "l07",
+      "text": "Na primeira segunda-feira de aula, Sofia tentou dormir às onze horas depois de um dia puxado — e acabou ouvindo uma série inteira em volume de cinema saindo da sala sem fone nenhum.",
+      "gap": 0.12
+    },
+    {
+      "id": "l08",
+      "text": "Quando sentou pra conversar com calma pedindo respeito mínimo, ouviu a invertida clássica: você tá sendo chata e controladora igual mãe, todo mundo na faculdade vive assim!",
+      "gap": 0.11
+    },
+    {
+      "id": "l09",
+      "text": "Com o sono destruído e a conta bancária no limite, Sofia quase trancou o semestre inteiro achando que não ia conseguir estudar e trabalhar naquele ambiente caótico.",
+      "gap": 0.11
+    },
+    {
+      "id": "l10",
+      "text": "Mas antes de sair gritando ou quebrar coisa, ela leu o contrato de locação linha por linha — e descobriu um trunfo decisivo: a colega sequer tinha registrado o nome dela como moradora oficial com o proprietário.",
+      "gap": 0.16
+    },
+    {
+      "id": "l11",
+      "text": "Sofia apresentou as fotos da bagunça, os comprovantes de pagamento que só saíam da conta dela e combinou direto com o dono do imóvel pra encerrar a parceria amigável em sete dias.",
+      "gap": 0.11
+    },
+    {
+      "id": "l12",
+      "text": "No sábado de manhã, sem barraco e com tudo registrado em vídeo pra não levar culpa por móvel quebrado, a colega levou as malas resmungando que 'ninguém mais aguentava tanta regra'.",
+      "gap": 0.11
+    },
+    {
+      "id": "l13",
+      "text": "No início a colega insistiu tanto pra não envolver o dono do imóvel no papel porque 'dava muito trabalho burocrático' — mal sabia Sofia que esse detalhe salvaria ela duas semanas depois.",
+      "gap": 0.12
+    },
+    {
+      "id": "l14",
+      "text": "Nos primeiros dias ainda tentou ser gentil dividindo pão e café pra criar amizade — até perceber que gentileza sem limite vira convite aberto pra abuso diário.",
+      "gap": 0.12
+    },
+    {
+      "id": "l15",
+      "text": "Numa terça-feira comum ela trouxe gente da outra turma pra beber no tapete da sala e ainda pediu pra Sofia baixar a luz do quarto porque tava atrapalhando a foto do grupo.",
+      "gap": 0.12
+    },
+    {
+      "id": "l16",
+      "text": "Quando a primeira fatura chegou o dobro do normal por causa do chuveiro demorado e do ar-condicionado ligado com a janela aberta, a colega disse que não podia pagar porque gastou tudo em roupa.",
+      "gap": 0.12
+    },
+    {
+      "id": "l17",
+      "text": "Sofia teve que ir estudar na biblioteca pública e até no banco do ponto de ônibus pra conseguir revisar matéria sem barulho de caixa de som vibrando na parede.",
+      "gap": 0.12
+    },
+    {
+      "id": "l18",
+      "text": "O proprietário reconheceu imediatamente o erro e apoiou Sofia porque ela sempre pagou rigorosamente em dia — liberando a troca de fechadura logo após a saída das malas.",
+      "gap": 0.12
+    },
+    {
+      "id": "l19",
+      "text": "A nova companheira de quarto trouxe uma planilha simples no primeiro dia combinando limpeza, visitas e compras separadas — sem drama e com respeito desde a primeira hora.",
+      "gap": 0.12
+    },
+    {
+      "id": "l20",
+      "text": "No fim do semestre Sofia passou em todas as matérias com folga e ainda descobriu a verdade mais óbvia da vida adulta: paz dentro de casa não tem preço nem desconto.",
+      "gap": 0.12
+    },
+    {
+      "id": "l21",
+      "text": "Véspera de apresentação importante na faculdade e Sofia passou duas horas usando fone no máximo tentando decorar matéria em cima da cama enquanto a sala virava bar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l22",
+      "text": "Ela voltou cansada do estágio esperando o resto de comida que deixou pronta no domingo — e encontrou apenas o pote lavado mal e porcamente na pia.",
+      "gap": 0.11
+    },
+    {
+      "id": "l23",
+      "text": "A mãe dela sugeriu ao telefone que ela aguentasse firme mais um mês pra não perder o depósito do aluguel, mas Sofia percebeu que saúde mental também custa dinheiro.",
+      "gap": 0.11
+    },
+    {
+      "id": "l24",
+      "text": "Foi revisando as cláusulas com atenção que ela percebeu que tinha total respaldo legal pra trocar de moradora sem arcar com multa nenhuma.",
+      "gap": 0.11
+    },
+    {
+      "id": "l25",
+      "text": "O proprietário ouviu cada detalhe, conferiu as fotos da bagunça e apoiou Sofia na hora — elogiando a postura firme e educada dela em todo o processo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l26",
+      "text": "Na saída, a colega ainda tentou fazer cena dizendo que ninguém gostava de conviver com gente organizada — mas deixou as chaves e sumiu sem pagar a luz atrasada.",
+      "gap": 0.11
+    },
+    {
+      "id": "l27",
+      "text": "Sofia fechou a pequena conta pendente sozinha pra virar a página de vez e nunca mais ter nenhum vínculo com quem não respeita espaço coletivo.",
+      "gap": 0.11
+    },
+    {
+      "id": "l28",
+      "text": "Com a veterana tranquila chegando em fevereiro, a rotina voltou pro eixo: café cedo, casa limpa e notas subindo direto pro topo da turma.",
+      "gap": 0.11
+    },
+    {
+      "id": "l29",
+      "text": "Nunca divida apartamento sem combinado escrito de limpeza, visitas, silêncio e multa por atraso — amizade boa até agradece regra clara desde o primeiro dia.",
+      "gap": 0.11
+    },
+    {
+      "id": "l30",
+      "text": "Uma coisa ninguém tira de Sofia depois desse janeiro turbulento: ela nunca mais subestima o valor de uma porta fechada em silêncio.",
+      "gap": 0.11
+    },
+    {
+      "id": "l31",
+      "text": "O medo de ficar sem colega pra dividir a despesa quase travou ela — mas a veterana nova apareceu em dois dias com referências ótimas e o mesmo foco nos estudos.",
+      "gap": 0.12
+    },
+    {
+      "id": "l32",
+      "text": "Duas amigas da sala ajudaram Sofia a lavar tudo, reorganizar os armários e transformar aquele apartamento cansativo num cantinho leve pro resto do curso.",
+      "gap": 0.12
+    },
+    {
+      "id": "l33",
+      "text": "Quando finalmente entregou o primeiro trabalho do semestre descansada e sem discussão, ela sorriu aliviada sabendo que tomou a melhor decisão logo em janeiro.",
+      "gap": 0.12
+    },
+    {
+      "id": "l34",
+      "text": "Na volta às aulas seguinte, Sofia fechou com uma veterana tranquila que estudava pro mesmo curso — agora a geladeira tem comida de verdade e a sala volta a ser um lugar onde dá pra respirar.",
+      "gap": 0.11
+    },
+    {
+      "id": "l35",
+      "text": "Antes de assinar qualquer divisão de aluguel, tira quinze minutos pra conversar sobre horário de silêncio, louça na pia, visita dormindo fora e divisão justa da conta de luz — economiza meses de estresse.",
+      "gap": 0.11
+    },
+    {
+      "id": "l36",
+      "text": "Hoje, quando alguém do campus pergunta se vale a pena dividir apartamento no primeiro semestre, Sofia responde sorrindo: vale muito, desde que você escolha bem quem vai dividir a chave da sua paz.",
+      "gap": 0.11
+    },
+    {
+      "id": "l37",
+      "text": "Manda esse episódio pro amigo que vai dividir apartamento na volta às aulas esse semestre — talvez salve o sono dele antes de fevereiro.",
+      "gap": 0.11
+    }
+  ]
+}
