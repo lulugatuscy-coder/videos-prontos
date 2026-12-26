@@ -1,0 +1,1895 @@
+{
+  "channel": "CONVERSA FIADA",
+  "voice": {
+    "model": "pt-BR-AntonioNeural",
+    "rate": "+18%",
+    "pitch": "+20Hz"
+  },
+  "slot": "12:00",
+  "dateRange": "2027-01-20 to 2027-02-10 (22 days, 1 Roblox Huss v3 Short/day alongside existing 18:30 normal Short)",
+  "episodes": [
+    {
+      "id": "rh26",
+      "date": "2027-01-20",
+      "slug": "rh26-v3-chuva-guarda-chuva",
+      "title": "Nessa cidade todo mundo foge da chuva, menos eu",
+      "theme": "park_plaza",
+      "layout": "plaza_stage",
+      "shopLabel": "SORVETERIA",
+      "signNum": "26",
+      "signText": "PROIBIDO\nSE MOLHAR",
+      "signIcon": "walk",
+      "signBan": true,
+      "prop": "trophy",
+      "handProp": "umbrella",
+      "pet": "dog",
+      "hussWord": "HUSS!",
+      "accent": "#38BDF8",
+      "keywords": [
+        "chuva",
+        "sol",
+        "huss",
+        "guarda-chuva",
+        "seco",
+        "trovão",
+        "pódio",
+        "molhar"
+      ],
+      "hero": {
+        "skin": "#E8B48C",
+        "outfit": "jacket",
+        "shirt": "#0284C7",
+        "pants": "#1E293B",
+        "badge": "bolt",
+        "acc": "cap",
+        "accColor": "#FACC15",
+        "back": "backpack",
+        "backColor": "#EF4444",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true,
+          "freckles": true
+        },
+        "hair": {
+          "color": "#3B2416",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "spiky",
+          "seed": 301
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "vest",
+        "shirt": "#7C3AED",
+        "pants": "#111827",
+        "badge": "star",
+        "acc": "tophat",
+        "accColor": "#111827",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat",
+          "glasses": "square"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.4,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 302
+        }
+      },
+      "lines": [
+        "Nessa cidade, todo mundo corre pra casa no primeiro pingo de chuva. Menos eu.",
+        "O vizinho abre quatro guarda-chuvas até dentro da padaria.",
+        "O prefeito cancela a aula inteira se cair uma gotinha.",
+        "E o rico da rua? Ri da janela chamando quem anda na chuva de maluco.",
+        "Só que eu saio de capa e treino na praça toda tarde.",
+        "HUSS! HUSS! HUSS!",
+        "A rua inteira apontava rindo das minhas botas molhadas.",
+        "Até o dia que o troféu da cidade caiu no meio da enxurrada!",
+        "Ninguém teve coragem de sair do toldo e molhar o cabelo.",
+        "Eu atravessei o temporal tranquilo e ergui o troféu no palco central!",
+        "Quem tem medo de chuva nunca vê o arco-íris! Você encara temporal?"
+      ]
+    },
+    {
+      "id": "rh27",
+      "date": "2027-01-21",
+      "slug": "rh27-v3-som-do-fone",
+      "title": "Nesse bairro todo mundo anda de fone gigante, menos eu",
+      "theme": "sunset_avenue",
+      "layout": "avenue",
+      "shopLabel": "LOJA DE SOM",
+      "signNum": "27",
+      "signText": "SÓ MÚSICA\nNO MÁXIMO",
+      "signIcon": "talk",
+      "signBan": false,
+      "prop": "star",
+      "handProp": "mic",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#EC4899",
+      "keywords": [
+        "fone",
+        "música",
+        "silêncio",
+        "palco",
+        "show",
+        "ouvir",
+        "buzina"
+      ],
+      "hero": {
+        "skin": "#C98E64",
+        "outfit": "jersey",
+        "shirt": "#EC4899",
+        "pants": "#0F172A",
+        "badge": "heart",
+        "acc": "headphones",
+        "accColor": "#FFFFFF",
+        "back": "scarf",
+        "backColor": "#FACC15",
+        "face": {
+          "eyes": "wide",
+          "lashes": true,
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.42,
+          "back": "shoulder",
+          "sides": "short",
+          "fringe": "curtain",
+          "tie": "ponytail",
+          "seed": 311
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "hoodie",
+        "shirt": "#0F172A",
+        "pants": "#334155",
+        "badge": "bolt",
+        "acc": "glasses3d",
+        "accColor": "#111827",
+        "face": {
+          "eyes": "narrow",
+          "brows": "thick"
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "spiky",
+          "seed": 312
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo mundo anda de fone gigante no volume cem. Menos eu.",
+        "Ninguém escuta bom dia na fila da padaria.",
+        "O vizinho corta a grama sem ouvir o cachorro latir.",
+        "O DJ da esquina ria falando que eu tava fora da batida.",
+        "Mas eu praticava ouvir cada som real da rua.",
+        "Um, dois, três... e o volume da rua subiu!",
+        "Os populares apontavam rindo do meu microfone simples.",
+        "Até o dia que o caminhão perdeu o freio buzinando na avenida!",
+        "Ninguém escutou o alerta por causa dos fones no talo.",
+        "Eu gritei no microfone, guiei todo mundo pra calçada e salvei a rua inteira!",
+        "Hoje todo mundo tira um lado do fone pra me ouvir! E você?"
+      ]
+    },
+    {
+      "id": "rh28",
+      "date": "2027-01-22",
+      "slug": "rh28-v3-chefe-da-padaria",
+      "title": "Nessa rua todos só comem pão dormido, menos eu",
+      "theme": "sunny_square",
+      "layout": "square",
+      "shopLabel": "PADARIA REAL",
+      "signNum": "28",
+      "signText": "SÓ PÃO\nDE ONTEM",
+      "signIcon": "none",
+      "signBan": false,
+      "prop": "cake",
+      "handProp": "cake",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#F59E0B",
+      "keywords": [
+        "pão",
+        "forno",
+        "bolo",
+        "chefe",
+        "quente",
+        "fila",
+        "ouro"
+      ],
+      "hero": {
+        "skin": "#F2C9A5",
+        "outfit": "apron",
+        "shirt": "#FFFFFF",
+        "pants": "#1E293B",
+        "badge": "smile",
+        "acc": "chef",
+        "accColor": "#FFFFFF",
+        "back": "scarf",
+        "backColor": "#EF4444",
+        "face": {
+          "eyes": "round",
+          "brows": "normal",
+          "blush": true
+        },
+        "hair": {
+          "color": "#4A2E1C",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "flat",
+          "seed": 321
+        }
+      },
+      "rival": {
+        "skin": "#E0A982",
+        "outfit": "vest",
+        "shirt": "#334155",
+        "pants": "#0F172A",
+        "badge": "star",
+        "acc": "tophat",
+        "accColor": "#4A2511",
+        "face": {
+          "eyes": "narrow",
+          "brows": "thick",
+          "mustache": "handlebar"
+        },
+        "hair": {
+          "color": "#7A7A7A",
+          "cap": 0.35,
+          "back": "short",
+          "fringe": "none",
+          "top": "flat",
+          "seed": 322
+        }
+      },
+      "lines": [
+        "Nessa rua, todo mundo só vende pão duro de ontem. Menos eu.",
+        "O dono da esquina cobra o dobro pelo pão que parece tijolo.",
+        "O pessoal mergulha o café por dez minutos só pra morder.",
+        "Eu aprendi a acordar cedo e bater massa fofinha.",
+        "Mexe, sovava e assava sem desistir!",
+        "Bate, sova, assa... e o cheiro subiu!",
+        "O rival ria da minha padaria pequena na calçada.",
+        "Até o dia que o jurado de culinária apareceu de surpresa!",
+        "Mordeu o pão duro do rival... e ouviu um estalo de pedra!",
+        "Quando provou meu bolo quentinho saindo fumaça, entregou a faixa dourada na hora!",
+        "A fila agora dobra o quarteirão todo! Pão francês ou pão de queijo?"
+      ]
+    },
+    {
+      "id": "rh29",
+      "date": "2027-01-23",
+      "slug": "rh29-v3-capa-heroi",
+      "title": "Nessa cidade só ganha medalha quem tem super carro",
+      "theme": "night_neon_street",
+      "layout": "plaza_stage",
+      "shopLabel": "ARENA HERO",
+      "signNum": "29",
+      "signText": "SÓ MOTOR\nTURBO",
+      "signIcon": "run",
+      "signBan": true,
+      "prop": "crown",
+      "handProp": "trophy",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#FACC15",
+      "keywords": [
+        "capa",
+        "herói",
+        "turbo",
+        "bateria",
+        "energia",
+        "salvou",
+        "luz"
+      ],
+      "hero": {
+        "skin": "#9C6B4A",
+        "outfit": "jersey",
+        "shirt": "#DC2626",
+        "pants": "#1E3A8A",
+        "badge": "bolt",
+        "acc": "glasses3d",
+        "accColor": "#0F172A",
+        "back": "cape",
+        "backColor": "#FACC15",
+        "face": {
+          "eyes": "round",
+          "brows": "thick"
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.46,
+          "back": "short",
+          "fringe": "none",
+          "top": "curly",
+          "seed": 331
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jacket",
+        "shirt": "#10B981",
+        "pants": "#111827",
+        "badge": "star",
+        "acc": "crown",
+        "accColor": "#FACC15",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 332
+        }
+      },
+      "lines": [
+        "Nessa cidade, todo mundo só respeita quem tem carro voador. Menos eu.",
+        "Até pra entregar carta usam turbina de foguete.",
+        "Os ricos desfilam de coroa rindo da minha capa de pano.",
+        "Mas eu treino todo dia pra correr mais rápido que o vento.",
+        "Corrida, flexão e foco total na pista!",
+        "Foco, força, acelera... sem olhar pra trás!",
+        "A plateia inteira apostou contra mim na arquibancada.",
+        "Até a noite em que a energia apagou e todo carro turbo travou no ar!",
+        "Só o meu grito atravessou o escuro da praça.",
+        "Eu corri sem motor, alcancei a coroa central e reacendi a torre inteira!",
+        "Hoje ninguém troca uma capa de verdade por botão turbo! Você usaria capa?"
+      ]
+    },
+    {
+      "id": "rh30",
+      "date": "2027-01-24",
+      "slug": "rh30-v3-neve-de-verao",
+      "title": "Nessa vila todo mundo hiberna no inverno, menos eu",
+      "theme": "snow_village",
+      "layout": "avenue",
+      "shopLabel": "CHOCOLATE",
+      "signNum": "30",
+      "signText": "FIQUE\nNO COBERTOR",
+      "signIcon": "sleep",
+      "signBan": false,
+      "prop": "lantern",
+      "handProp": "lantern",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#38BDF8",
+      "keywords": [
+        "neve",
+        "frio",
+        "lanterna",
+        "gelo",
+        "fogo",
+        "vila",
+        "coragem"
+      ],
+      "hero": {
+        "skin": "#E0A982",
+        "outfit": "jacket",
+        "shirt": "#F97316",
+        "pants": "#1E293B",
+        "badge": "star",
+        "acc": "cap",
+        "accColor": "#0EA5E9",
+        "back": "scarf",
+        "backColor": "#FFFFFF",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.42,
+          "back": "neck",
+          "fringe": "curtain",
+          "top": "flat",
+          "seed": 341
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "hoodie",
+        "shirt": "#6366F1",
+        "pants": "#334155",
+        "badge": "none",
+        "acc": "headphones",
+        "accColor": "#CBD5E1",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat",
+          "freckles": true
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "messy",
+          "seed": 342
+        }
+      },
+      "lines": [
+        "Nessa vila, todo mundo se esconde no cobertor assim que cai neve. Menos eu.",
+        "Trancam a porta com três cadeados e só voltam em março.",
+        "Meu vizinho compra cem pacotes de sopa pra não sair de casa.",
+        "Mas eu visto meu cachecol e treino com o Caramelo na rua.",
+        "Passo firme, respira fundo e nunca trava!",
+        "Um passo, dois passos, três... direto no gelo!",
+        "Os outros riam da janela tomando chocolate quente.",
+        "Até que o gerador da vila desligou numa nevasca gigante!",
+        "Todas as luzes apagaram e o frio bateu na porta de todo mundo.",
+        "Eu ergui minha lanterna quente na avenida, religuei a torre e salvei o bairro!",
+        "Agora toda manhã a rua inteira brinca na neve comigo! Time frio ou calor?"
+      ]
+    },
+    {
+      "id": "rh31",
+      "date": "2027-01-25",
+      "slug": "rh31-v3-mochila-gigante",
+      "title": "Nessa escola todos levam mochila vazia, menos eu",
+      "theme": "school_block",
+      "layout": "plaza_stage",
+      "shopLabel": "CANTINA",
+      "signNum": "31",
+      "signText": "ZERO\nCADERNOS",
+      "signIcon": "none",
+      "signBan": false,
+      "prop": "book",
+      "handProp": "book",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#22C55E",
+      "keywords": [
+        "mochila",
+        "caderno",
+        "prova",
+        "livro",
+        "gênio",
+        "pódio",
+        "nota"
+      ],
+      "hero": {
+        "skin": "#E8B48C",
+        "outfit": "vest",
+        "shirt": "#10B981",
+        "pants": "#1E3A8A",
+        "badge": "star",
+        "acc": "glasses3d",
+        "accColor": "#334155",
+        "back": "backpack",
+        "backColor": "#F59E0B",
+        "face": {
+          "eyes": "wide",
+          "brows": "normal",
+          "glasses": "round"
+        },
+        "hair": {
+          "color": "#4A2E1C",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "messy",
+          "seed": 351
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jersey",
+        "shirt": "#EF4444",
+        "pants": "#111827",
+        "badge": "bolt",
+        "acc": "cap",
+        "accColor": "#111827",
+        "face": {
+          "eyes": "narrow",
+          "brows": "thick"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 352
+        }
+      },
+      "lines": [
+        "Nessa escola, todo mundo leva só um lápis na mochila. Menos eu.",
+        "Os populares usam a bolsa vazia só pra fazer estilo.",
+        "O valentão zoava meu caderno cheio de anotações.",
+        "Todo dia eu carregava meus livros e revisava na calçada.",
+        "Lê, anota, resolve e repete!",
+        "Lê, treina, revisa... todo santo dia!",
+        "O pátio inteiro riu quando me viu correndo com a mochila cheia.",
+        "Até o dia da olimpíada surpresa sem tablet nem internet!",
+        "A sala travou olhando pra folha em branco sem saber começar.",
+        "Eu puxei meu caderno de memória e gabaritei em tempo recorde no pódio!",
+        "Hoje a fila pra estudar comigo não tem fim! Sua mochila é leve ou pesada?"
+      ]
+    },
+    {
+      "id": "rh32",
+      "date": "2027-01-26",
+      "slug": "rh32-v3-relogio-parado",
+      "title": "Nesse bairro todo mundo chega atrasado, menos eu",
+      "theme": "sunny_square",
+      "layout": "avenue",
+      "shopLabel": "RELÓGIOS",
+      "signNum": "32",
+      "signText": "CHEGUE\nATRASADO",
+      "signIcon": "sleep",
+      "signBan": false,
+      "prop": "bell",
+      "handProp": "bell",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#EAB308",
+      "keywords": [
+        "atraso",
+        "hora",
+        "pontual",
+        "sino",
+        "ônibus",
+        "prêmio",
+        "cedo"
+      ],
+      "hero": {
+        "skin": "#C98E64",
+        "outfit": "jacket",
+        "shirt": "#F59E0B",
+        "pants": "#1E293B",
+        "badge": "bolt",
+        "acc": "cap",
+        "accColor": "#1E293B",
+        "back": "backpack",
+        "backColor": "#0EA5E9",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.44,
+          "back": "short",
+          "fringe": "side",
+          "top": "spiky",
+          "seed": 361
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "hoodie",
+        "shirt": "#94A3B8",
+        "pants": "#334155",
+        "badge": "none",
+        "acc": "glasses3d",
+        "accColor": "#1E293B",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.4,
+          "back": "neck",
+          "fringe": "swoop",
+          "top": "flat",
+          "seed": 362
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo mundo chega meia hora atrasado. Menos eu.",
+        "O ônibus espera o motorista terminar o cafezinho.",
+        "A festa das oito só começa às onze da noite.",
+        "O valentão ria do meu relógio dizendo que pressa não leva a nada.",
+        "Mas eu chego sempre dez minutos antes pra preparar tudo.",
+        "Cedo, firme, pontual... sempre na frente!",
+        "Todo mundo me chamava de o maluco do despertador.",
+        "Até o dia que o caminhão de sorteio estacionou só por cinco minutos!",
+        "Quem tava atrasado nem conseguiu sair do portão.",
+        "Eu toquei o sino na hora exata e levei o prêmio gigante sozinho!",
+        "Quem chega cedo sempre bebe água limpa! Você é pontual ou atrasado?"
+      ]
+    },
+    {
+      "id": "rh33",
+      "date": "2027-01-27",
+      "slug": "rh33-v3-pizza-do-bairro",
+      "title": "Nessa vila todo mundo só come alface, menos eu",
+      "theme": "sunset_avenue",
+      "layout": "plaza_stage",
+      "shopLabel": "PIZZARIA",
+      "signNum": "33",
+      "signText": "PROIBIDO\nQUEIJO",
+      "signIcon": "none",
+      "signBan": true,
+      "prop": "pizza",
+      "handProp": "pizza",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#FB923C",
+      "keywords": [
+        "pizza",
+        "queijo",
+        "alface",
+        "sabor",
+        "forno",
+        "palco",
+        "festa"
+      ],
+      "hero": {
+        "skin": "#F2C9A5",
+        "outfit": "apron",
+        "shirt": "#DC2626",
+        "pants": "#111827",
+        "badge": "smile",
+        "acc": "chef",
+        "accColor": "#FFFFFF",
+        "back": "scarf",
+        "backColor": "#FACC15",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "messy",
+          "seed": 371
+        }
+      },
+      "rival": {
+        "skin": "#E8B48C",
+        "outfit": "vest",
+        "shirt": "#22C55E",
+        "pants": "#1E293B",
+        "badge": "none",
+        "acc": "tophat",
+        "accColor": "#166534",
+        "face": {
+          "eyes": "narrow",
+          "brows": "thin",
+          "glasses": "round"
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.4,
+          "back": "short",
+          "fringe": "straight",
+          "top": "flat",
+          "seed": 372
+        }
+      },
+      "lines": [
+        "Nessa vila, é proibido colocar queijo em qualquer comida. Menos pra mim.",
+        "Na festa de aniversário, servem folha de alface com vela.",
+        "O prefeito multava quem falasse a palavra pizza em voz alta.",
+        "Mas eu rodava massa escondido toda noite no quintal.",
+        "Farinha, molho, queijo e forno ligado!",
+        "Roda, assa, serve... direto pro forno!",
+        "Os vizinhos torciam o nariz achando que ia ser um desastre.",
+        "Até o dia que o cheirinho atravessou o quarteirão no pôr do sol!",
+        "O prefeito tentou fingir cara brava... mas a barriga dele roncou alto!",
+        "Ele deu a primeira mordida, subiu no palco e liberou pizza na vila inteira!",
+        "Calabresa ou quatro queijos? Deixa seu voto aqui!"
+      ]
+    },
+    {
+      "id": "rh34",
+      "date": "2027-01-28",
+      "slug": "rh34-v3-bola-dourada",
+      "title": "Nessa praça ninguém mais sabe fazer gol, menos eu",
+      "theme": "park_plaza",
+      "layout": "square",
+      "shopLabel": "ESPORTES",
+      "signNum": "34",
+      "signText": "PROIBIDO\nCHUTAR",
+      "signIcon": "run",
+      "signBan": true,
+      "prop": "trophy",
+      "handProp": "ball",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#22C55E",
+      "keywords": [
+        "bola",
+        "gol",
+        "craque",
+        "troféu",
+        "estádio",
+        "chute",
+        "praça"
+      ],
+      "hero": {
+        "skin": "#9C6B4A",
+        "outfit": "jersey",
+        "shirt": "#16A34A",
+        "pants": "#FACC15",
+        "badge": "star",
+        "acc": "cap",
+        "accColor": "#16A34A",
+        "back": "cape",
+        "backColor": "#FACC15",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.45,
+          "back": "short",
+          "fringe": "none",
+          "top": "curly",
+          "seed": 381
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jacket",
+        "shirt": "#2563EB",
+        "pants": "#0F172A",
+        "badge": "bolt",
+        "acc": "headphones",
+        "accColor": "#FACC15",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 382
+        }
+      },
+      "lines": [
+        "Nessa praça, todo mundo tem medo de chutar a bola no gol. Menos eu.",
+        "O goleiro fica deitado lendo revista no travessão.",
+        "Os ricos compram chuteira cara só pra tirar foto sentados.",
+        "Eu? Meu treino começa cedo todo santo dia.",
+        "Domina, finta, acelera e bate pro gol!",
+        "Domina, finta, chuta... no ângulo!",
+        "A turma inteira ria achando que eu ia furar a bola.",
+        "Até chegar o desafio da taça gigante contra o time da avenida!",
+        "No último minuto, ninguém quis cobrar o pênalti decisivo.",
+        "Eu bati firme no ângulo e levantei o troféu com a praça inteira gritando!",
+        "Hoje tem fila pro meu rachão de domingo! Você joga no ataque ou no gol?"
+      ]
+    },
+    {
+      "id": "rh35",
+      "date": "2027-01-29",
+      "slug": "rh35-v3-voz-de-robo",
+      "title": "Nesse bairro todos falam igual robô, menos eu",
+      "theme": "night_neon_street",
+      "layout": "avenue",
+      "shopLabel": "TECH SHOP",
+      "signNum": "35",
+      "signText": "MODO\nROBÔ",
+      "signIcon": "talk",
+      "signBan": false,
+      "prop": "star",
+      "handProp": "mic",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#38BDF8",
+      "keywords": [
+        "robô",
+        "voz",
+        "humano",
+        "alegria",
+        "coração",
+        "show",
+        "rua"
+      ],
+      "hero": {
+        "skin": "#E0A982",
+        "outfit": "jacket",
+        "shirt": "#8B5CF6",
+        "pants": "#0F172A",
+        "badge": "heart",
+        "acc": "headphones",
+        "accColor": "#38BDF8",
+        "back": "backpack",
+        "backColor": "#EC4899",
+        "face": {
+          "eyes": "wide",
+          "brows": "normal",
+          "blush": true
+        },
+        "hair": {
+          "color": "#3B2416",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "spiky",
+          "seed": 391
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "vest",
+        "shirt": "#64748B",
+        "pants": "#1E293B",
+        "badge": "none",
+        "acc": "glasses3d",
+        "accColor": "#38BDF8",
+        "face": {
+          "eyes": "dot",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.4,
+          "back": "short",
+          "fringe": "straight",
+          "top": "flat",
+          "seed": 392
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo mundo fala travado igual robô. Menos eu.",
+        "Na padaria dizem: bip bop, quero pão integral.",
+        "O síndico dá bom dia sem mexer uma sobrancelha.",
+        "Diziam que emoção gastava bateria demais.",
+        "Eu continuo falando com energia e alegria toda noite!",
+        "Canta, ri, anima... sem travar!",
+        "A rua inteira me olhava como se eu fosse erro de sistema.",
+        "Até o dia que o telão da festa travou por falta de ânimo!",
+        "Ninguém conseguia destravar com voz de robô cansado.",
+        "Eu soltei meu show animado no microfone e a cidade inteira voltou a dançar!",
+        "Emoção de verdade nunca trava! Você é mais calmo ou animado?"
+      ]
+    },
+    {
+      "id": "rh36",
+      "date": "2027-01-30",
+      "slug": "rh36-v3-troca-de-chapeu",
+      "title": "Nessa cidade seu chapéu mostra sua força",
+      "theme": "snow_village",
+      "layout": "plaza_stage",
+      "shopLabel": "CHAPELARIA",
+      "signNum": "36",
+      "signText": "USE SEU\nCHAPÉU",
+      "signIcon": "eye",
+      "signBan": false,
+      "prop": "crown",
+      "handProp": "crown",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#FACC15",
+      "keywords": [
+        "chapéu",
+        "coroa",
+        "força",
+        "ouro",
+        "neve",
+        "palco",
+        "simples"
+      ],
+      "hero": {
+        "skin": "#F2C9A5",
+        "outfit": "hoodie",
+        "shirt": "#3B82F6",
+        "pants": "#1E293B",
+        "badge": "star",
+        "acc": "cap",
+        "accColor": "#EF4444",
+        "back": "scarf",
+        "backColor": "#FACC15",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "freckles": true,
+          "blush": true
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "messy",
+          "seed": 401
+        }
+      },
+      "rival": {
+        "skin": "#C98E64",
+        "outfit": "jacket",
+        "shirt": "#7C2D12",
+        "pants": "#111827",
+        "badge": "star",
+        "acc": "tophat",
+        "accColor": "#FACC15",
+        "face": {
+          "eyes": "narrow",
+          "brows": "thick",
+          "mustache": "bushy"
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.38,
+          "back": "short",
+          "fringe": "none",
+          "top": "flat",
+          "seed": 402
+        }
+      },
+      "lines": [
+        "Nessa cidade, todo mundo anda de cartola alta pra parecer forte. Menos eu.",
+        "Quanto maior o chapéu, mais respeito na fila do pão.",
+        "O chefe da praça usa uma torre que bate no fio do poste.",
+        "Eu uso meu boné vermelho simples todo santo dia.",
+        "E treino equilibrio no meio da neve sem reclamar!",
+        "Firme, leve, forte... sem perder o ritmo!",
+        "A turma ria do meu boné pequeno perto das cartolas gigantes.",
+        "Até bater um vento forte que saiu levando todo chapéu pro céu!",
+        "Todo mundo correu atrás da própria cartola no meio do gelo.",
+        "Só o meu boné ficou firme... e a coroa dourada pousou direto no meu palco!",
+        "Não é o tamanho do chapéu que manda, é quem tá por baixo! Concorda?"
+      ]
+    },
+    {
+      "id": "rh37",
+      "date": "2027-01-31",
+      "slug": "rh37-v3-desafio-escada",
+      "title": "Nesse bairro é proibido pisar na calçada colorida",
+      "theme": "sunny_square",
+      "layout": "square",
+      "shopLabel": "DOCERIA",
+      "signNum": "37",
+      "signText": "SÓ PISO\nCINZA",
+      "signIcon": "walk",
+      "signBan": true,
+      "prop": "coins",
+      "handProp": "coins",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#EC4899",
+      "keywords": [
+        "calçada",
+        "cor",
+        "ouro",
+        "moeda",
+        "cinza",
+        "pulo",
+        "prêmio"
+      ],
+      "hero": {
+        "skin": "#E8B48C",
+        "outfit": "jersey",
+        "shirt": "#F43F5E",
+        "pants": "#1E3A8A",
+        "badge": "heart",
+        "acc": "headphones",
+        "accColor": "#FACC15",
+        "back": "cape",
+        "backColor": "#38BDF8",
+        "face": {
+          "eyes": "wide",
+          "lashes": true,
+          "blush": true
+        },
+        "hair": {
+          "color": "#4A2E1C",
+          "cap": 0.42,
+          "back": "long",
+          "sides": "long",
+          "fringe": "straight",
+          "tie": "pigtails",
+          "seed": 411
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "vest",
+        "shirt": "#475569",
+        "pants": "#0F172A",
+        "badge": "none",
+        "acc": "glasses3d",
+        "accColor": "#000000",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 412
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo mundo anda só no piso cinza sem sorrir. Menos eu.",
+        "Quem pisa no azulejo colorido vira fofoca da semana.",
+        "O fiscal carrega uma régua pra medir cada passo.",
+        "Eu escolhi andar dançando pelas cores todo dia!",
+        "Um passo azul, um amarelo e gira!",
+        "Pula, gira, brilha... em cada cor!",
+        "Os vizinhos achavam que eu ia perder o emprego da praça.",
+        "Até o dia que o tesouro do bairro apareceu escondido no ladrilho brilhante!",
+        "Quem só pisava no cinza passou direto sem ver nada.",
+        "Eu abri a caixa dourada na frente da multidão e enchi a praça de festa!",
+        "Vida colorida sempre encontra o tesouro! Qual é a sua cor favorita?"
+      ]
+    },
+    {
+      "id": "rh38",
+      "date": "2027-02-01",
+      "slug": "rh38-v3-caramelo-heroi",
+      "title": "Nesse bairro nenhum cachorro sai de casa, menos o meu",
+      "theme": "park_plaza",
+      "layout": "avenue",
+      "shopLabel": "PET SHOP",
+      "signNum": "38",
+      "signText": "SÓ NO\nSOFÁ",
+      "signIcon": "sleep",
+      "signBan": false,
+      "prop": "star",
+      "handProp": "ball",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#F59E0B",
+      "keywords": [
+        "cachorro",
+        "caramelo",
+        "parque",
+        "correu",
+        "ouro",
+        "medalha",
+        "amigo"
+      ],
+      "hero": {
+        "skin": "#C98E64",
+        "outfit": "hoodie",
+        "shirt": "#14B8A6",
+        "pants": "#1E293B",
+        "badge": "paw",
+        "acc": "cap",
+        "accColor": "#F59E0B",
+        "back": "backpack",
+        "backColor": "#22C55E",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "spiky",
+          "seed": 421
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jacket",
+        "shirt": "#9333EA",
+        "pants": "#111827",
+        "badge": "star",
+        "acc": "crown",
+        "accColor": "#FACC15",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 422
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo cachorro vive preso no sofá chique. Menos o meu.",
+        "O poodle do rico usa sapato e anda no carrinho de bebê.",
+        "Ninguém nunca viu um cão correr na grama do parque.",
+        "O meu Caramelo sai comigo pra treinar todo santo dia!",
+        "Corre, busca a bola e salta!",
+        "Corre, salta, busca... meu campeão!",
+        "Os ricos riam falando que vira-lata nunca ia ganhar medalha.",
+        "Até o dia que o gato do prefeito sumiu lá na avenida!",
+        "Os cães chiques sentaram com medo da primeira poça.",
+        "O meu Caramelo atravessou a rua voando, achou o bichinho e virou herói oficial!",
+        "Nunca duvide de um Caramelo! Você tem pet em casa?"
+      ]
+    },
+    {
+      "id": "rh39",
+      "date": "2027-02-02",
+      "slug": "rh39-v3-sem-wifi-escola",
+      "title": "Nessa escola é proibido conversar pessoalmente",
+      "theme": "school_block",
+      "layout": "square",
+      "shopLabel": "BIBLIOTECA",
+      "signNum": "39",
+      "signText": "SÓ POR\nMENSAGEM",
+      "signIcon": "talk",
+      "signBan": true,
+      "prop": "bell",
+      "handProp": "book",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#3B82F6",
+      "keywords": [
+        "conversa",
+        "wi-fi",
+        "amigo",
+        "mensagem",
+        "sino",
+        "pátio",
+        "risada"
+      ],
+      "hero": {
+        "skin": "#F2C9A5",
+        "outfit": "vest",
+        "shirt": "#3B82F6",
+        "pants": "#1E293B",
+        "badge": "smile",
+        "acc": "glasses3d",
+        "accColor": "#1E293B",
+        "back": "scarf",
+        "backColor": "#F43F5E",
+        "face": {
+          "eyes": "wide",
+          "brows": "normal",
+          "glasses": "round",
+          "blush": true
+        },
+        "hair": {
+          "color": "#4A2E1C",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "messy",
+          "seed": 431
+        }
+      },
+      "rival": {
+        "skin": "#E0A982",
+        "outfit": "hoodie",
+        "shirt": "#EC4899",
+        "pants": "#0F172A",
+        "badge": "heart",
+        "acc": "headphones",
+        "accColor": "#EC4899",
+        "face": {
+          "eyes": "narrow",
+          "lashes": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.42,
+          "back": "shoulder",
+          "sides": "long",
+          "fringe": "curtain",
+          "seed": 432
+        }
+      },
+      "lines": [
+        "Nessa escola, até quem senta lado a lado só conversa por mensagem. Menos eu.",
+        "No recreio ninguém levanta a cabeça da tela.",
+        "A turma acha estranho dar um oi de verdade olhando no olho.",
+        "Mas eu treino fazer amizade real toda tarde no pátio.",
+        "Sorri, acena e chama pra conversar!",
+        "Olha, sorri, conversa... de verdade!",
+        "Todo mundo ria dizendo que eu era de outro século.",
+        "Até o dia que o roteador da escola pifou bem na hora do intervalo!",
+        "O pátio ficou mudo e ninguém sabia mais o que fazer.",
+        "Eu puxei uma brincadeira no meio da quadra e todo mundo virou amigo real!",
+        "Um oi de verdade vence mil mensagens! Manda esse vídeo pro seu melhor amigo!"
+      ]
+    },
+    {
+      "id": "rh40",
+      "date": "2027-02-03",
+      "slug": "rh40-v3-bolo-gigante",
+      "title": "Nesse bairro todo mundo compra bolo pronto, menos eu",
+      "theme": "sunset_avenue",
+      "layout": "avenue",
+      "shopLabel": "CONFEITARIA",
+      "signNum": "40",
+      "signText": "SÓ CAIXA\nPRONTA",
+      "signIcon": "none",
+      "signBan": false,
+      "prop": "cake",
+      "handProp": "cake",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#F472B6",
+      "keywords": [
+        "bolo",
+        "festa",
+        "forno",
+        "chefe",
+        "doce",
+        "fila",
+        "sabor"
+      ],
+      "hero": {
+        "skin": "#E8B48C",
+        "outfit": "apron",
+        "shirt": "#F472B6",
+        "pants": "#1E293B",
+        "badge": "heart",
+        "acc": "chef",
+        "accColor": "#FFFFFF",
+        "back": "scarf",
+        "backColor": "#38BDF8",
+        "face": {
+          "eyes": "wide",
+          "lashes": true,
+          "blush": true
+        },
+        "hair": {
+          "color": "#3B2416",
+          "cap": 0.42,
+          "back": "neck",
+          "sides": "short",
+          "fringe": "side",
+          "tie": "bun",
+          "seed": 441
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jacket",
+        "shirt": "#0F172A",
+        "pants": "#334155",
+        "badge": "star",
+        "acc": "tophat",
+        "accColor": "#F472B6",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 442
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo mundo só serve bolo minúsculo de caixinha. Menos eu.",
+        "Na festa de cem pessoas dividem uma fatia em oito pedaços.",
+        "O dono da loja cobra ouro só pela cobertura brilhante.",
+        "Eu bato massa de verdade na minha cozinha todo dia!",
+        "Ovo, farinha, calda e capricho!",
+        "Mistura, bate, assa... sem parar!",
+        "A avenida toda ria achando que ninguém ia querer bolo caseiro.",
+        "Até o dia da grande festa de aniversário do bairro inteiro!",
+        "O bolo chique chegou murcho e minúsculo no meio do palco.",
+        "Eu apareci com um bolo gigante de morango e alimentei a rua inteira!",
+        "Chocolate ou morango? Qual bolo você escolhe?"
+      ]
+    },
+    {
+      "id": "rh41",
+      "date": "2027-02-04",
+      "slug": "rh41-v3-lanterna-noite",
+      "title": "Nessa cidade todo mundo tem medo do escuro, menos eu",
+      "theme": "night_neon_street",
+      "layout": "plaza_stage",
+      "shopLabel": "LANTERNAS",
+      "signNum": "41",
+      "signText": "VOLTE\nÀS 18H",
+      "signIcon": "eye",
+      "signBan": false,
+      "prop": "lantern",
+      "handProp": "lantern",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#FDE047",
+      "keywords": [
+        "escuro",
+        "luz",
+        "lanterna",
+        "estrela",
+        "coragem",
+        "noite",
+        "lua"
+      ],
+      "hero": {
+        "skin": "#9C6B4A",
+        "outfit": "jacket",
+        "shirt": "#EAB308",
+        "pants": "#0F172A",
+        "badge": "star",
+        "acc": "cap",
+        "accColor": "#0F172A",
+        "back": "cape",
+        "backColor": "#38BDF8",
+        "face": {
+          "eyes": "round",
+          "brows": "thick"
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.44,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "spiky",
+          "seed": 451
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "hoodie",
+        "shirt": "#4F46E5",
+        "pants": "#1E293B",
+        "badge": "none",
+        "acc": "glasses3d",
+        "accColor": "#FDE047",
+        "face": {
+          "eyes": "wide",
+          "brows": "thin"
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "flat",
+          "seed": 452
+        }
+      },
+      "lines": [
+        "Nessa cidade, todo mundo tranca as janelas às seis da tarde. Menos eu.",
+        "Deixam cinquenta luzes acesas até dentro do banheiro.",
+        "O valentão dorme com três abajures em cima da cama.",
+        "Eu saio com minha lanterna pra ver as estrelas da praça!",
+        "Um passo, outro passo e zero medo!",
+        "Acende, anda, brilha... sem medo!",
+        "Todo mundo jurava que eu ia sair correndo na primeira sombra.",
+        "Até que acabou a luz no quarteirão bem na noite do cometa!",
+        "Ninguém teve coragem de abrir a porta pra olhar pro céu.",
+        "Eu subi no palco iluminando a praça e a cidade inteira viu o show de estrelas!",
+        "Quem tem coragem enxerga a noite mais bonita! Você já viu estrela cadente?"
+      ]
+    },
+    {
+      "id": "rh42",
+      "date": "2027-02-05",
+      "slug": "rh42-v3-corrida-de-saco",
+      "title": "Nesse bairro só corre quem tem tênis de mola, menos eu",
+      "theme": "sunny_square",
+      "layout": "avenue",
+      "shopLabel": "CALÇADOS",
+      "signNum": "42",
+      "signText": "SÓ TÊNIS\nTURBO",
+      "signIcon": "run",
+      "signBan": false,
+      "prop": "trophy",
+      "handProp": "trophy",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#22C55E",
+      "keywords": [
+        "tênis",
+        "mola",
+        "corrida",
+        "pé",
+        "troféu",
+        "quebrou",
+        "chegada"
+      ],
+      "hero": {
+        "skin": "#E0A982",
+        "outfit": "jersey",
+        "shirt": "#22C55E",
+        "pants": "#1E293B",
+        "badge": "bolt",
+        "acc": "headphones",
+        "accColor": "#FFFFFF",
+        "back": "backpack",
+        "backColor": "#F97316",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#3B2416",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "curtain",
+          "top": "curly",
+          "seed": 461
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jacket",
+        "shirt": "#DC2626",
+        "pants": "#111827",
+        "badge": "star",
+        "acc": "crown",
+        "accColor": "#FACC15",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 462
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo mundo usa tênis de mola pra pular calçada. Menos eu.",
+        "O vizinho dá um passo e voa direto pro outro quarteirão.",
+        "O rico pagou dez salários num par cromado brilhante.",
+        "Eu treino corrida no chão firme com meu tênis simples!",
+        "Bate o pé, gira o braço e acelera!",
+        "Respira, pisa firme... e acelera!",
+        "A plateia ria dizendo que eu ia ficar lá na largada.",
+        "Até que a mola do tênis caro entortou bem na curva final!",
+        "O favorito saiu quicando pro lado errado direto pro arbusto.",
+        "Eu passei reto, cruzei a faixa dourada e ergui o troféu na avenida!",
+        "Constância sempre vence atalho caro! Você concorda?"
+      ]
+    },
+    {
+      "id": "rh43",
+      "date": "2027-02-06",
+      "slug": "rh43-v3-neve-magica",
+      "title": "Nessa cidade todo mundo foge de limpar a rua, menos eu",
+      "theme": "snow_village",
+      "layout": "square",
+      "shopLabel": "MERCADINHO",
+      "signNum": "43",
+      "signText": "DEIXE\nSUJO",
+      "signIcon": "none",
+      "signBan": false,
+      "prop": "coins",
+      "handProp": "coins",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#38BDF8",
+      "keywords": [
+        "limpo",
+        "vassoura",
+        "neve",
+        "moeda",
+        "ouro",
+        "vila",
+        "ajuda"
+      ],
+      "hero": {
+        "skin": "#F2C9A5",
+        "outfit": "apron",
+        "shirt": "#0EA5E9",
+        "pants": "#1E293B",
+        "badge": "smile",
+        "acc": "cap",
+        "accColor": "#FFFFFF",
+        "back": "scarf",
+        "backColor": "#EF4444",
+        "face": {
+          "eyes": "round",
+          "brows": "normal",
+          "blush": true
+        },
+        "hair": {
+          "color": "#4A2E1C",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "messy",
+          "seed": 471
+        }
+      },
+      "rival": {
+        "skin": "#E8B48C",
+        "outfit": "vest",
+        "shirt": "#64748B",
+        "pants": "#0F172A",
+        "badge": "none",
+        "acc": "tophat",
+        "accColor": "#334155",
+        "face": {
+          "eyes": "narrow",
+          "brows": "thick",
+          "mustache": "thin"
+        },
+        "hair": {
+          "color": "#7A7A7A",
+          "cap": 0.35,
+          "back": "short",
+          "fringe": "none",
+          "top": "flat",
+          "seed": 472
+        }
+      },
+      "lines": [
+        "Nessa cidade, ninguém nunca varre a neve da própria calçada. Menos eu.",
+        "Empurram tudo pro portão do vizinho e fingem que não viram.",
+        "O chefe da rua garante que limpar calçada é perda de tempo.",
+        "Mas toda manhã eu libero o caminho da praça inteira!",
+        "Varre, empurra, limpa e repete!",
+        "Varre, limpa, ajuda... toda manhã!",
+        "A turma ria da janela dizendo que ia cair tudo de novo.",
+        "Até o dia que o caminhão de moedas precisou estacionar sem derrapar!",
+        "A rua inteira tava travada... menos o meu trecho limpinho!",
+        "O caminhão parou na minha frente e encheu minha calçada de moedas douradas!",
+        "Fazer o certo sempre volta em dobro! Você ajuda em casa?"
+      ]
+    },
+    {
+      "id": "rh44",
+      "date": "2027-02-07",
+      "slug": "rh44-v3-palco-da-rua",
+      "title": "Nesse bairro todo mundo só aplaude famoso, menos eu",
+      "theme": "sunset_avenue",
+      "layout": "plaza_stage",
+      "shopLabel": "TEATRO",
+      "signNum": "44",
+      "signText": "SÓ ASTRO\nDA TV",
+      "signIcon": "talk",
+      "signBan": false,
+      "prop": "star",
+      "handProp": "mic",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#FACC15",
+      "keywords": [
+        "palco",
+        "famoso",
+        "show",
+        "aplauso",
+        "microfone",
+        "estrela",
+        "bairro"
+      ],
+      "hero": {
+        "skin": "#C98E64",
+        "outfit": "jacket",
+        "shirt": "#A855F7",
+        "pants": "#0F172A",
+        "badge": "star",
+        "acc": "glasses3d",
+        "accColor": "#FACC15",
+        "back": "cape",
+        "backColor": "#EC4899",
+        "face": {
+          "eyes": "wide",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "spiky",
+          "seed": 481
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jersey",
+        "shirt": "#EAB308",
+        "pants": "#111827",
+        "badge": "star",
+        "acc": "crown",
+        "accColor": "#FACC15",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 482
+        }
+      },
+      "lines": [
+        "Nesse bairro, todo mundo só olha pro telão dos famosos. Menos eu.",
+        "Se um vizinho conta piada boa, ninguém nem levanta a mão.",
+        "O influenciador da rua cobra foto até pra dar bom dia.",
+        "Eu? Subo no palco vazio e treino meu show toda tarde!",
+        "Gira, canta, anima e não desiste!",
+        "Canta, gira, emociona... o bairro inteiro!",
+        "O famoso ria da calçada me chamando de artista sem plateia.",
+        "Até o dia que o telão da festa apagou no meio do show!",
+        "O influenciador travou mudo sem saber uma única fala de cabeça.",
+        "Eu peguei o microfone, fiz a rua inteira cantar junto e virei a estrela da noite!",
+        "Talento real não precisa de filtro! Qual talento você tem?"
+      ]
+    },
+    {
+      "id": "rh45",
+      "date": "2027-02-08",
+      "slug": "rh45-v3-guarda-sol-parque",
+      "title": "Nessa praça todos fogem do sol forte, menos eu",
+      "theme": "park_plaza",
+      "layout": "plaza_stage",
+      "shopLabel": "AÇAÍ",
+      "signNum": "45",
+      "signText": "PROIBIDO\nSOL",
+      "signIcon": "eye",
+      "signBan": true,
+      "prop": "trophy",
+      "handProp": "umbrella",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#22C55E",
+      "keywords": [
+        "sol",
+        "calor",
+        "praça",
+        "sombra",
+        "açaí",
+        "troféu",
+        "jogo"
+      ],
+      "hero": {
+        "skin": "#9C6B4A",
+        "outfit": "jersey",
+        "shirt": "#F97316",
+        "pants": "#1E293B",
+        "badge": "bolt",
+        "acc": "cap",
+        "accColor": "#FFFFFF",
+        "back": "backpack",
+        "backColor": "#0EA5E9",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.45,
+          "back": "short",
+          "fringe": "none",
+          "top": "curly",
+          "seed": 491
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "hoodie",
+        "shirt": "#0284C7",
+        "pants": "#334155",
+        "badge": "none",
+        "acc": "glasses3d",
+        "accColor": "#0F172A",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat"
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "flat",
+          "seed": 492
+        }
+      },
+      "lines": [
+        "Nessa praça, todo mundo fica no ar condicionado o dia inteiro. Menos eu.",
+        "Deixam o parque vazio com o sol brilhando forte lá fora.",
+        "O vizinho reclama de calor até tomando sorvete.",
+        "Eu boto meu boné e levo meu guarda-sol pra curtir a praça!",
+        "Corre, bebe água e aproveita o dia!",
+        "Abre, corre, refresca... a praça inteira!",
+        "A turma ria da janela dizendo que eu ia derreter.",
+        "Até o dia que acabou a luz e todo ar condicionado desligou!",
+        "O prédio ficou um forno e todo mundo correu desesperado pra rua.",
+        "Eu montei a sombra mais fresca da praça e ainda ganhei um açaí gigante!",
+        "Ar fresco vence qualquer sofá! Você prefere sol ou chuva?"
+      ]
+    },
+    {
+      "id": "rh46",
+      "date": "2027-02-09",
+      "slug": "rh46-v3-sineta-da-escola",
+      "title": "Nessa escola só ganha férias quem tira zero em atraso",
+      "theme": "school_block",
+      "layout": "avenue",
+      "shopLabel": "PAPELARIA",
+      "signNum": "46",
+      "signText": "ZERO\nATRASOS",
+      "signIcon": "walk",
+      "signBan": false,
+      "prop": "bell",
+      "handProp": "bell",
+      "pet": "none",
+      "hussWord": "",
+      "accent": "#EAB308",
+      "keywords": [
+        "férias",
+        "atraso",
+        "sino",
+        "escola",
+        "cedo",
+        "troféu",
+        "sol"
+      ],
+      "hero": {
+        "skin": "#E8B48C",
+        "outfit": "vest",
+        "shirt": "#0284C7",
+        "pants": "#1E293B",
+        "badge": "smile",
+        "acc": "glasses3d",
+        "accColor": "#EAB308",
+        "back": "backpack",
+        "backColor": "#EF4444",
+        "face": {
+          "eyes": "round",
+          "brows": "normal",
+          "freckles": true,
+          "blush": true
+        },
+        "hair": {
+          "color": "#4A2E1C",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "side",
+          "top": "messy",
+          "seed": 501
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "jersey",
+        "shirt": "#7C3AED",
+        "pants": "#111827",
+        "badge": "bolt",
+        "acc": "cap",
+        "accColor": "#7C3AED",
+        "face": {
+          "eyes": "narrow",
+          "brows": "thick"
+        },
+        "hair": {
+          "color": "#D9A441",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 502
+        }
+      },
+      "lines": [
+        "Nessa escola, quem atrasar um minuto no ano perde as férias inteiras.",
+        "O popular da turma manda o motorista correr em cada esquina.",
+        "A sala inteira vive suando olhando pro relógio gigante.",
+        "Só eu levanto tranquilo cedo todo santo dia!",
+        "Mochila pronta, passo firme e sorriso!",
+        "Acorda, corre, chega... antes do sino!",
+        "Os outros riam dizendo que eu ainda ia tropeçar no portão.",
+        "No último dia do ano, caiu uma chuva que travou todos os carros!",
+        "O popular ficou preso no trânsito vendo o relógio bater sete em ponto.",
+        "Eu cheguei a pé com cinco minutos de folga e bati o sino das férias!",
+        "Férias garantidas! Você acorda na primeira chamada ou na quinta?"
+      ]
+    },
+    {
+      "id": "rh47",
+      "date": "2027-02-10",
+      "slug": "rh47-v3-coroa-final",
+      "title": "Nessa cidade todo mundo desiste no primeiro erro, menos eu",
+      "theme": "night_neon_street",
+      "layout": "plaza_stage",
+      "shopLabel": "PRAÇA CENTRAL",
+      "signNum": "47",
+      "signText": "DESISTA\nCEDO",
+      "signIcon": "walk",
+      "signBan": true,
+      "prop": "crown",
+      "handProp": "crown",
+      "pet": "dog",
+      "hussWord": "",
+      "accent": "#FACC15",
+      "keywords": [
+        "erro",
+        "coroa",
+        "desiste",
+        "tente",
+        "campeão",
+        "rua",
+        "festa"
+      ],
+      "hero": {
+        "skin": "#E0A982",
+        "outfit": "jacket",
+        "shirt": "#2563EB",
+        "pants": "#0F172A",
+        "badge": "star",
+        "acc": "crown",
+        "accColor": "#FACC15",
+        "back": "cape",
+        "backColor": "#EF4444",
+        "face": {
+          "eyes": "round",
+          "brows": "thick",
+          "blush": true
+        },
+        "hair": {
+          "color": "#1E1612",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "spiky",
+          "top": "spiky",
+          "seed": 511
+        }
+      },
+      "rival": {
+        "skin": "#F2C9A5",
+        "outfit": "vest",
+        "shirt": "#334155",
+        "pants": "#111827",
+        "badge": "none",
+        "acc": "tophat",
+        "accColor": "#111827",
+        "face": {
+          "eyes": "narrow",
+          "brows": "flat",
+          "glasses": "square"
+        },
+        "hair": {
+          "color": "#6B3B22",
+          "cap": 0.42,
+          "back": "short",
+          "fringe": "swoop",
+          "top": "quiff",
+          "seed": 512
+        }
+      },
+      "lines": [
+        "Nessa cidade, todo mundo desiste logo no primeiro erro. Menos eu.",
+        "Se a bola bate na trave, ninguém mais joga futebol.",
+        "Se o bolo queima uma vez, jogam o fogão pela janela.",
+        "O rival ria de mim toda vez que eu tentava de novo.",
+        "Erra, aprende, ajusta e volta ainda mais forte!",
+        "Tenta, ajusta, volta... mais forte ainda!",
+        "A multidão apontava rindo das minhas vinte tentativas.",
+        "Até o grande desafio da coroa dourada no palco iluminado!",
+        "Todo mundo errou na primeira rodada e foi logo pra casa.",
+        "Eu fiquei firme, acertei na vigésima primeira e levantei a coroa de campeão!",
+        "Quem não desiste sempre vence! Comenta eu nunca desisto aqui embaixo!"
+      ]
+    }
+  ]
+}

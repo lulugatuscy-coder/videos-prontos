@@ -2,8 +2,9 @@
 
 Repositório de **roteiros, metadados, thumbnails, storyboards, branding e scripts** do canal **`● CONVERSA FIADA`** (`UClk9eN3eXQgkYND2QtDY0aw`).
 
-> **✅ Roblox Huss v2 Concluído (`26/12/2026`):** **`25/25` novos Shorts estilo Roblox (*"Nesse bairro... / HUSS! HUSS! HUSS!"*)** renderizados em **`1080×1920` nativo** via [`bang-animation-roblox`](https://github.com/bangtutorial/bang-animation-roblox) (Three.js PBR na GPU AMD Radeon Pro 460, zero upscale `360×640`, câmera aberta cinematográfica, legendas pop Bangers, `-14.4` a `-14.9 LUFS`, `0` freezes, `0` blacks) e **agendados ao vivo** de **`26/12/2026` → `19/01/2027` às `12:00` BRT** (**`2 Shorts/dia`** somando o Short normal das `18:30` BRT!).  
-> 👉 **Catálogo + folhas de contato + IDs YouTube:** **[roblox-huss-v2/README.md](./roblox-huss-v2/README.md)** · Handoff anterior: [roblox-v2/ROBLOX_SETUP_E_HANDOFF.md](./roblox-v2/ROBLOX_SETUP_E_HANDOFF.md).
+> **✅ Roblox v2 + v3 (`26/12/2026` → `10/02/2027`):**  
+> - **v2 (`rh01–rh25`, `26/12` → `19/01 12:00 BRT`):** `25/25` agendados ao vivo ([roblox-huss-v2/README.md](./roblox-huss-v2/README.md)).  
+> - **v3 (`rh26–rh47`, `20/01` → `10/02 12:00 BRT`):** `22/22` renderizados com **GTAO `ao=0.80` + PNG → `CRF 16` + 3-point rim light + acessórios 3D + props na mão + Caramelo + carrinhos**, **`rh27–rh47` 100% SEM "HUSS"**, **`21/22` agendados ao vivo** (`rh29` pronto localmente aguardando perfil do Chrome livre) ([roblox-huss-v3/README.md](./roblox-huss-v3/README.md)).
 
 > **Regra atual de armazenamento (`25/12/2026`):** **não subir mais arquivos `.mp4` para o GitHub** (evita estourar o limite de 100 MB/arquivo e inflar o repo). Os vídeos longos `16:9` são renderizados, auditados, enviados ao YouTube Studio e **apagados localmente logo após confirmação do upload**.
 >
