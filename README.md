@@ -34,6 +34,21 @@ Repositório de **roteiros, metadados, thumbnails, storyboards, branding e scrip
 | `long14-apagao-24-horas-bairro` | `zF0V0lVCqmw` | 2027-01-21 19:00 | 5:16 (315.8s) | 0 | 0 | -14.7 / -3.7 | Um apagão deixou 16 quarteirões no escuro absoluto |
 | `long15-volta-as-aulas-colega` | `0gG4GIUwgCY` | 2027-01-23 19:00 | 5:05 (305.0s) | 0 | 0 | -14.7 / -3.7 | A colega de quarto que quase destruiu a faculdade |
 
+## Melhorias Aplicadas no Canal (`26/12/2026` — Auditoria Ao Vivo)
+- **Baseline coletado ao vivo (3 dias de publicação, `23/12` → `26/12/2026`):** `11` inscritos (`+10` nos últimos 28d), `3,8 mil` views (Studio 28d) / `~4,9 mil` views em tempo real somando os 4 Shorts públicos, `23,3 h` de exibição, `2.459` views em 48h, `32,5%` do tempo de exibição em **TV** (covisualização `1,41`), `65,3%` da audiência com **25–54 anos** e `25,5%` com **13–17 anos**.
+- **Configurações & SEO salvos no Studio:** 12 palavras-chave do canal adicionadas (estavam vazias), tags padrão preenchidas, categoria padrão **Comédia** (estava *Nenhum*) e idioma padrão **Português (Brasil)** (estava *Selecionar*).
+- **3 Playlists públicas criadas e populadas:**
+  - `Histórias Completas — Episódios Longos` (`PLE9thLJyUgnU`) — `15` vídeos (`long01–long15`)
+  - `Histórias de Bairro Engraçadas — Conversa Fiada` (`PLbstGTr4fsRo`) — `16` vídeos (`ep01–ep13`, `ep15`, `ep18`, `ep23`)
+  - `Nesse Bairro Todo Mundo... (Animação 3D)` (`PLAEl6EitToas`) — `15` vídeos (`rh01–rh15`)
+- **Guia "Início" ativada e publicada** (estava desligada; canal público agora exibe `Início | Shorts | Playlists | Posts`).
+- **Descrição do canal atualizada** refletindo os 3 formatos (`12h00` 3D, `18h30` 2D e `19h00` longos a cada 2 dias).
+- **Diversificação de títulos (CTR + mitigação de risco YPP):** `14` títulos agendados de Roblox v2 (`rh02–rh15`) reescritos para eliminar o padrão repetitivo *"Nesse bairro todo mundo..., menos eu"*; `7` títulos vagos de 2D (`ep07`, `ep11`, `ep12`, `ep13`, `ep15`, `ep18`, `ep23`) reescritos com ganchos fiéis aos roteiros.
+- **Telas finais aplicadas em `15/15` vídeos longos (`long01–long15`):** `Inscrever-se` + `Vídeo: Melhor para o espectador` nos últimos 20s.
+- **Descrições com CTA de maratona** para a playlist `PLE9thLJyUgnU` em `ep01`, `ep02`, `ep10`, `rh01` (sem `#Huss` na descrição) e `long01–long15`.
+- **Script pronto para pós-estreia (`19:00` BRT):** [link_related_shorts.cjs](./youtube/link_related_shorts.cjs) (o seletor de *Vídeo relacionado* do Studio só exibe vídeos já públicos).
+- **Status `roblox-huss-v3` (`rh26–rh47`):** `20/22` no manifesto de upload (`rh29` preso em *Pendente*, `rh41` pendente de upload e rascunho duplicado de `rh31` identificado). Apenas `rh26` ainda contém `"HUSS! HUSS! HUSS!"` na fala; `rh27–rh47` já estão sem `"HUSS"`.
+
 ## Melhorias Aplicadas no Canal (`25/12/2026`)
 - **Branding v2 confirmado após reload:** [avatar.png](./channel-assets/avatar.png) (`800×800`), [banner.png](./channel-assets/banner.png) (`2560×1440`) e [watermark_150.png](./channel-assets/watermark_150.png) (`150×150`, exibida em *Todo o vídeo*).
 - **Descrição do canal preenchida** (estava 100% vazia).
