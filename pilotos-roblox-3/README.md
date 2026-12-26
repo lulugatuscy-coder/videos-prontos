@@ -43,6 +43,10 @@ Apenas estes **3 pilotos** foram publicados para você assistir e votar **antes*
 
 ---
 
-## Próximo passo
-Vote na Issue de avaliação marcando **`Gostei`** ou **`Não gostei`** em cada piloto e indicando qual estilo (ou combinação) deve preencher os horários das `12:00` BRT até `2027-01-14`.
-`rsv04–rsv20` permanecem **pausados** até o seu voto.
+## Resultado da Votação (`2026-12-26` — [Issue #1](https://github.com/lulugatuscy-coder/videos-prontos/issues/1))
+- **`rsv01`:** ❌ Não gostei
+- **`rsv02`:** ✅ **Gostei / Vencedor** (melhores personagens Roblox, porém precisa melhorar **resolução real**, **câmera mais aberta/cinematográfica** e **animações mais trabalhadas**)
+- **`rsv03`:** ❌ Não gostei
+
+👉 Próxima etapa documentada em **[../roblox-v2/ROBLOX_SETUP_E_HANDOFF.md](../roblox-v2/ROBLOX_SETUP_E_HANDOFF.md)** (novas skills Roblox/Blender/Three.js + script de setup + prompt para nova conversa).  
+`rsv04–rsv20` permanecem **pausados** até o novo piloto Roblox v2 ser aprovado.

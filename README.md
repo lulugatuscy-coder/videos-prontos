@@ -2,6 +2,10 @@
 
 Repositório de **roteiros, metadados, thumbnails, storyboards, branding e scripts** do canal **`● CONVERSA FIADA`** (`UClk9eN3eXQgkYND2QtDY0aw`).
 
+> **🔥 Direção Ativa (`26/12/2026` — Roblox v2):** o piloto **`rsv02` (`roblox-style-video`) venceu** a [Issue #1](https://github.com/lulugatuscy-coder/videos-prontos/issues/1), mas precisa de **mais resolução (sem upscale `360×640`), câmera mais aberta/cinematográfica e animação Roblox mais trabalhada**.  
+> 👉 **Leia primeiro:** **[roblox-v2/ROBLOX_SETUP_E_HANDOFF.md](./roblox-v2/ROBLOX_SETUP_E_HANDOFF.md)** (novas skills baixadas, setup para outro computador via [setup_roblox_skills.sh](./roblox-v2/setup_roblox_skills.sh) e prompt pronto para nova conversa).  
+> **`rsv04–rsv20` e novos agendamentos seguem PAUSADOS** até aprovar o piloto Roblox v2.
+
 > **Regra atual de armazenamento (`25/12/2026`):** **não subir mais arquivos `.mp4` para o GitHub** (evita estourar o limite de 100 MB/arquivo e inflar o repo). Os vídeos longos `16:9` são renderizados, auditados, enviados ao YouTube Studio e **apagados localmente logo após confirmação do upload**.
 >
 > **Voz padrão oficial do canal (igual ao `ep01`):** `pt-BR-AntonioNeural`, **`rate="+18%"`**, **`pitch="+20Hz"`**.
